@@ -7,18 +7,19 @@ LINGOOF'un Threads planını kendi kendine paylaşır: **18 Ekim (açılış) �
 | Saat | Ne | Neden |
 |---|---|---|
 | 09:00 | Günün cümlesi, deyim ya da gramer: gerçek hayattan bir sahne ve soru | Sabah en çok görülen saat |
-| 11:00 (salı, perşembe, cumartesi) | V3 carousel: 5 cümle, mini test, özet | Kaydedilen içerik |
+| 11:00 | Salı, perşembe, cumartesi V3 carousel; pazartesi, çarşamba, cuma, pazar "Bunu biliyor muydun?" (27 Aralık'a kadar) | Kaydedilen içerik; en çok görülen ve yorum alan seri |
 | 13:00 | Goof 2.0 videosu (build 140 görünümü); ana metin tek başına da öğretir, cevap çoğu zaman spoiler'da | Videolar ve görseller Threads'te metinden daha çok etkileşim alıyor |
 | 18:00 | Gerçek hayat sahnesi, Goof soruyor, doğru mu yanlış mı, cuma modu, pazar hikâyesi | Sohbet açan sorular |
 | 21:00 | Akşam notu, sesli görev, haftanın özeti (V3 kart) | Akşam etkileşimi en yüksek |
 
-- **Link kuralı:** App Store linki ana gönderide hiç yok (linkli gönderiler medyan 9 görüntülenmede kalıyordu). Günde en fazla bir gönderinin **ilk yorumunda**, önizleme kartıyla durur. Tıklamalar `insights.md` › Link tıklamaları bölümünde görünür.
+- **Link kuralı:** App Store linki ana gönderide hiç yok (linkli gönderiler medyan 9 görüntülenmede kalıyordu). Günde en fazla bir gönderinin **ilk yorumunda**, önizleme kartıyla durur. Her link gönderi numarasıyla işaretli (`?ct=th-<no>`, `config.json › link_tracking`); Threads tıklamaları link başına verdiği için `insights.md` › Link tıklamaları hangi gönderinin tıklama getirdiğini gösterir. Linksiz video gönderilerinin ilk yorumunda ertesi günün konusu ve takip daveti var.
 - **Görseller:** Yalnızca uygulamanın V3 tasarımı ve build 140'ın Goof 2.0 pozlarıyla stüdyoda üretilen görseller ve videolar kullanılır; yapay zekâ görsel/video aracı yok. Eski Goof'lu kartlar ve yapay zekâ fotoğrafları plandan çıkarıldı (dosyaları geçmiş gönderiler için `img/` klasöründe duruyor; plan denetimi yeniden kullanılmalarını engeller).
 - **Medya dalı:** Videolar ve carousel görselleri depoyu şişirmesin diye ayrı `medya` dalında. Gönderiler onlara `medya:v3/...` diye başvurur.
 - Aynı gönderi iki kez gitmez. Saati 4 saatten fazla geçen gönderi atlanır. 31 Aralık'tan sonra kendiliğinden durur.
 - Bir biçim olmazsa gönderi kaybolmaz: video olmazsa kapak görseliyle, carousel olmazsa ilk görselle, o da olmazsa metin olarak gider. Spoiler kabul edilmezse cevap ilk yoruma taşınır. Anket oluşturulamazsa seçenekler metne yazılır.
 - Token GH_PAT gerekmeden canlı kalır (aşağıda).
-- Sohbetlere katılma: Claude'un günlük yanıt görevi dil öğrenmeyi konuşan gönderilere faydalı yanıtlar yazar (ayrıntılar aşağıda).
+- Sohbetlere katılma: Claude'un yanıt görevi günde iki kez yorumlarımızı yanıtlar ve dil öğrenmeyi konuşan gönderilere faydalı yanıtlar yazar. Ölçüme göre hesabın görüntülenmesinin yaklaşık 4/5'i bu yanıtlardan geliyor (ayrıntılar aşağıda).
+- Profil: sabit "Buradan başla" gönderisi (#500), biyografi ve takipli App Store linki (`?ct=th-bio`), ilgi alanları: ingilizce, dil öğrenme.
 
 ## Kurulum (bir kerelik, ~15 dakika)
 
@@ -68,9 +69,11 @@ Bunun için token'da `threads_manage_insights` izni olmalı (var). İzin yoksa i
 ## Sohbetlere katılma (yanıt sistemi)
 LINGOOF hesabı, Threads'te dil öğrenmeyi konuşan insanların gönderilerine faydalı yanıtlar yazar. Amaç satış yapmak değil. İşe yarayan bir öneri, gönderiyi yazan kişiyi de okuyanları da profile getirir. Veriler bunun hesabın en büyük erişim kaynağı olduğunu gösteriyor: hesap düzeyindeki görüntülenme, kendi gönderilerimizin görüntülenmesinin birkaç katı.
 
-**Şu an çalışan yol (tarayıcı):** Claude'un **LINGOOF Threads yanıtları** görevi her gün 11:34'te, bilgisayarındaki Claude masaüstü uygulamasının yerleşik tarayıcısında @lingoof.app oturumuyla çalışır: anahtar kelimelerle son Türkçe dil öğrenme gönderilerini bulur, günde en fazla 10 faydalı yanıt yazar ve yanıtlarımıza gelen cevapları yanıtlar. Bilgisayar kapalıysa o günün turu yapılmaz.
-
-**Bekleyen iyileştirme:** görevi günde iki tura (11:34 ve 21:34) çıkaran, önce kendi gönderilerimize gelen yorumları yanıtlayan (İngilizce cümle yazanlara Türkçe açıklamalı nazik düzeltme dahil) ve yeni yanıtların yarısını popüler gönderilere yazan güncelleme hazır: `yanitlar/YANIT_GOREVI_V2.md`. Zamanlanmış görevi değiştirmek senin onayını gerektiriyor; Claude'a "LINGOOF Threads yanıt görevini V2'ye güncelle" yazman yeterli.
+**Şu an çalışan yol (tarayıcı, 29 Kasım'dan beri V2):** Claude'un **LINGOOF Threads yanıtları** görevi günde iki kez, 11:34 ve 21:34'te, bilgisayarındaki Claude masaüstü uygulamasının yerleşik tarayıcısında @lingoof.app oturumuyla çalışır:
+1. Önce kendi gönderilerimize gelen yorumları yanıtlar ve beğenir (en fazla 15). Gönderinin istediği İngilizce cümleyi yazana bir şeyi över, hata varsa doğrusunu ve kısa Türkçe nedenini yazar.
+2. Yanıtlarımıza gelen cevapları yanıtlar (en fazla 8).
+3. Dil öğrenmeyi konuşan gönderilere yeni yanıt yazar ve gönderiyi beğenir: sabah en fazla 8, akşam en fazla 7, günde en fazla 15. En az yarısı ilgi görmeye başlamış (yaklaşık 10+ beğeni ya da 3+ yanıt) gönderilere: ölçüme göre küçük gönderilerdeki yanıtlar 1–10, ilgi gören gönderilerdekiler 40–3.000 görüntülenme alıyor.
+Görev metninin kopyası: `yanitlar/YANIT_GOREVI_V2.md`. Bilgisayar kapalıysa o turun yanıtları yapılmaz. Yanıtlarımızın erişimi `insights.md` › Yanıtlarımızın erişimi bölümünde.
 
 **API yolu (Meta onayı bekliyor):** Aşağıdaki sistem, Meta `threads_keyword_search` iznini onaylarsa tarayıcı olmadan bulutta çalışır.
 

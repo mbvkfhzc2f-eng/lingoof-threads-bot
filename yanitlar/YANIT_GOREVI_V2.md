@@ -1,8 +1,9 @@
-# LINGOOF Threads yanıtları · V2 (onay bekliyor)
+# LINGOOF Threads yanıtları · V2 (29 Kasım 2026'da uygulandı)
 
-Bu metin, Claude'daki **LINGOOF Threads yanıtları** zamanlanmış görevinin önerilen yeni hâli. Zamanlanmış görevi
-değiştirmek kullanıcı onayı gerektirdiği için henüz uygulanmadı. Uygulamak için Claude'a şunu yaz:
-"LINGOOF Threads yanıt görevini V2'ye güncelle".
+Claude'daki **LINGOOF Threads yanıtları** zamanlanmış görevinin metni. Kullanıcı onayıyla 29 Kasım 2026'da uygulandı;
+aşağıdaki metin 28 Kasım taslağıdır, uygulanan sürüm ek olarak: günde en fazla 15 yeni yanıt (sabah 8, akşam 7), yanıtlanan
+gönderi ve yorumları beğenme, ilgi gören gönderilere öncelik (ölçüm: küçük gönderilerde 1–10, ilgi görenlerde 40–3.000
+görüntülenme), yeni yanıtlar arasında 45–90 saniye.
 
 **Ne değişiyor ve neden**
 - Günde iki tur: 11:34 (sabah) ve 21:34 (akşam). Akşam Türk kullanıcıların en aktif olduğu saatler; 18:00 ve 21:00

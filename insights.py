@@ -12,6 +12,7 @@ Yalnızca Python standart kütüphanesi kullanılır.
 import os
 import sys
 from datetime import date, datetime, timedelta
+from urllib.parse import parse_qs, urlparse
 
 from bot import ROOT, TZ, api, load, media_kind, save, slot_time
 
@@ -94,22 +95,27 @@ def week_compare(rows, followers, now):
         f'| Önceki 7 gün | {len(prev)} | {p[0]} | {p[1]} | {p[2]} | {gain(today - timedelta(days=14), today - timedelta(days=7))} |'])
 
 
-def clicks_section(data):
+def clicks_section(data, rows):
     c = data.get('clicks') or {}
     total = c.get('total') or {}
     if not total and not c.get('error'):
         return []
     out = ['## Link tıklamaları (App Store)', '']
     if c.get('error'):
-        out += [f'Alınamadı: {c["error"]}', '']
-        return out
-    out += ['| Link | Tıklama (planın başından beri) |', '|---|---:|']
-    for url, v in sorted(total.items(), key=lambda kv: -kv[1]):
-        out.append(f'| {url} | {v} |')
+        return out + [f'Alınamadı: {c["error"]}', '']
     daily = c.get('daily') or []
+    week = ''
     if len(daily) >= 2:
-        last = daily[-1]['sum'] - daily[max(0, len(daily) - 8)]['sum']
-        out += ['', f'Son 7 günde yaklaşık **{last}** tıklama (günlük toplamların farkı).']
+        week = f' · son 7 günde yaklaşık **{daily[-1]["sum"] - daily[max(0, len(daily) - 8)]["sum"]}**'
+    out.append(f'Planın başından beri **{sum(total.values())}** tıklama{week}. Linkler gönderi numarasıyla işaretli '
+               '(`?ct=th-<no>`, profil linki `th-bio`), böylece tıklamanın nereden geldiği görülüyor.')
+    by = clicks_by_post(data)
+    info = {str(r['n']): r for r in rows}
+    out += ['', '| Kaynak | Tıklama | Gönderi | Biçim | Görüntülenme |', '|---|---:|---|---|---:|']
+    for key, v in sorted(by.items(), key=lambda kv: -kv[1]):
+        r = info.get(key)
+        name = {'bio': 'Profil linki'}.get(key, f'#{key}' if key.isdigit() else key)
+        out.append(f'| {name} | {v} | {(r["start"] if r else "")[:36]} | {r["kind"] if r else ""} | {r["views"] if r else ""} |')
     out.append('')
     return out
 
@@ -125,8 +131,79 @@ def profile_views_section(data, rows, now):
     own = sum(r['views'] for r in rows if r['date'] >= start)
     return ['## Hesap görüntülenmeleri', '',
             f'Son 7 gün: **{last7}** · önceki 7 gün: {prev7} · aynı 7 günde kendi gönderilerimizin görüntülenmesi: {own}', '',
-            "Threads API'nin hesap düzeyindeki `views` metriği. Kendi gönderilerimizin toplamından çok yüksekse fark büyük "
-            'olasılıkla başkalarının gönderilerine yazdığımız yanıtların görüntülenmesinden gelir (yanıt görevi).', '']
+            "Threads API'nin hesap düzeyindeki `views` metriği; Meta'nın belgesinde profil görüntülenmesi diye geçiyor ama değerler "
+            'gönderi ve yanıt görüntülenmelerimizin toplamından yüksek, yani Meta başka kaynakları da sayıyor. Eğilim için izlenir.', '']
+
+
+def post_of_link(url):
+    """'...?ct=th-400' → '400'; 'th-bio' → 'bio'; takipsiz link → None."""
+    ct = (parse_qs(urlparse(url).query).get('ct') or [''])[0]
+    return ct[3:] if ct.startswith('th-') else None
+
+
+def clicks_by_post(data):
+    out = {}
+    for url, v in ((data.get('clicks') or {}).get('total') or {}).items():
+        key = post_of_link(url) or 'takipsiz (eski link)'
+        out[key] = out.get(key, 0) + v
+    return out
+
+
+def replies_metrics(token, data, state, now):
+    """Başkalarının gönderilerine yazdığımız yanıtların (yanıt görevi) görüntülenme ve beğenileri, son 8 gün."""
+    ours = {v['id'] for v in state['posted'].values()} | {v.get('reply_id') for v in state['posted'].values() if v.get('reply_id')}
+    since = now - timedelta(days=8)
+    store = {k: v for k, v in (data.get('replies_out') or {}).items() if v.get('at', '') >= since.isoformat()[:10]}
+    params = {'fields': 'id,timestamp,permalink,text,root_post', 'limit': 100}
+    pages = 0
+    try:
+        while pages < 6:
+            res = api('GET', 'me/replies', params, token)
+            items = res.get('data', [])
+            pages += 1
+            stop = False
+            for r in items:
+                ts = datetime.strptime(r['timestamp'], '%Y-%m-%dT%H:%M:%S%z').astimezone(TZ)
+                if ts < since:
+                    stop = True
+                    break
+                if (r.get('root_post') or {}).get('id') in ours:
+                    continue                            # kendi gönderimizin altındaki yanıtlar ayrı
+                try:
+                    m = api('GET', f'{r["id"]}/insights', {'metric': 'views,likes,replies'}, token).get('data', [])
+                    got = {d['name']: int(value(d) or 0) for d in m}
+                except RuntimeError:
+                    got = store.get(r['id'], {})
+                store[r['id']] = {'at': ts.isoformat(timespec='minutes'), 'views': got.get('views', 0), 'likes': got.get('likes', 0),
+                                  'replies': got.get('replies', 0), 'link': r.get('permalink', ''), 'start': (r.get('text') or '')[:60]}
+            after = (res.get('paging') or {}).get('cursors', {}).get('after')
+            if stop or not after or not items:
+                break
+            params = dict(params, after=after)
+        data['replies_out'] = store
+        print(f'Yanıtlarımız: son 8 günde {len(store)} yanıt, {sum(v["views"] for v in store.values())} görüntülenme')
+    except RuntimeError as e:
+        print(f'Yanıtlarımız okunamadı: {e}')
+
+
+def replies_section(data, now):
+    store = data.get('replies_out') or {}
+    if not store:
+        return []
+    start = (now - timedelta(days=7)).isoformat()[:16]
+    rs = [v for v in store.values() if v['at'] >= start]
+    if not rs:
+        return []
+    views = [v['views'] for v in rs]
+    out = ['## Yanıtlarımızın erişimi (son 7 gün)', '',
+           f'Başkalarının gönderilerine **{len(rs)}** yanıt · toplam **{sum(views)}** görüntülenme · medyan {median(views):.0f} · '
+           f'{sum(v["likes"] for v in rs)} beğeni · {sum(v["replies"] for v in rs)} cevap', '',
+           '| Tarih | Görüntülenme | Beğeni | Cevap | Başlangıç |', '|---|---:|---:|---:|---|']
+    for v in sorted(rs, key=lambda v: -v['views'])[:8]:
+        out.append(f'| {v["at"][:16].replace("T", " ")} | {v["views"]} | {v["likes"]} | {v["replies"]} | '
+                   f'[{v["start"][:40].replace("|", "/")}]({v["link"]}) |')
+    out.append('')
+    return out
 
 
 def report(rows, data, now):
@@ -147,7 +224,8 @@ def report(rows, data, now):
     out += ['', 'Etkileşim = beğeni + yorum + repost + alıntı + paylaşım. Oran = etkileşim / görüntülenme. '
             'Yorum sayısına botun kendi ilk yorumu dahil değil. Son 24 saatte paylaşılanlar henüz oturmadığı için düşük görünebilir.',
             '', '## Son 7 gün', '', week_compare(rows, followers, now), '']
-    out += clicks_section(data)
+    out += clicks_section(data, rows)
+    out += replies_section(data, now)
     out += profile_views_section(data, rows, now)
     out += ['## Biçime göre', '', table(by_kind, 'Biçim'), '',
             '## Seriye göre', '', table(by_series, 'Seri'), '',
@@ -236,6 +314,7 @@ def main():
         today = now.date().isoformat()
         data['followers'] = [f for f in data['followers'] if f['date'] != today] + [{'date': today, 'count': count}]
     user_metrics(token, data, now)
+    replies_metrics(token, data, state, now)
 
     save('insights.json', data)
     rows = []

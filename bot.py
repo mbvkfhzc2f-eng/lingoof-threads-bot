@@ -143,8 +143,20 @@ def image_base(cfg):
     return f'https://raw.githubusercontent.com/{repo}/{ref}/img/' if repo else None
 
 
-def fill(text, cfg):
+def store_url(cfg, n=None):
+    """App Store linki. link_tracking açıksa gönderi numarası ct parametresiyle eklenir (?ct=th-400): Threads'in
+    `clicks` metriği tıklamaları link başına verdiği için böylece hangi gönderinin tıklama getirdiği görülür.
+    App Store bilinmeyen parametreleri yok sayar; App Store Connect'te pt (provider token) eklenirse kampanya linki olur."""
     url = (cfg.get('app_store_url') or '').strip()
+    if url and n is not None and cfg.get('link_tracking'):
+        url += ('&' if '?' in url else '?') + f'ct=th-{n}'
+        if cfg.get('app_store_pt'):
+            url += f'&pt={cfg["app_store_pt"]}&mt=8'
+    return url
+
+
+def fill(text, cfg, n=None):
+    url = store_url(cfg, n)
     return text.replace('{LINK}', url if url else 'App Store’da “LINGOOF” diye arat')
 
 
@@ -240,11 +252,11 @@ def check_plan(posts, cfg, done=frozenset(), today=None):
         if str(n) in done or (today and post['date'] < today):
             continue
         where = f'#{n} ({post["date"]} {post["time"]})'
-        text = fill(post.get('text', ''), cfg)
+        text = fill(post.get('text', ''), cfg, n)
         if threads_len(text) > LIMIT:
             problems.append(f'{where}: metin {threads_len(text)} > {LIMIT}')
-        if post.get('reply') and threads_len(fill(post['reply'], cfg)) > LIMIT:
-            problems.append(f'{where}: ilk yorum {threads_len(fill(post["reply"], cfg))} > {LIMIT}')
+        if post.get('reply') and threads_len(fill(post['reply'], cfg, n)) > LIMIT:
+            problems.append(f'{where}: ilk yorum {threads_len(fill(post["reply"], cfg, n))} > {LIMIT}')
         for part in post.get('spoiler') or []:
             i = text.find(part)
             if i < 0:
@@ -303,7 +315,7 @@ def build_params(post, cfg, text, base):
         print(f'Anket seçenekleri {POLL_MAX} baytı aşıyor; anket metin olarak paylaşılıyor.')
         params['text'] = poll_as_text(text, poll)
     elif '{LINK}' in post['text'] and cfg.get('app_store_url'):
-        params['link_attachment'] = cfg['app_store_url']
+        params['link_attachment'] = store_url(cfg, post['n'])
     return params
 
 
@@ -399,7 +411,7 @@ def validate_containers(token, posts, pending, cfg, now):
         todo = [p for p in pending if slot_time(p) > now and media_kind(p) in ('video', 'carousel', 'görsel')][:count]
     ok_all = True
     for post in todo:
-        text = fill(post['text'], cfg)
+        text = fill(post['text'], cfg, post['n'])
         base = {'topic_tag': topic_of(post)} if topic_of(post) else {}
         params = build_params(post, cfg, text, base)
         if post.get('spoiler'):
@@ -484,9 +496,9 @@ def main():
         print(f'\n(Deneme) Sıradaki: #{nxt["n"]} · {when} · {media_kind(nxt)}'
               f'{" · spoiler" if nxt.get("spoiler") else ""}{" · ilk yorumlu" if nxt.get("reply") else ""}'
               f'{" · konu: " + topic_of(nxt) if topic_of(nxt) else ""}\n')
-        print(fill(nxt['text'], cfg))
+        print(fill(nxt['text'], cfg, nxt['n']))
         if nxt.get('reply'):
-            print('\n↳ ' + fill(nxt['reply'], cfg))
+            print('\n↳ ' + fill(nxt['reply'], cfg, nxt['n']))
         problems = check_plan(posts, cfg, done, now.date().isoformat())
         print('\nPlan denetimi: ' + ('sorun yok.' if not problems else f'{len(problems)} sorun'))
         for x in problems[:40]:
@@ -512,7 +524,7 @@ def main():
         state['skipped'].append(p['n'])
     post = fresh[-1]
 
-    text = fill(post['text'], cfg)
+    text = fill(post['text'], cfg, post['n'])
     if threads_len(text) > LIMIT:
         fail(state, now, post['n'], f'metin Threads sınırını aşıyor ({threads_len(text)} > {LIMIT})')
     base = {'topic_tag': topic_of(post)} if topic_of(post) else {}
@@ -525,14 +537,14 @@ def main():
     save('state.json', state)                          # yanıt başarısız olsa bile ana paylaşım tekrar gitmesin
     print(f"Paylaşıldı: #{post['n']} ({post['date']} {post['time']}, {media_kind(post)}) → {post_id}")
 
-    reply = fill(post['reply'], cfg) if post.get('reply') else ''
+    reply = fill(post['reply'], cfg, post['n']) if post.get('reply') else ''
     if note:                                           # spoiler kabul edilmediyse cevap ilk yoruma
         reply = f'{note}\n\n{reply}'.strip() if threads_len(f'{note}\n\n{reply}') <= LIMIT else note
     if reply:
         time.sleep(int(cfg.get('reply_delay_seconds', 45)))
         rp = {'media_type': 'TEXT', 'text': reply, 'reply_to_id': post_id}
         if '{LINK}' in (post.get('reply') or '') and cfg.get('app_store_url'):
-            rp['link_attachment'] = cfg['app_store_url']   # link yalnızca ilk yorumda, önizleme kartıyla
+            rp['link_attachment'] = store_url(cfg, post['n'])   # link yalnızca ilk yorumda, önizleme kartıyla
         try:
             try:
                 reply_id = publish(token, rp)

@@ -2,12 +2,12 @@
 
 LINGOOF'un Threads planını kendi kendine paylaşır: **18 Ekim (açılış) – 31 Aralık 2026**. Gönderiler Türkiye saatiyle kendi tarih ve saatinde resmi Threads API ile atılır. Bilgisayarının açık olması gerekmez; bot GitHub'ın sunucularında ücretsiz çalışır.
 
-**29 Kasım'dan itibaren günlük düzen** (28 Kasım'daki veri analizine göre yenilendi, ayrıntı: `plan/aralik_v3.py`):
+**29 Kasım'dan itibaren günlük düzen** (28 Kasım'daki veri analizine göre yenilendi, ayrıntı: `plan/aralik_v3.py`). **İçerik:** `ICERIK_STANDARDI.md` bağlayıcı; 29 Kasım'da klasik örnekler (I am agree, bored/boring, raining cats and dogs, Kolay gelsin → Let it come easy…) plandan çıkarıldı, yerine güncel ve gerçek içerik geldi (`plan/guncel_v1.py`). Haftalık temalar: 30 Kasım Work & Travel · 7 Aralık 2026'nın İngilizcesi · 14 Aralık dizi ve internet · 21 Aralık Erasmus · 28 Aralık yılsonu.
 
 | Saat | Ne | Neden |
 |---|---|---|
-| 09:00 | Günün cümlesi, deyim ya da gramer: gerçek hayattan bir sahne ve soru | Sabah en çok görülen saat |
-| 11:00 | Salı, perşembe, cumartesi V3 carousel; pazartesi, çarşamba, cuma, pazar "Bunu biliyor muydun?" (27 Aralık'a kadar) | Kaydedilen içerik; en çok görülen ve yorum alan seri |
+| 09:00 | Günün cümlesi: haftanın temasından gerçek bir sahne ve soru | Sabah en çok görülen saat |
+| 11:00 | Salı, perşembe, cumartesi V3 carousel; pazartesi, çarşamba, cuma, pazar "Bunu biliyor muydun?": 2026 yılın kelimeleri, TOEFL'ın 1–6 ölçeği, ÖSYM 2027 dil sınavı takvimi gibi güncel ve doğrulanmış bilgiler (27 Aralık'a kadar) | Kaydedilen içerik; en çok görülen ve yorum alan seri |
 | 13:00 | Goof 2.0 videosu (build 140 görünümü); ana metin tek başına da öğretir, cevap çoğu zaman spoiler'da | Videolar ve görseller Threads'te metinden daha çok etkileşim alıyor |
 | 18:00 | Gerçek hayat sahnesi, Goof soruyor, doğru mu yanlış mı, cuma modu, pazar hikâyesi | Sohbet açan sorular |
 | 21:00 | Akşam notu, sesli görev, haftanın özeti (V3 kart) | Akşam etkileşimi en yüksek |

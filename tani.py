@@ -7,7 +7,7 @@ Hesabın büyümesinde yanıtların payını ölçebilmek için LINGOOF'un başk
 import os
 import sys
 
-from bot import api
+from bot import api, load
 
 FIELDS = 'id,text,timestamp,permalink,root_post{id,username},replied_to{id}'
 
@@ -22,21 +22,26 @@ def main():
     except RuntimeError as e:
         print('debug_token okunamadı:', e)
     try:
-        res = api('GET', 'me/replies', {'fields': FIELDS, 'limit': 50}, token)
+        res = api('GET', 'me/replies', {'fields': 'id,text,timestamp,permalink,username,is_reply,root_post,replied_to,has_replies', 'limit': 50}, token)
         items = res.get('data', [])
-        print(f'me/replies: {len(items)} yanıt okundu')
-        own = [r for r in items if (r.get('root_post') or {}).get('username') not in (None, 'lingoof.app')]
-        print(f'  başkalarının gönderilerine yazılan: {len(own)}')
+        print(f'me/replies: {len(items)} yanıt okundu; örnek alanlar: {sorted(items[0].keys()) if items else "-"}')
+        if items:
+            print('  örnek:', {k: (v if k != 'text' else v[:40]) for k, v in items[0].items()})
+        state = load('state.json', {'posted': {}})
+        ours = {v['id'] for v in state['posted'].values()} | {v.get('reply_id') for v in state['posted'].values() if v.get('reply_id')}
+        others = [r for r in items if (r.get('root_post') or {}).get('id') not in ours]
+        print(f'  başkalarının gönderilerine yazılan (son 50 içinde): {len(others)}')
         total = 0
-        for r in own[:30]:
+        for r in others[:25]:
             try:
                 m = api('GET', f'{r["id"]}/insights', {'metric': 'views,likes,replies'}, token).get('data', [])
-                got = {x['name']: (x.get('values') or [{}])[-1].get('value', 0) if 'values' in x else x.get('total_value', {}).get('value', 0) for x in m}
+                got = {x['name']: ((x.get('values') or [{}])[-1].get('value', 0) if 'values' in x else x.get('total_value', {}).get('value', 0)) for x in m}
             except RuntimeError as e:
-                got = {'hata': str(e)[:60]}
+                got = {'hata': str(e)[:80]}
             total += int(got.get('views', 0) or 0)
-            print(f'  {r.get("timestamp", "")[:16]} @{(r.get("root_post") or {}).get("username", "?")}: {got}')
-        print(f'  ilk 30 yanıtın toplam görüntülenmesi: {total}')
+            print(f'  {r.get("timestamp", "")[:16]} {r.get("permalink", "")[-12:]} {got} · {(r.get("text") or "")[:50]!r}')
+        print(f'  bu yanıtların toplam görüntülenmesi: {total}')
+        print('  sonraki sayfa var mı:', bool((res.get('paging') or {}).get('cursors', {}).get('after')))
     except RuntimeError as e:
         print('me/replies okunamadı:', e)
     for kw in ('ingilizce',):

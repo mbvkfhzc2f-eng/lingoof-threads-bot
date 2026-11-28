@@ -106,7 +106,9 @@ def clicks_section(data, rows):
     daily = c.get('daily') or []
     week = ''
     if len(daily) >= 2:
-        week = f' · son 7 günde yaklaşık **{daily[-1]["sum"] - daily[max(0, len(daily) - 8)]["sum"]}**'
+        ref = daily[max(0, len(daily) - 8)]
+        days = (date.fromisoformat(daily[-1]['date']) - date.fromisoformat(ref['date'])).days
+        week = f' · son {days} günde **{daily[-1]["sum"] - ref["sum"]}**' if days else ''
     out.append(f'Planın başından beri **{sum(total.values())}** tıklama{week}. Linkler gönderi numarasıyla işaretli '
                '(`?ct=th-<no>`, profil linki `th-bio`), böylece tıklamanın nereden geldiği görülüyor.')
     by = clicks_by_post(data)
@@ -129,10 +131,12 @@ def profile_views_section(data, rows, now):
     prev7 = sum(v for d, v in days[-14:-7])
     start = (now - timedelta(days=7)).date().isoformat()
     own = sum(r['views'] for r in rows if r['date'] >= start)
+    rep = sum(v['views'] for v in (data.get('replies_out') or {}).values() if v['at'][:10] >= start)
+    share = f' · yanıtların payı %{100 * rep / (own + rep):.0f}' if own + rep else ''
     return ['## Hesap görüntülenmeleri', '',
-            f'Son 7 gün: **{last7}** · önceki 7 gün: {prev7} · aynı 7 günde kendi gönderilerimizin görüntülenmesi: {own}', '',
-            "Threads API'nin hesap düzeyindeki `views` metriği; Meta'nın belgesinde profil görüntülenmesi diye geçiyor ama değerler "
-            'gönderi ve yanıt görüntülenmelerimizin toplamından yüksek, yani Meta başka kaynakları da sayıyor. Eğilim için izlenir.', '']
+            f'Son 7 gün: **{last7}** · önceki 7 gün: {prev7}', '',
+            f'Aynı 7 günde kendi gönderilerimiz {own}, başkalarının gönderilerine yazdığımız yanıtlar {rep} görüntülenme aldı{share}. '
+            "Hesap düzeyi `views` metriği yaklaşık bu ikisinin toplamı: büyümenin motoru yanıtlar.", '']
 
 
 def post_of_link(url):

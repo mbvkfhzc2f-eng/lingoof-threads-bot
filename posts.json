@@ -2353,6 +2353,17 @@
   "topic": "İş İngilizcesi"
  },
  {
+  "n": 500,
+  "date": "2026-11-29",
+  "time": "00:43",
+  "series": "Buradan Başla",
+  "topic": "İngilizce",
+  "img": "v3/th-baslangic.jpg",
+  "alt": "LINGOOF tanıtım kartı, Goof 2.0 ile: her gün 09:00 günün cümlesi, 11:00 bunu biliyor muydun ve kartlar, 13:00 Goof videosu, 18:00 soru ve mini test, 21:00 akşam notu.",
+  "text": "Buradan başla 💜\n\nLINGOOF'un Threads hesabına hoş geldin. Her gün Türkçe açıklamalı, kısa İngilizce:\n\n09:00 günün cümlesi\n11:00 bunu biliyor muydun? ve kartlar\n13:00 Goof videosu\n18:00 soru ve mini test\n21:00 akşam notu\n\nYorumlara İngilizce yazarsan bakarız, hata varsa nedenini Türkçe söyleyerek düzeltiriz. Hata yap. Düzelt. Devam et.",
+  "reply": "LINGOOF iPhone uygulaması: A1'den C1'e dersler, her şık için Türkçe açıklama, Goof'la sesli prova. İlk dersler ücretsiz 👉 {LINK}"
+ },
+ {
   "n": 162,
   "date": "2026-11-29",
   "time": "09:00",
@@ -2377,7 +2388,8 @@
   "spoiler": [
    "Not much! Just unpacking. You?"
   ],
-  "src": "r01-pov-whatsup"
+  "src": "r01-pov-whatsup",
+  "reply": "Yarın 13:00: “Kolay gelsin” İngilizcede nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
  },
  {
   "n": 164,
@@ -2417,6 +2429,15 @@
   "topic": "İngilizce"
  },
  {
+  "n": 470,
+  "date": "2026-11-30",
+  "time": "11:00",
+  "series": "Bunu Biliyor muydun?",
+  "topic": "İngilizce",
+  "text": "Bunu biliyor muydun? 🤓\nİngilizcede “Bosh!” “Saçmalık!” demek ve bu kelime Türkçedeki “boş”tan geliyor.\n\n1830'larda bir İngiliz romanıyla yaygınlaştı: “That's all bosh!” = Hepsi boş laf!\n\nBugün daha çok İngiltere'de, biraz eski moda bir şakayla kullanılıyor. Sen Türkçeden İngilizceye geçmiş başka hangi kelimeyi biliyorsun?",
+  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜"
+ },
+ {
   "n": 401,
   "date": "2026-11-30",
   "time": "13:00",
@@ -2426,7 +2447,8 @@
   "video": "medya:v3/r02-nasil-kolaygelsin.mp4",
   "fallback_img": "medya:v3/r02-nasil-kolaygelsin.jpg",
   "alt": "Goof'lu animasyon: “Kolay gelsin” için üç doğal İngilizce karşılık.",
-  "src": "r02-nasil-kolaygelsin"
+  "src": "r02-nasil-kolaygelsin",
+  "reply": "Yarın 13:00: “I am agree” hatası. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
  },
  {
   "n": 168,
@@ -2550,6 +2572,14 @@
   "topic": "İngilizce"
  },
  {
+  "n": 471,
+  "date": "2026-12-02",
+  "time": "11:00",
+  "series": "Bunu Biliyor muydun?",
+  "topic": "İngilizce",
+  "text": "Bunu biliyor muydun? 🦃\nİngilizcede hindiye “turkey” deniyor. Türkçede ise adı Hindistan'dan geliyor.\n\n1500'lerde Avrupa'ya Osmanlı toprakları üzerinden gelen beç tavuğuna “turkey cock” dendi. Amerika'dan gelen benzer kuşa da bu isim yapıştı. Biz de onu Hint diyarından geldi sanıp “hindi” dedik.\n\nYani iki dil birbirini işaret ediyor 😄 Sence hangi isim daha komik?"
+ },
+ {
   "n": 403,
   "date": "2026-12-02",
   "time": "13:00",
@@ -2562,7 +2592,8 @@
   "spoiler": [
    "A. “I'm boring” dersen “Ben sıkıcı biriyim” demiş olursun."
   ],
-  "src": "r04-quiz-bored"
+  "src": "r04-quiz-bored",
+  "reply": "Yarın 13:00: uygulamadan bir sahne: in the evening. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
  },
  {
   "n": 176,
@@ -2686,6 +2717,14 @@
   "topic": "İngilizce"
  },
  {
+  "n": 472,
+  "date": "2026-12-04",
+  "time": "11:00",
+  "series": "Bunu Biliyor muydun?",
+  "topic": "İngilizce",
+  "text": "Bunu biliyor muydun? 👋\n“Goodbye” aslında dört kelimenin kısalmış hâli: “God be with ye” = Tanrı seninle olsun.\n\n1500'lerde yazıda kısaldı, sonra “good day” ve “good night”ın etkisiyle “God” “good”a döndü.\n\nTürkçedeki “Allaha ısmarladık”a ne kadar benziyor, değil mi? Sen vedalaşırken en çok ne dersin?"
+ },
+ {
   "n": 405,
   "date": "2026-12-04",
   "time": "13:00",
@@ -2695,7 +2734,8 @@
   "video": "medya:v3/r06-vs-veda.mp4",
   "fallback_img": "medya:v3/r06-vs-veda.jpg",
   "alt": "Goof'lu animasyon: vedalaşmada kelimesi kelimesine çeviriler ve doğal karşılıkları.",
-  "src": "r06-vs-veda"
+  "src": "r06-vs-veda",
+  "reply": "Yarın 13:00: restoranda hesap nasıl istenir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
  },
  {
   "n": 184,
@@ -2779,7 +2819,8 @@
   "spoiler": [
    "No, thanks. Could we get the bill? Hesap account değil: İngiltere'de the bill, ABD'de the check."
   ],
-  "src": "r07-pov-bill"
+  "src": "r07-pov-bill",
+  "reply": "Yarın 13:00: “I did a mistake” hatası. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
  },
  {
   "n": 188,
@@ -2817,6 +2858,14 @@
   "topic": "İngilizce"
  },
  {
+  "n": 473,
+  "date": "2026-12-06",
+  "time": "11:00",
+  "series": "Bunu Biliyor muydun?",
+  "topic": "İngilizce",
+  "text": "Bunu biliyor muydun? ☕\nDünyadaki dillerin çoğu çaya ya “te” ya da “çay” diyor. Belirleyen şey, çayın o ülkeye nasıl geldiği.\n\nDeniz yoluyla, Hollandalı tüccarların getirdiği yerlerde: tea, thé, Tee.\nKara yoluyla, İpek Yolu'ndan gelen yerlerde: çay, chai.\n\nİngilizce “tea” denizden, Türkçe “çay” karadan gelmiş. Sen günde kaç bardak içiyorsun? 😄"
+ },
+ {
   "n": 407,
   "date": "2026-12-06",
   "time": "13:00",
@@ -2829,7 +2878,8 @@
   "spoiler": [
    "I made a mistake. Hata yapmak make a mistake, do değil."
   ],
-  "src": "r08-hata-mistake"
+  "src": "r08-hata-mistake",
+  "reply": "Yarın 13:00: “Geçmiş olsun” nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
  },
  {
   "n": 192,
@@ -2891,6 +2941,15 @@
   "topic": "İngilizce"
  },
  {
+  "n": 474,
+  "date": "2026-12-07",
+  "time": "11:00",
+  "series": "Bunu Biliyor muydun?",
+  "topic": "İngilizce",
+  "text": "Bunu biliyor muydun? ✅\nDünyanın en çok kullanılan kelimelerinden “OK” bir gazete şakasından doğdu.\n\n1839'da Boston gazeteleri kelimeleri bilerek yanlış yazıp kısaltmakla eğleniyordu. “All correct” yerine “oll korrect” yazıp O.K. dediler. Şaka tuttu, kelime kaldı.\n\nBugün Türkçede de “okey” diyoruz. Sence Türkçe konuşurken en çok hangi İngilizce kelimeyi kullanıyoruz?",
+  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜"
+ },
+ {
   "n": 408,
   "date": "2026-12-07",
   "time": "13:00",
@@ -2900,7 +2959,8 @@
   "video": "medya:v3/r09-nasil-gecmisolsun.mp4",
   "fallback_img": "medya:v3/r09-nasil-gecmisolsun.jpg",
   "alt": "Goof'lu animasyon: “Geçmiş olsun” için üç İngilizce karşılık.",
-  "src": "r09-nasil-gecmisolsun"
+  "src": "r09-nasil-gecmisolsun",
+  "reply": "Yarın 13:00: “You alright?” selamına ne denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
  },
  {
   "n": 196,
@@ -3020,6 +3080,14 @@
   "topic": "İngilizce"
  },
  {
+  "n": 475,
+  "date": "2026-12-09",
+  "time": "11:00",
+  "series": "Bunu Biliyor muydun?",
+  "topic": "İngilizce",
+  "text": "Bunu biliyor muydun? 🍦\nBu İngilizce kelimeler Türkçeden geçti:\n\nyogurt ← yoğurt\nkiosk ← köşk\nkismet ← kısmet\ncaviar ← havyar\nshish kebab ← şiş kebap\n\nKiosk İngilizcede artık gazete ya da bilet satılan küçük büfe demek. Başka bildiğin var mı? Yorumlara yaz, listeyi birlikte uzatalım."
+ },
+ {
   "n": 410,
   "date": "2026-12-09",
   "time": "13:00",
@@ -3032,7 +3100,8 @@
   "spoiler": [
    "B. Emir kipi İngilizcede sert duyulur, ricada Could you…? kullanılır."
   ],
-  "src": "r11-quiz-salt"
+  "src": "r11-quiz-salt",
+  "reply": "Yarın 13:00: yaşını söylerken yapılan hata. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
  },
  {
   "n": 204,
@@ -3156,6 +3225,14 @@
   "topic": "İngilizce"
  },
  {
+  "n": 476,
+  "date": "2026-12-11",
+  "time": "11:00",
+  "series": "Bunu Biliyor muydun?",
+  "topic": "İngilizce",
+  "text": "Bunu biliyor muydun? 😵\nİngilizcede “ough” hep aynı yazılıyor ama en az 7 farklı okunuyor:\n\nthough (dou)\nthrough (thruu)\ntough (taf)\ncough (kof)\nbough (bau)\nthought (thoot)\nthorough (thara)\n\nYazıldığı gibi okunmayan bir dil öğrendiğimiz için yanlış telaffuz çok normal. Senin en çok takıldığın kelime hangisi?"
+ },
+ {
   "n": 412,
   "date": "2026-12-11",
   "time": "13:00",
@@ -3165,7 +3242,8 @@
   "video": "medya:v3/r13-vs-sasirma.mp4",
   "fallback_img": "medya:v3/r13-vs-sasirma.jpg",
   "alt": "Goof'lu animasyon: şaşırınca kullanılan Türkçe kalıplar ve doğal İngilizce karşılıkları.",
-  "src": "r13-vs-sasirma"
+  "src": "r13-vs-sasirma",
+  "reply": "Yarın 13:00: “Eline sağlık” nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
  },
  {
   "n": 212,
@@ -3246,7 +3324,8 @@
   "video": "medya:v3/r14-nasil-elinesaglik.mp4",
   "fallback_img": "medya:v3/r14-nasil-elinesaglik.jpg",
   "alt": "Goof'lu animasyon: “Eline sağlık” için üç İngilizce karşılık.",
-  "src": "r14-nasil-elinesaglik"
+  "src": "r14-nasil-elinesaglik",
+  "reply": "Yarın 13:00: biri hapşırınca ne denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
  },
  {
   "n": 216,
@@ -3285,6 +3364,15 @@
   "topic": "İngilizce"
  },
  {
+  "n": 477,
+  "date": "2026-12-13",
+  "time": "11:00",
+  "series": "Bunu Biliyor muydun?",
+  "topic": "İngilizce",
+  "text": "Bunu biliyor muydun? 🔪\nknife, knee, know, knock... Bu kelimelerdeki k bir zamanlar okunuyordu.\n\nEski İngilizcede “knee” k'si de duyularak söylenirdi. 1600'lerden sonra k sesi düştü ama yazım değişmedi.\n\nYani İngilizce yazım, eski telaffuzun fotoğrafı gibi. Sen “knife”ı ilk gördüğünde nasıl okumuştun? 😄",
+  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜"
+ },
+ {
   "n": 414,
   "date": "2026-12-13",
   "time": "13:00",
@@ -3297,7 +3385,8 @@
   "spoiler": [
    "Bless you! Çok yaşa'nın karşılığı bu. Hapşıran da Thanks! der."
   ],
-  "src": "r15-pov-blessyou"
+  "src": "r15-pov-blessyou",
+  "reply": "Yarın 13:00: uygulamadan bir sahne: drink mi, drinks mi? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
  },
  {
   "n": 220,
@@ -3336,6 +3425,14 @@
   "topic": "İngilizce"
  },
  {
+  "n": 478,
+  "date": "2026-12-14",
+  "time": "11:00",
+  "series": "Bunu Biliyor muydun?",
+  "topic": "İngilizce",
+  "text": "Bunu biliyor muydun? 🙃\n“Nice” bugün “hoş, iyi” demek ama yüzyıllar önce “cahil, aptal” demekti.\n\nLatince “nescius” (bilmeyen) kelimesinden geldi. Zamanla anlamı “aşırı titiz”e, sonra “ince, hoş”a kaydı.\n\nKelimelerin de hayatı değişiyor yani. Sence Türkçede anlamı tamamen değişmiş bir kelime var mı?"
+ },
+ {
   "n": 415,
   "date": "2026-12-14",
   "time": "13:00",
@@ -3348,7 +3445,8 @@
   "spoiler": [
    "drinks. He, she, it ile geniş zamanda fiil -s alır."
   ],
-  "src": "r16-urun-drinks"
+  "src": "r16-urun-drinks",
+  "reply": "Yarın 13:00: ışığı açmak: open mı, turn on mı? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
  },
  {
   "n": 224,
@@ -3432,7 +3530,8 @@
   "spoiler": [
    "Can you turn on the light? Işık ve cihazlarda turn on / turn off denir."
   ],
-  "src": "r17-hata-light"
+  "src": "r17-hata-light",
+  "reply": "Yarın 13:00: kafede doğal sipariş. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
  },
  {
   "n": 228,
@@ -3471,6 +3570,14 @@
   "topic": "İngilizce"
  },
  {
+  "n": 479,
+  "date": "2026-12-16",
+  "time": "11:00",
+  "series": "Bunu Biliyor muydun?",
+  "topic": "İngilizce",
+  "text": "Bunu biliyor muydun? 🏃\nOxford İngilizce Sözlüğü'nde tek başına “run” fiilinin 600'den fazla anlamı var.\n\nrun a company = şirket yönetmek\nrun out of time = vakti tükenmek\nmy nose is running = burnum akıyor\nthe show ran for years = gösteri yıllarca sürdü\n\nBu yüzden kelimeyi tek tek değil, kalıp içinde öğrenmek işe yarıyor. Sen “run”ı en çok hangi anlamda duyuyorsun?"
+ },
+ {
   "n": 417,
   "date": "2026-12-16",
   "time": "13:00",
@@ -3483,7 +3590,8 @@
   "spoiler": [
    "B. I want talepkâr duyulur; siparişte Can I get…? ya da I'd like… dersin."
   ],
-  "src": "r18-quiz-latte"
+  "src": "r18-quiz-latte",
+  "reply": "Yarın 13:00: “Afiyet olsun” nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
  },
  {
   "n": 232,
@@ -3564,7 +3672,8 @@
   "video": "medya:v3/r19-nasil-afiyet.mp4",
   "fallback_img": "medya:v3/r19-nasil-afiyet.jpg",
   "alt": "Goof'lu animasyon: “Afiyet olsun” için üç İngilizce karşılık.",
-  "src": "r19-nasil-afiyet"
+  "src": "r19-nasil-afiyet",
+  "reply": "Yarın 13:00: “explain me” hatası. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
  },
  {
   "n": 236,
@@ -3601,6 +3710,14 @@
   "text": "Arkadaşın ilk buluşmasını anlatıyor: “Garsona çok kaba davrandı ama aslında iyi biri.”\n\nCevabın tek cümle:\n👉 “That's a red flag.” 🚩\n= Bu bir tehlike işareti.\n\nİlişkide, iş yerinde, ev ararken... Her yerde işine yarar.\n\nTersi de var:\n“green flag” = iyiye işaret ✅\n\nSence en büyük red flag ne?",
   "reply": null,
   "topic": "İngilizce"
+ },
+ {
+  "n": 480,
+  "date": "2026-12-18",
+  "time": "11:00",
+  "series": "Bunu Biliyor muydun?",
+  "topic": "İngilizce",
+  "text": "Bunu biliyor muydun? ☎️\n“Hello” bugünkü yaygınlığını telefona borçlu.\n\nTelefon icat edildiğinde nasıl açılacağı tartışıldı. Graham Bell “Ahoy!” demeyi önerdi, Thomas Edison “Hello!”yu. Kazanan Edison oldu ve “hello” selamın kendisi hâline geldi.\n\nDüşünsene, bugün herkes telefonu “Ahoy!” diye açabilirdi 😄 Sen telefonu İngilizce nasıl açıyorsun?"
  },
  {
   "n": 419,
@@ -3737,6 +3854,15 @@
   "topic": "İngilizce"
  },
  {
+  "n": 481,
+  "date": "2026-12-20",
+  "time": "11:00",
+  "series": "Bunu Biliyor muydun?",
+  "topic": "İngilizce",
+  "text": "Bunu biliyor muydun? 🔠\nİngilizcede her zaman büyük harfle yazılan tek zamir “I”.\n\nyou, he, she, we... hepsi cümle ortasında küçük. Ama “I” hep büyük. En yaygın açıklama: Orta Çağ'da tek başına duran küçük “i” yazıda kayboluyordu, okunsun diye büyütüldü.\n\nTürkçede “ben” için böyle bir kural yok. Mesaj yazarken sen de “i” mi yazıyorsun? 😄",
+  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜"
+ },
+ {
   "n": 421,
   "date": "2026-12-20",
   "time": "13:00",
@@ -3746,7 +3872,8 @@
   "video": "medya:v3/r22-vs-telefon.mp4",
   "fallback_img": "medya:v3/r22-vs-telefon.jpg",
   "alt": "Goof'lu animasyon: telefonda Türk usulü cümleler ve doğal İngilizce karşılıkları.",
-  "src": "r22-vs-telefon"
+  "src": "r22-vs-telefon",
+  "reply": "Yarın 13:00: “Kusura bakma” nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
  },
  {
   "n": 248,
@@ -3785,6 +3912,14 @@
   "topic": "İngilizce"
  },
  {
+  "n": 482,
+  "date": "2026-12-21",
+  "time": "11:00",
+  "series": "Bunu Biliyor muydun?",
+  "topic": "İngilizce",
+  "text": "Bunu biliyor muydun? 🐭\n“Muscle” (kas) Latincede “küçük fare” demek.\n\nLatince “musculus” = küçük fare. Romalılar kasılan bir kasın deri altında kıpırdayan bir fareye benzediğini düşünmüş.\n\nBir dahaki sporda aklına gelecek 😄 Sence hangi İngilizce kelimenin hikâyesi daha ilginçtir?"
+ },
+ {
   "n": 422,
   "date": "2026-12-21",
   "time": "13:00",
@@ -3794,7 +3929,8 @@
   "video": "medya:v3/r23-nasil-kusura.mp4",
   "fallback_img": "medya:v3/r23-nasil-kusura.jpg",
   "alt": "Goof'lu animasyon: “Kusura bakma” için üç İngilizce karşılık.",
-  "src": "r23-nasil-kusura"
+  "src": "r23-nasil-kusura",
+  "reply": "Yarın 13:00: “She work” hatası. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
  },
  {
   "n": 252,
@@ -3918,6 +4054,14 @@
   "topic": "İngilizce"
  },
  {
+  "n": 483,
+  "date": "2026-12-23",
+  "time": "11:00",
+  "series": "Bunu Biliyor muydun?",
+  "topic": "İngilizce",
+  "text": "Bunu biliyor muydun? 🧴\n“Shampoo” aslında Hintçede “bastır, ov” demek.\n\n1700'lerde İngilizler Hindistan'daki masajı tanıdı; kelime önce masaj, sonra saç yıkama anlamına geçti.\n\npajamas, bungalow ve jungle da Hindistan'dan gelen kelimeler. Sen bunlardan hangisinin yabancı köklü olduğunu biliyordun?"
+ },
+ {
   "n": 424,
   "date": "2026-12-23",
   "time": "13:00",
@@ -3930,7 +4074,8 @@
   "spoiler": [
    "A. Discuss zaten “hakkında konuşmak” demek, about almaz: discuss the plan."
   ],
-  "src": "r25-quiz-discuss"
+  "src": "r25-quiz-discuss",
+  "reply": "Yarın 13:00: sınavı geçen arkadaşa ne yazılır? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
  },
  {
   "n": 260,
@@ -4051,6 +4196,14 @@
   "topic": "İngilizce"
  },
  {
+  "n": 484,
+  "date": "2026-12-25",
+  "time": "11:00",
+  "series": "Bunu Biliyor muydun?",
+  "topic": "İngilizce",
+  "text": "Bunu biliyor muydun? ⌨️\n“The quick brown fox jumps over the lazy dog.” Bu cümlede İngilizcedeki 26 harfin hepsi var.\n\nKlavye ve yazı tipi denemelerinde bu yüzden kullanılıyor. Türkçede de var:\n“Pijamalı hasta yağız şoföre çabucak güvendi.” 29 harfin hepsi bu cümlede.\n\nSen de dene: tüm harfleri kullanan kısa bir İngilizce cümle kurabilir misin?"
+ },
+ {
   "n": 426,
   "date": "2026-12-25",
   "time": "13:00",
@@ -4063,7 +4216,8 @@
   "spoiler": [
    "People are very friendly here. People çoğuldur, is değil are alır."
   ],
-  "src": "r27-hata-people"
+  "src": "r27-hata-people",
+  "reply": "Yarın 13:00: “Hayırlı olsun” nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
  },
  {
   "n": 268,
@@ -4184,6 +4338,15 @@
   "topic": "İngilizce"
  },
  {
+  "n": 485,
+  "date": "2026-12-27",
+  "time": "11:00",
+  "series": "Bunu Biliyor muydun?",
+  "topic": "İngilizce",
+  "text": "Bunu biliyor muydun? 🧍\n“Queue” (sıra, kuyruk) beş harf ama tek bir harf gibi okunuyor: “Q” (kyuu).\n\nİlk harften sonraki dört harf hiç ses vermiyor. İngiltere'de çok kullanılır: “Please join the queue.” = Lütfen sıraya girin. ABD'de daha çok “line” denir.\n\nSence İngilizcede okunuşu en şaşırtıcı kelime hangisi? 😄",
+  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜"
+ },
+ {
   "n": 428,
   "date": "2026-12-27",
   "time": "13:00",
@@ -4193,7 +4356,8 @@
   "video": "medya:v3/r29-vs-nezaket.mp4",
   "fallback_img": "medya:v3/r29-vs-nezaket.jpg",
   "alt": "Goof'lu animasyon: nezaket kalıplarında kelimesi kelimesine çeviriler ve doğruları.",
-  "src": "r29-vs-nezaket"
+  "src": "r29-vs-nezaket",
+  "reply": "Yarın 13:00: uygulamadan bir sahne: wait for. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
  },
  {
   "n": 276,
@@ -4245,7 +4409,8 @@
   "spoiler": [
    "for. Birini ya da bir şeyi beklerken wait for denir."
   ],
-  "src": "r30-urun-waiting"
+  "src": "r30-urun-waiting",
+  "reply": "Yarın 13:00: depends of mu, depends on mu? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
  },
  {
   "n": 280,
@@ -4330,7 +4495,8 @@
   "spoiler": [
    "It depends on the weather. Depend her zaman on ile kullanılır."
   ],
-  "src": "r31-hata-depends"
+  "src": "r31-hata-depends",
+  "reply": "Yarın 13:00: “Bakarım” İngilizcede nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
  },
  {
   "n": 284,
@@ -4380,7 +4546,8 @@
   "spoiler": [
    "Maybe! I'll see how I feel."
   ],
-  "src": "r32-pov-bakarim"
+  "src": "r32-pov-bakarim",
+  "reply": "Yarın 13:00: yılın 5 kalıbı tek yerde. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
  },
  {
   "n": 288,

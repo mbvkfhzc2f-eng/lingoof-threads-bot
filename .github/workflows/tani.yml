@@ -1,0 +1,34 @@
+name: Threads tanı
+
+# Salt okunur: token izinleri, yanıtlarımızın okunup okunamadığı, arama erişimi. Hiçbir şey paylaşmaz.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tani:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+
+      - name: Önbellekteki token
+        uses: actions/cache/restore@v4
+        with:
+          path: .thtok
+          key: thtok-${{ github.run_id }}
+          restore-keys: thtok-
+
+      - name: Token'ı aç
+        env:
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+        run: python3 token_store.py load
+
+      - name: Tanı
+        env:
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+        run: python3 tani.py

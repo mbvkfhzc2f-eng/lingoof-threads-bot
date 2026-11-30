@@ -4,6 +4,17 @@ LINGOOF'un Threads planını kendi kendine paylaşır: **18 Ekim (açılış) �
 
 **29 Kasım'dan itibaren günlük düzen** (28 Kasım'daki veri analizine göre yenilendi, ayrıntı: `plan/aralik_v3.py`). **İçerik:** `ICERIK_STANDARDI.md` bağlayıcı; 29 Kasım'da klasik örnekler (I am agree, bored/boring, raining cats and dogs, Kolay gelsin → Let it come easy…) plandan çıkarıldı, yerine güncel ve gerçek içerik geldi (`plan/guncel_v1.py`). Haftalık temalar: 30 Kasım Work & Travel · 7 Aralık 2026'nın İngilizcesi · 14 Aralık dizi ve internet · 21 Aralık Erasmus · 28 Aralık yılsonu.
 
+**1 Aralık'tan itibaren: kanca, zincir ve pazar döngüsü** (ayrıntı: `plan/kanca_v1.py`). Yazan herkes önce
+`MARKA.md` (kime, ne, ses, izinli iddialar) ve `HOOKLAR.md` (kanca yöntemi, kanıtlanmış açılışlar, kazananlar günlüğü)
+dosyalarını okur.
+- **Kanca önce:** Her gönderinin ilk satırı kancadır; seri adı tek başına ilk satır olamaz ve her gönderide `hook_tipi`
+  var. Plan denetimi ikisini de denetler. 37 açılış yeniden yazıldı; istatistikte "Kanca tipine göre" tablosu var.
+- **Zincir:** `chain` alanlı gönderilerin parçaları ana gönderinin altına sırayla eklenir (Threads 1/7, 2/7... diye
+  gösterir). İlk örnekler: yeni sabit gönderi #501 "Buradan başla" (1 Aralık 15:30), #188 (5 Aralık), #261 (23 Aralık).
+- **Pazar döngüsü:** Claude'un **LINGOOF Threads pazar döngüsü** görevi her pazar `python3 haftalik.py` ile haftanın
+  kazananlarını ve kaybedenlerini çıkarır, nedenlerini `HOOKLAR.md`'ye yazar, gelecek haftanın zayıf açılışlarını 10
+  kanca yöntemiyle yeniden yazar ve kurallara göre planı ayarlar (video kuralı, zayıf seriler, zincir sayısı).
+
 | Saat | Ne | Neden |
 |---|---|---|
 | 09:00 | Günün cümlesi: haftanın temasından gerçek bir sahne ve soru | Sabah en çok görülen saat |
@@ -19,7 +30,7 @@ LINGOOF'un Threads planını kendi kendine paylaşır: **18 Ekim (açılış) �
 - Bir biçim olmazsa gönderi kaybolmaz: video olmazsa kapak görseliyle, carousel olmazsa ilk görselle, o da olmazsa metin olarak gider. Spoiler kabul edilmezse cevap ilk yoruma taşınır. Anket oluşturulamazsa seçenekler metne yazılır.
 - Token GH_PAT gerekmeden canlı kalır (aşağıda).
 - Sohbetlere katılma: Claude'un yanıt görevi günde iki kez yorumlarımızı yanıtlar ve dil öğrenmeyi konuşan gönderilere faydalı yanıtlar yazar. Ölçüme göre hesabın görüntülenmesinin yaklaşık 4/5'i bu yanıtlardan geliyor (ayrıntılar aşağıda).
-- Profil: sabit "Buradan başla" gönderisi (#500), biyografi ve takipli App Store linki (`?ct=th-bio`), ilgi alanları: ingilizce, dil öğrenme.
+- Profil: sabit "Buradan başla" gönderisi (1 Aralık'tan itibaren #501 zinciri: saat çizelgesi yerine en çok okunan notlarımız; eski #500 sabitten kalkar), biyografi ve takipli App Store linki (`?ct=th-bio`), ilgi alanları: ingilizce, dil öğrenme.
 
 ## Kurulum (bir kerelik, ~15 dakika)
 
@@ -48,9 +59,11 @@ Deponun **Settings › Secrets and variables › Actions › New repository secr
   - `img` / `alt`: tek görsel (`img/` klasöründen, ör. `v3/th-is.jpg`).
   - `spoiler`: metindeki cevabın birebir aynısı (liste). Threads'te üstü kapalı görünür, dokununca açılır. Spoiler'dan önce emoji olmamalı.
   - `poll`: 2–4 seçenekli anket (her seçenek en fazla 25 bayt).
-- `config.json`: `app_store_url`, `media_base_url` (medya dalının adresi), `video_base_url` (videolar için farklı bir adres gerekirse), `grace_hours`, `reply_delay_seconds`.
+  - `hook_tipi`: ilk satırın kanca tipi (sahne, soru, hata, merak, liste, fayda, karşıt, duygu, diğer; `HOOKLAR.md`). 1 Aralık'tan itibaren zorunlu.
+  - `chain`: zincir parçaları (1–9 metin, her biri ≤ 500). Parçalar ana gönderiden sonra sırayla, her biri bir öncekinin altına eklenir; `{LINK}` yalnızca son parçada olabilir. Zincirli gönderide `reply` ve `spoiler` kullanılmaz. Bir parça hata verirse sonraki çalıştırma 6 saat içinde kaldığı yerden devam eder.
+- `config.json`: `app_store_url`, `media_base_url` (medya dalının adresi), `video_base_url` (videolar için farklı bir adres gerekirse), `grace_hours`, `reply_delay_seconds`, `chain_delay_seconds` (zincir parçaları arası, varsayılan 20 saniye).
 - `plan/medya.json`: medya dalındaki dosyaların listesi; plan denetimi bununla karşılaştırır.
-- Plan denetimi: `python3 bot.py --check` (metin uzunluğu, spoiler, medya, eski görsel, ana metinde link).
+- Plan denetimi: `python3 bot.py --check` (metin ve zincir uzunluğu, spoiler, medya, eski görsel, ana metinde link, günde birden fazla linkli gönderi, seri adıyla açılan ilk satır, eksik `hook_tipi`).
 - **Deneme:** Actions › Threads paylaşımı › Run workflow, "Deneme" işaretli: sıradaki gönderi, plan denetimi ve önümüzdeki 3 günün medya adresleri.
 - **Doğrula:** aynı yerde "Deneme"nin işaretini kaldırıp "Doğrula"yı işaretle: sıradaki medyalı gönderilerin (ya da yazdığın numaraların) konteynerleri Meta'da oluşturulur ama **yayımlanmaz**. Videonun, carousel'ın ve spoiler'ın kabul edilip edilmediğini gösterir.
 - Durdurmak için: **Actions › Threads paylaşımı › ⋯ › Disable workflow**. Tekrar açınca o günün tarihinden devam eder.
@@ -61,8 +74,10 @@ Deponun **Settings › Secrets and variables › Actions › New repository secr
 - Son 7 gün ile önceki 7 günün karşılaştırması (ortalama/medyan görüntülenme, yorum, yeni takipçi)
 - **Link tıklamaları:** App Store linkine planın başından beri kaç kez tıklandığı (Threads API `clicks` metriği) ve son 7 gün
 - **Hesap görüntülenmeleri:** hesap düzeyindeki görüntülenme; kendi gönderilerimizden çok yüksekse farkı büyük olasılıkla yanıtlarımız getiriyor
-- Biçime (metin, görsel, video, carousel, anket, link), seriye, saate ve güne göre tablolar; en çok görülen ve en çok yorum alan 10 gönderi
+- **Kanca tipine göre** (son 14 gün ve tümü); biçime (metin, görsel, video, carousel, anket, zincir, link), seriye, saate ve güne göre tablolar; en çok görülen ve en çok yorum alan 10 gönderi
 - `insights.json`: ham veri, günlük takipçi, günlük tıklama toplamı
+- `python3 insights.py --rapor`: API'ye gitmeden mevcut veriden `insights.md`'yi yeniden yazar (plan değişince tablolar güncellensin).
+- `python3 haftalik.py`: pazar döngüsünün veri özeti (bu hafta ile önceki hafta, takipçiye dönüşüm, kazananlar, en zayıflar, en iyi yanıtlar, son 14 günün tabloları, gelecek haftanın planı ve uyarıları, video kuralı). `--json` ile JSON, `--tarih 2026-12-06` ile o güne göre.
 
 Bunun için token'da `threads_manage_insights` izni olmalı (var). İzin yoksa iş akışı yalnızca uyarı verir, paylaşımlar etkilenmez. Hemen denemek için: **Actions › Threads istatistikleri › Run workflow**.
 

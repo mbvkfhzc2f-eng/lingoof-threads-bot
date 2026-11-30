@@ -2474,7 +2474,8 @@
   "series": "Günün Cümlesi",
   "img": null,
   "text": "İşveren soruyor: “Why do you want this job?”\n\n“Because I want to travel” tek başına zayıf kalır; işveren önce bir çalışma arkadaşı arıyor 😄\n\n👉 “I enjoy working with people, and I'm not afraid of busy days.” = İnsanlarla çalışmayı seviyorum, yoğun günlerden korkmam.\n👉 “I want to use my English every day.” = İngilizcemi her gün kullanmak istiyorum.\n\nGezmek de bir sebep, ama cümlenin sonunda gelsin. Sen nasıl cevap verirdin?",
-  "topic": "Work and Travel"
+  "topic": "Work and Travel",
+  "hook_tipi": "sahne"
  },
  {
   "n": 450,
@@ -2508,7 +2509,8 @@
    "Kaydet, gönder, yorum yap"
   ],
   "src": "k01-wat-mulakat",
-  "reply": "Erasmus+, Work & Travel ve iş görüşmesi yolları LINGOOF'ta: önce hazırlan, sonra Goof'la prova yap 💜 {LINK}"
+  "reply": "Erasmus+, Work & Travel ve iş görüşmesi yolları LINGOOF'ta: önce hazırlan, sonra Goof'la prova yap 💜 {LINK}",
+  "hook_tipi": "fayda"
  },
  {
   "n": 402,
@@ -2524,7 +2526,25 @@
   "spoiler": [
    "B. Gen Z İngilizcesinde “cooked” = yandım, işim bitti. Yorgunluk için de olur: “Long day. I'm cooked.”"
   ],
-  "reply": "Yarın 13:00: uygulamadan bir sahne: on mute. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
+  "reply": "Yarın 13:00: uygulamadan bir sahne: on mute. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "hook_tipi": "sahne"
+ },
+ {
+  "n": 501,
+  "date": "2026-12-01",
+  "time": "15:30",
+  "series": "Buradan Başla",
+  "topic": "İngilizce",
+  "hook_tipi": "duygu",
+  "text": "Okulda yıllarca İngilizce gördün ama konuşurken donuyorsan doğru yerdesin 💜\n\nBurada her gün gerçek hayattan bir sahne, işine yarayacak bir cümle ve hatanın Türkçe nedeni var. Yorumlara İngilizce yazarsan bakar, gerekirse nedenini söyleyerek düzeltiriz.\n\nEn çok okunan notlarımızla başla 👇",
+  "chain": [
+   "Kelime değil, kalıp topla 🧩\n\nKelime kelime konuşunca beynin önce Türkçe kurup sonra çeviriyor; yavaşlık buradan geliyor. Kalıpta tek parçayı değiştirmen yeter:\n\n“Could I get...?” = ...alabilir miyim?\n“Do you mind if I...?” = ...sam sorun olur mu?\n“I'm not sure, but...” = Emin değilim ama...",
+   "Otel resepsiyonu. Valizler elinde, sıra sende 🏨\n\n“Hi, I have a reservation under the name Kaya.”\n= Merhaba, Kaya adına bir rezervasyonum var.\n\n“under the name” = ... adına. Görevli “What name is it under?” diye sorarsa kısa cevap: “It's under Kaya.” ✅",
+   "Mülakatın ilk sorusu çoğu zaman “Tell me about yourself.” Ezber paragraf yerine 3 cümle:\n\nŞimdi: “I'm a third-year tourism student.”\nGeçmiş: “Last summer, I worked at a café.”\nGelecek: “This summer, I want to work in a busy team.”\n\nKendi bilgilerinle bir kez sesli söyle 🎙️",
+   "Türkçe konuşurken araya İngilizce kelime giriyorsa bunun bir adı var: code-switching 🔀\n\nİki dil konuşanlarda çok yaygın ve doğal bir durum.\n\nİngilizce konuşurken Türkçe kelimeye kaçıyorsan da durma, cümleyi bitir. Sonra o kelimenin İngilizcesini not al.",
+   "Bazı İngilizce kelimeler Türkçeden geçmiş 🤓\n\nyoğurt → “yogurt”\nköşk → “kiosk” (Fransızca üzerinden)\ntülbent → “tulip” (lale): çiçek, tülbentten bir sarığa benzetilmiş 🌷\n\nYani İngilizceye sandığın kadar yabancı değilsin 😄",
+   "Her gün yeni bir sahne, bir cümle ve hatanın Türkçe nedeni. Takip et, kaçırma 💜\n\nYorumlara İngilizce bir cümle yaz; hata varsa nedenini Türkçe söyleyerek düzeltelim. Hata yap. Düzelt. Devam et.\n\nGoof'la sesli pratik için iPhone uygulamamızın linki profilde."
+  ]
  },
  {
   "n": 172,
@@ -2534,7 +2554,8 @@
   "img": null,
   "text": "Mülakat başladı, heyecanlısın. İlk cümlen:\n“Sorry, my English is not very good.”\n\nİddia: Mülakata böyle başlamak iyi bir fikir.\n\nDoğru mu, yanlış mı? 🤔 Tahminini yaz, açıklaması ilk yorumda 👇",
   "reply": "Yanlış ❌ Özürle başlamak, daha ilk saniyede “zayıf noktama bak” demek.\n✅ Bunun yerine: “I'm still improving my English, so I might ask you to repeat something.” = İngilizcemi geliştiriyorum, bir şeyi tekrar etmenizi isteyebilirim.\nHem dürüst hem özgüvenli. Soruyu anlamazsan: “Could you rephrase that?” = Başka şekilde sorar mısınız?",
-  "topic": "Work and Travel"
+  "topic": "Work and Travel",
+  "hook_tipi": "sahne"
  },
  {
   "n": 173,
@@ -2542,8 +2563,9 @@
   "time": "21:00",
   "series": "Mini Diyalog",
   "img": null,
-  "text": "Work & Travel mülakatı, Zoom 💻\n\nİşveren: The job is mostly night shifts. Is that okay?\nEce: That works for me. I'm flexible.\nİşveren: Do you have any experience in food service?\nEce: Yes, I worked at a café in Kadıköy last summer.\n\n📝 “That works for me.” = Bana uyar.\n📝 “I'm flexible.” = Esneğim, saatler sorun değil.\n📝 “food service” = yiyecek-içecek hizmeti.",
-  "topic": "Work and Travel"
+  "text": "Work & Travel mülakatında işveren vardiyayı sorunca “Yes” yerine bunu de 💻\n\nİşveren: The job is mostly night shifts. Is that okay?\nEce: That works for me. I'm flexible.\nİşveren: Do you have any experience in food service?\nEce: Yes, I worked at a café in Kadıköy last summer.\n\n📝 “That works for me.” = Bana uyar.\n📝 “I'm flexible.” = Esneğim, saatler sorun değil.\n📝 “food service” = yiyecek-içecek hizmeti.",
+  "topic": "Work and Travel",
+  "hook_tipi": "fayda"
  },
  {
   "n": 174,
@@ -2553,7 +2575,8 @@
   "img": null,
   "text": "Work & Travel'da kafede çalışıyorsun. Müşteri: “Can I get a large iced latte with oat milk?” ☕\n\nHazır cevaplar:\n👉 “Coming right up!” = Hemen geliyor!\n👉 “Can I get a name for the order?” = Sipariş için isminizi alabilir miyim?\n👉 “For here or to go?” = Burada mı, paket mi?\n\nİngiltere'de son soru: “Eat in or take away?”",
   "reply": "Bu sefer müşteri sensin: LINGOOF'ta barista Goof soruyor, “Hey! What can I get for you?” Cevap senden ☕\n👉 {LINK}",
-  "topic": "Work and Travel"
+  "topic": "Work and Travel",
+  "hook_tipi": "sahne"
  },
  {
   "n": 471,
@@ -2561,8 +2584,9 @@
   "time": "11:00",
   "series": "Bunu Biliyor muydun?",
   "topic": "İngilizce",
-  "text": "Bunu biliyor muydun? 📝\nTOEFL iBT artık 120 üzerinden değil. 21 Ocak 2026'dan beri puanlar 1–6 arası, yarımşar puanlık bantlarla veriliyor ve CEFR (A1–C2) seviyeleriyle hizalı.\n\nGeçiş döneminde, Ocak 2028'e kadar, belgede eski 0–120 karşılığı da yazıyor.\n\nReading ve Listening bölümleri de artık uyarlanabilir: ilk kısımdaki performansına göre ikinci kısım zorlaşıyor ya da kolaylaşıyor.\n\nSen hangi sınava hazırlanıyorsun: TOEFL, IELTS, YDS?",
-  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜"
+  "text": "“TOEFL'dan kaç aldın?” sorusunun cevabı artık 1 ile 6 arasında bir sayı 📝\n\nTOEFL iBT 21 Ocak 2026'dan beri 120 üzerinden değil; puanlar yarımşar puanlık bantlarla veriliyor ve CEFR (A1–C2) seviyeleriyle hizalı.\n\nGeçiş döneminde, Ocak 2028'e kadar, belgede eski 0–120 karşılığı da yazıyor.\n\nReading ve Listening bölümleri de artık uyarlanabilir: ilk kısımdaki performansına göre ikinci kısım zorlaşıyor ya da kolaylaşıyor.\n\nSen hangi sınava hazırlanıyorsun: TOEFL, IELTS, YDS?",
+  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜",
+  "hook_tipi": "merak"
  },
  {
   "n": 403,
@@ -2578,7 +2602,8 @@
   "spoiler": [
    "on. “You're on mute” = mikrofonun kapalı, dilsiz demek değil. Açınca: “Sorry, I was on mute.”"
   ],
-  "reply": "Yarın 13:00: “Nazar değmesin” nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
+  "reply": "Yarın 13:00: “Nazar değmesin” nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "hook_tipi": "sahne"
  },
  {
   "n": 176,
@@ -2587,7 +2612,8 @@
   "series": "Gerçek Hayat Sahnesi",
   "img": null,
   "text": "Otelde çalışıyorsun. Bir misafir resepsiyona geliyor, sinirli: “Excuse me, my room hasn't been cleaned!” 😤\n\nSakin kal, üç adım:\n👉 “I'm so sorry about that.” = Bunun için çok üzgünüm.\n👉 “Let me fix that right away.” = Hemen ilgileniyorum.\n👉 “I'll let my manager know.” = Müdürüme de haber vereceğim.\n\n“It's not my fault” ise kesinlikle yasak 😄 Sen olsan ne derdin?",
-  "topic": "Work and Travel"
+  "topic": "Work and Travel",
+  "hook_tipi": "sahne"
  },
  {
   "n": 177,
@@ -2598,7 +2624,8 @@
   "poll": null,
   "text": "Sohbet neden iki cümlede bitiyor? Çünkü cevap verip susuyoruz 😅\n\nÇözüm: takip sorusu.\nBiri “I went to Rome last week.” dediğinde:\n👉 “Oh really? How was it?” = Gerçekten mi? Nasıldı?\n👉 “What was the best part?” = En güzel kısmı neydi?\n\nKarşındaki anlatmaya devam eder, sen de dinlerken rahatlarsın. Goof'un herkesle saatlerce sohbet etmesinin sırrı bu 😄\nYarın bir sohbette tek bir takip sorusu dene.",
   "reply": null,
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "hata"
  },
  {
   "n": 178,
@@ -2609,7 +2636,8 @@
   "poll": null,
   "text": "Tanımadığın biriyle sohbet açmanın en tatlı yolu: küçük, içten bir iltifat 😊\n\n“I love your jacket! Where did you get it?”\n= Ceketine bayıldım! Nereden aldın?\n\nAsıl sihir ikinci soruda. Karşındaki “Thanks!” deyip geçmez, ceketin hikâyesini anlatmaya başlar ve sohbet kendiliğinden açılır.\n\nÇoğul şeylerde “it” yerine “them” gelir:\n“I love your shoes! Where did you get them?”",
   "reply": null,
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "fayda"
  },
  {
   "n": 451,
@@ -2643,7 +2671,8 @@
    "Kaydet, gönder, yorum yap"
   ],
   "src": "k02-toplanti",
-  "reply": "Bu sahneyi LINGOOF'ta Goof'la sesli prova edebilirsin: Goof Talk AI'da sen konuşursun, Goof cevap verir 🎙️ Ücretsiz indir: {LINK}"
+  "reply": "Bu sahneyi LINGOOF'ta Goof'la sesli prova edebilirsin: Goof Talk AI'da sen konuşursun, Goof cevap verir 🎙️ Ücretsiz indir: {LINK}",
+  "hook_tipi": "liste"
  },
  {
   "n": 404,
@@ -2656,7 +2685,8 @@
   "fallback_img": "medya:v3/g05-nasil-nazar.jpg",
   "alt": "Goof'lu animasyon: “Nazar değmesin” için üç doğal İngilizce karşılık.",
   "src": "g05-nasil-nazar",
-  "reply": "Yarın 13:00: “Who's down?” sorusuna cevap. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
+  "reply": "Yarın 13:00: “Who's down?” sorusuna cevap. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "hook_tipi": "soru"
  },
  {
   "n": 180,
@@ -2665,7 +2695,8 @@
   "series": "Kelime Kutusu",
   "img": null,
   "text": "Kelime kutusu 📦 Work & Travel ilanlarında göreceğin 5 iş:\n\n1. “lifeguard” = cankurtaran\n2. “server” = garson (ABD'de çok yaygın, cinsiyetsiz)\n3. “housekeeper” = kat görevlisi\n4. “line cook” = mutfakta hat aşçısı\n5. “ride operator” = lunaparkta oyuncak operatörü\n\nSen hangisinde çalışmak isterdin?",
-  "topic": "Work and Travel"
+  "topic": "Work and Travel",
+  "hook_tipi": "liste"
  },
  {
   "n": 181,
@@ -2676,7 +2707,8 @@
   "poll": null,
   "text": "Biri kıyafetini övdüğünde ilk refleksin ne?\n“Yok yaa, eski bu.” 😄\n“Ucuzdu ya, öylesine aldım.”\n\nBizde bu bir alçakgönüllülük işareti. İngilizcede ise iltifatı geri çevirmek biraz garip durur, karşındaki ne diyeceğini bilemez.\n\nEn iyisi gülümse ve kabul et:\n“Thanks, that's so nice of you!”\n= Teşekkürler, çok naziksin!\n\nSohbet sürsün istersen bir cümle ekle: “I got it in Kadıköy.” 💜",
   "reply": null,
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "soru"
  },
  {
   "n": 182,
@@ -2685,7 +2717,8 @@
   "series": "Günün Cümlesi",
   "img": null,
   "text": "Mülakatta bir soruyu anlamadın. “What?” demek sert durur, “I don't understand” de konuşmayı kapatır.\n\n👉 “Sorry, could you rephrase that?” = Pardon, başka şekilde sorar mısınız?\n👉 “Do you mean…?” = …mı demek istiyorsunuz?\n\nİkincisi çok güçlü: anladığını kontrol ediyorsun, sohbet de devam ediyor.\n“Do you mean weekends or weekdays?”",
-  "topic": "Work and Travel"
+  "topic": "Work and Travel",
+  "hook_tipi": "hata"
  },
  {
   "n": 472,
@@ -2693,8 +2726,9 @@
   "time": "11:00",
   "series": "Bunu Biliyor muydun?",
   "topic": "İngilizce",
-  "text": "Bunu biliyor muydun? 📅\nÖSYM'nin 28 Ekim'de yayımladığı 2027 takvimine göre dil sınavları şöyle:\n\nYÖKDİL/1: 28 Şubat 2027\nYDS/1: 28 Mart 2027\nYÖKDİL/2: 25 Temmuz 2027\nYDS/2: 21 Kasım 2027\n\nYıl boyunca 12 e-YDS oturumu da var. Tarihler değişebilir; başvurmadan önce ÖSYM'nin sitesinden kontrol et.\n\nSen hangisine giriyorsun? Hedef puanın kaç?",
-  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜"
+  "text": "YDS ya da YÖKDİL'e 2027'de gireceksen takvimi kaydet: ilk sınav 28 Şubat 📅\n\nÖSYM'nin 28 Ekim'de yayımladığı 2027 takvimine göre dil sınavları şöyle:\n\nYÖKDİL/1: 28 Şubat 2027\nYDS/1: 28 Mart 2027\nYÖKDİL/2: 25 Temmuz 2027\nYDS/2: 21 Kasım 2027\n\nYıl boyunca 12 e-YDS oturumu da var. Tarihler değişebilir; başvurmadan önce ÖSYM'nin sitesinden kontrol et.\n\nSen hangisine giriyorsun? Hedef puanın kaç?",
+  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜",
+  "hook_tipi": "fayda"
  },
  {
   "n": 405,
@@ -2710,7 +2744,8 @@
   "spoiler": [
    "I'm down! What time?"
   ],
-  "reply": "Yarın 13:00: “Dönüş yaparım” nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜\n\nErasmus+, Work & Travel ve iş görüşmesi yolları LINGOOF'ta: önce hazırlan, sonra Goof'la prova yap 💜 {LINK}"
+  "reply": "Yarın 13:00: “Dönüş yaparım” nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜\n\nErasmus+, Work & Travel ve iş görüşmesi yolları LINGOOF'ta: önce hazırlan, sonra Goof'la prova yap 💜 {LINK}",
+  "hook_tipi": "sahne"
  },
  {
   "n": 184,
@@ -2719,9 +2754,10 @@
   "series": "Cuma Modu",
   "img": null,
   "poll": null,
-  "text": "Cuma modu 🥱\n\nHafta bitti, sen de bittin mi? 😅 O zaman bu akşamın cümlesi:\n\n“I'm beat!”\n= Çok yorgunum, bittim!\n\nBurada “beat” fiil değil, sıfat: bitap, turşu gibi. Arkadaşlar arasında çok yaygın.\n\nBiri “Going out tonight?” derse:\n“Honestly? I'm beat. Maybe tomorrow!”\n= Açıkçası bittim, belki yarın!\n\nSıra sende: “How was your week?” 👇\nİngilizce cevap ver, “My week was...” diye başla.",
+  "text": "“I'm beat!” diyen arkadaşın kavgadan çıkmadı, sadece çok yorgun 😅\n\nHafta bitti, sen de bittin mi? O zaman bu akşamın cümlesi:\n\n“I'm beat!”\n= Çok yorgunum, bittim!\n\nBurada “beat” fiil değil, sıfat: bitap, turşu gibi. Arkadaşlar arasında çok yaygın.\n\nBiri “Going out tonight?” derse:\n“Honestly? I'm beat. Maybe tomorrow!”\n= Açıkçası bittim, belki yarın!\n\nSıra sende: “How was your week?” 👇\n“My week was...” diye başla.",
   "reply": null,
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "merak"
  },
  {
   "n": 185,
@@ -2732,7 +2768,8 @@
   "poll": null,
   "text": "Sohbet güzel ama gitmen lazım. Kabalık etmeden nasıl bitirirsin? 🤔\n\n“It was great talking to you!”\n= Seninle konuşmak çok güzeldi!\n\n“Let's catch up soon!”\n= Yakında yine görüşüp laflayalım!\n\n“I'll let you go.”\n= Seni daha fazla tutmayayım.\n\nSonuncusu çok zekice: Gitmek isteyen sensin ama nazikçe “Senin vaktini almayayım.” demiş olursun 😄",
   "reply": null,
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "soru"
  },
  {
   "n": 186,
@@ -2741,7 +2778,8 @@
   "series": "Günün Cümlesi",
   "img": null,
   "text": "Work & Travel işin bulundu, sıra konakta 🏠 İşverene sorulacak sorular:\n\n👉 “Do you offer housing?” = Konaklama sağlıyor musunuz?\n👉 “How much is the weekly rent?” = Haftalık kira ne kadar?\n👉 “Is it far from work?” = İşe uzak mı?\n\nWork & Travel'da kira bazen haftalık konuşulur, bazen maaştan kesilir. Sormak ayıp değil, sormamak pahalı 😄",
-  "topic": "Work and Travel"
+  "topic": "Work and Travel",
+  "hook_tipi": "fayda"
  },
  {
   "n": 452,
@@ -2774,7 +2812,8 @@
    "Özet: This is human-made, not AI. · Her new phone mogs mine. · I'm sleepmaxxing this week. · Okay unc, calm down. · AI is giving me FOBO.",
    "Kaydet, gönder, yorum yap"
   ],
-  "src": "k03-yilin-kelimeleri"
+  "src": "k03-yilin-kelimeleri",
+  "hook_tipi": "merak"
  },
  {
   "n": 406,
@@ -2790,7 +2829,8 @@
   "spoiler": [
    "I'll get back to you after the meeting. “return” birini değil, bir şeyi iade etmek demek."
   ],
-  "reply": "Yarın 13:00: “I'm good” evet mi, hayır mı? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
+  "reply": "Yarın 13:00: “I'm good” evet mi, hayır mı? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "hook_tipi": "sahne"
  },
  {
   "n": 188,
@@ -2799,9 +2839,17 @@
   "series": "Nasıl Yapılır?",
   "img": null,
   "poll": null,
-  "text": "Evde tek başına İngilizce konuşma pratiği nasıl yapılır? 5 küçük adım 🏠\n\n1. Gününü 1 dakika boyunca İngilizce anlat.\n2. Gördüğün üç eşyayı İngilizce tarif et.\n3. Duyduğun bir cümleyi gölge gibi tekrar et (shadowing).\n4. Kendine bir soru sor, sesli cevap ver: “What did you do today?”\n5. Yarın aynı saatte tekrarla.\n\nKısa olsun ama her gün olsun. Mükemmel olmasın, sesli olsun 💜 Kaydet 🔖",
-  "reply": "Konuşacak birini arıyorsan Goof hazır: LINGOOF'ta Goof'a dokun, “Ne yapalım?” diye sorunca “Konuş”u seç 🎙️\n{LINK}",
-  "topic": "İngilizce Konuşma"
+  "text": "Evde konuşacak kimse yokken İngilizce konuşma pratiği nasıl yapılır? Tek başına, yüksek sesle 5 adım 🏠\n\nPartner ya da kurs şart değil. Her adım kısa; asıl iş her gün tekrar etmek.\n\nKaydet, bu akşam 1. adımla başla 👇",
+  "topic": "İngilizce Konuşma",
+  "chain": [
+   "1. Gününü 1 dakika boyunca İngilizce anlat.\n\nKronometreyi aç ve durma. Bilmediğin kelimede takılma, etrafından dolan: “the thing you use for...”\n\nTakıldığın kelimeleri not al; yarın ilk iş onlara bak.",
+   "2. Gördüğün üç eşyayı İngilizce tarif et.\n\nAdını değil, ne işe yaradığını söyle:\n“It's a thing you use to make coffee.”\n= Kahve yapmak için kullandığın bir şey.\n\nKelime bilmediğinde konuşmayı sürdürmenin en iyi yolu bu.",
+   "3. Shadowing: duyduğun bir cümleyi gölge gibi tekrar et.\n\nBir dizi sahnesinden ya da podcast'ten 5–10 saniyelik bir bölüm seç. Dinle, durdur, aynı tonla tekrar et. Üç kez.\n\nTelaffuz, vurgu ve ritim birlikte gelişir.",
+   "4. Kendine soru sor, sesli cevap ver.\n\n“What did you do today?”\n“What are you going to do this weekend?”\n\nCevap en az iki cümle olsun: biri ne yaptığın, biri nasıl hissettiğin.\n“I went to the gym. I feel great!”",
+   "5. Yarın aynı saatte tekrarla.\n\nAlışkanlık bir ana bağlanınca kolaylaşır: kahveden sonra, otobüste, yatmadan önce...\n\nKısa olsun ama her gün olsun. Mükemmel olmasın, sesli olsun 💜",
+   "Karşında cevap veren biri olsun istersen Goof hazır: LINGOOF'ta Goof'a dokun, “Ne yapalım?” diye sorunca “Konuş”u seç 🎙️\n\nBu zinciri kaydet 🔖 {LINK}"
+  ],
+  "hook_tipi": "liste"
  },
  {
   "n": 189,
@@ -2809,9 +2857,10 @@
   "time": "21:00",
   "series": "Goof'un Günlüğü",
   "poll": null,
-  "text": "Goof'un günlüğü 💜 Ortaköy'den gece notu\n\nElimde kocaman bir kumpir, sahildeyim. Arkada cami ışıl ışıl, köprü renk renk 🌉\n\nYanımdaki turiste döndüm ve dedim ki:\n“Beautiful night, isn't it?”\n= Ne güzel bir gece, değil mi?\n\nSondaki “isn't it?” (tag question) küçük bir davet: Karşındaki onaylar, sohbet başlar. Turist “It really is!” dedi, on dakika sonra kumpirimi paylaşıyordum 😄\n\nSen olsan sohbeti nasıl sürdürürdün?",
+  "text": "Yabancı biriyle sohbet açmanın en kolay yolu iki kelime: “isn't it?” 🌉\n\nOrtaköy'de, elimde kocaman bir kumpir, sahildeyim. Arkada cami ışıl ışıl, köprü renk renk.\n\nYanımdaki turiste döndüm:\n“Beautiful night, isn't it?”\n= Ne güzel bir gece, değil mi?\n\nSondaki “isn't it?” (tag question) küçük bir davet: Karşındaki onaylar, sohbet başlar. Turist “It really is!” dedi, on dakika sonra kumpirimi paylaşıyordum 😄\n\nSen olsan sohbeti nasıl sürdürürdün?\n\nGoof'un günlüğü 💜",
   "reply": null,
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "fayda"
  },
  {
   "n": 190,
@@ -2820,7 +2869,8 @@
   "series": "Günün Cümlesi",
   "img": null,
   "text": "Work & Travel'da ilk maaş günü yaklaşıyor 💵\n\n👉 “When's payday?” = Maaş günü ne zaman?\n👉 “We get paid every other Friday.” = İki haftada bir cuma maaş alıyoruz.\n👉 “Do we share tips?” = Bahşişler paylaşılıyor mu?\n\n“tips” = bahşiş, “paycheck” = maaş çeki. Sen ilk maaşınla ne yapardın?",
-  "topic": "Work and Travel"
+  "topic": "Work and Travel",
+  "hook_tipi": "sahne"
  },
  {
   "n": 473,
@@ -2828,8 +2878,9 @@
   "time": "11:00",
   "series": "Bunu Biliyor muydun?",
   "topic": "İngilizce",
-  "text": "Bunu biliyor muydun? ⚽\nCollins Sözlüğü'nün 2026 listesinde yalnızca “mogging” yoktu. İki ilginç kelime daha:\n\n“hydration break”: 2026 Dünya Kupası'nda maçlara konan su molası. Taraftarlar bunun gizli reklam arası olduğunu söyleyip dalga geçti 😄\n\n“P(doom)”: yapay zekânın insanlığın sonunu getirme ihtimaline dair tahmin. “What's your P(doom)?”\n\nBu yıl senin en çok duyduğun yeni kelime hangisiydi?",
-  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜"
+  "text": "Collins'in 2026 yılın kelimeleri listesinde iki sürpriz: biri futboldan, biri yapay zekâdan ⚽\n\nListede yalnızca “mogging” yoktu:\n\n“hydration break”: 2026 Dünya Kupası'nda maçlara konan su molası. Taraftarlar bunun gizli reklam arası olduğunu söyleyip dalga geçti 😄\n\n“P(doom)”: yapay zekânın insanlığın sonunu getirme ihtimaline dair tahmin. “What's your P(doom)?”\n\nBu yıl senin en çok duyduğun yeni kelime hangisiydi?",
+  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜",
+  "hook_tipi": "merak"
  },
  {
   "n": 407,
@@ -2845,7 +2896,8 @@
   "spoiler": [
    "Gelmez. Bir teklife “I'm good” demek “Hayır, teşekkürler, gerek yok” demek. İstiyorsan: “Yes, please!”"
   ],
-  "reply": "Yarın 13:00: “Let's take this offline” ne demek? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
+  "reply": "Yarın 13:00: “Let's take this offline” ne demek? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "hook_tipi": "sahne"
  },
  {
   "n": 192,
@@ -2854,9 +2906,10 @@
   "series": "Goof'un Pazar Hikâyesi",
   "img": null,
   "poll": null,
-  "text": "Goof'un pazar hikâyesi 💜\n\nCihangir'de bir kafenin önünde oturuyordum. Derken İstanbul'un meşhur sokak kedilerinden biri, kocaman bir sarman, gelip kucağıma kıvrıldı 🐈\n\nMırlıyor, başını bana sürtüyor... Galiba beni mor bir yün yumağı sandı 😄\n\nYan masadakilere gururla söyledim:\n“He's so friendly!”\n= Ne kadar cana yakın!\n\nBir saat sonra arkasına bile bakmadan gitti. Kedi işte! Ama bütün pazarımı güzelleştirdi.",
+  "text": "İstanbul'da bir kedi kucağına kıvrılınca yan masaya ne dersin? 🐈\n\nCihangir'de bir kafenin önünde oturuyordum. Derken kocaman bir sarman gelip kucağıma kıvrıldı.\n\nMırlıyor, başını bana sürtüyor... Galiba beni mor bir yün yumağı sandı 😄\n\nYan masadakilere gururla söyledim:\n“He's so friendly!”\n= Ne kadar cana yakın!\n\nBir saat sonra arkasına bile bakmadan gitti. Kedi işte! Ama bütün pazarımı güzelleştirdi.\n\nGoof'un pazar hikâyesi 💜",
   "reply": null,
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "soru"
  },
  {
   "n": 193,
@@ -2890,7 +2943,8 @@
    "Kaydet, gönder, yorum yap"
   ],
   "src": "k15-wat-iste",
-  "reply": "Hepsini LINGOOF'ta Goof'la, gerçek hayat sahnelerinde sesli dene 🎙️\n{LINK}"
+  "reply": "Hepsini LINGOOF'ta Goof'la, gerçek hayat sahnelerinde sesli dene 🎙️\n{LINK}",
+  "hook_tipi": "liste"
  },
  {
   "n": 194,
@@ -2899,7 +2953,8 @@
   "series": "Güncel İngilizce",
   "img": null,
   "text": "2026'nın İngilizcesi haftası başladı! Ders kitabında yok ama dizide, TikTok'ta, yabancı arkadaşının mesajında her gün var 📱\n\nİlki: “lowkey” = biraz, içten içe, belli etmeden\n“I'm lowkey excited about the trip.” = Gezi için içten içe heyecanlıyım.\n\nTersi: “highkey” = açık açık\n“I highkey need a nap.” = Resmen kestirmeye ihtiyacım var.\n\nBu hafta neye lowkey heyecanlısın?",
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "merak"
  },
  {
   "n": 474,
@@ -2907,8 +2962,9 @@
   "time": "11:00",
   "series": "Bunu Biliyor muydun?",
   "topic": "İngilizce",
-  "text": "Bunu biliyor muydun? 🇹🇷\nBirleşmiş Milletler, 2022'de ülkemizin İngilizce adını resmî olarak “Türkiye” olarak kaydetti. Yani İngilizce bir CV'de, e-postada, başvuru formunda “Türkiye” yazabilirsin; resmî ad bu.\n\nGünlük İngilizcede birçok kişi hâlâ “Turkey” diyor; ikisini de duyarsın.\n\n“I'm from Türkiye.” = Türkiyeliyim.\n\nSen yazarken hangisini kullanıyorsun?",
-  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜"
+  "text": "İngilizce CV'ne “Turkey” mi yazıyorsun, “Türkiye” mi? Resmî bir cevabı var 🇹🇷\n\nBirleşmiş Milletler, 2022'de ülkemizin İngilizce adını resmî olarak “Türkiye” olarak kaydetti. Yani İngilizce bir CV'de, e-postada, başvuru formunda “Türkiye” yazabilirsin; resmî ad bu.\n\nGünlük İngilizcede birçok kişi hâlâ “Turkey” diyor; ikisini de duyarsın.\n\n“I'm from Türkiye.” = Türkiyeliyim.\n\nSen yazarken hangisini kullanıyorsun?",
+  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜",
+  "hook_tipi": "soru"
  },
  {
   "n": 408,
@@ -2924,7 +2980,8 @@
   "spoiler": [
    "Bu konuyu şimdi değil, toplantıdan sonra ayrıca konuşalım. Doğal cevap: “Sure, let's talk after the call.”"
   ],
-  "reply": "Yarın 13:00: ders kitabı vs 2026 İngilizcesi. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
+  "reply": "Yarın 13:00: ders kitabı vs 2026 İngilizcesi. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "hook_tipi": "sahne"
  },
  {
   "n": 196,
@@ -2932,9 +2989,10 @@
   "time": "18:00",
   "series": "Goof Soruyor",
   "img": null,
-  "text": "Goof soruyor 🎙️ Bu kez 2026 usulü!\n\n“What's your toxic trait?”\nİnternette şakayla sorulan bir soru: “Kötü huyun ne?” Cevaplar da şakayla:\n\n“My toxic trait is thinking I can finish a series in one night.”\n= Kötü huyum, bir diziyi bir gecede bitirebileceğimi sanmak.\n\nİstersen şöyle başla: “My toxic trait is…” Cevabını yorumlara İngilizce yaz 👇",
+  "text": "İnternetin en sevdiği soru: “What's your toxic trait?” 🎙️\n\n= Kötü huyun ne? Şakayla sorulur, cevabı da şakayla verilir:\n\n“My toxic trait is thinking I can finish a series in one night.”\n= Kötü huyum, bir diziyi bir gecede bitirebileceğimi sanmak.\n\nSıra sende: “My toxic trait is…” diye başla, cevabını yorumlara İngilizce yaz 👇\n\nGoof soruyor 💜",
   "reply": "Benimki 😄\n“My toxic trait is saying ‘one more episode’ at 2 a.m.”\n= Kötü huyum, gece ikide “bir bölüm daha” demek.\n\nYüksek sesle denemek istersen Goof da LINGOOF'ta seni bekliyor, indirmesi ücretsiz 💜\n👉 {LINK}",
-  "topic": "İngilizce Konuşma"
+  "topic": "İngilizce Konuşma",
+  "hook_tipi": "merak"
  },
  {
   "n": 197,
@@ -2942,8 +3000,9 @@
   "time": "21:00",
   "series": "Sesli Görev",
   "img": null,
-  "text": "Haftanın sesli görevi 🙌 Onaylamanın 2026 hali\n\nArkadaşın bir şey söyledi, sen de katılıyorsun. “I agree” doğru ama ders kitabı gibi; gündelik konuşmada şunları duyarsın:\n\n“Facts!” = Kesinlikle, çok doğru!\n“Fr.” = for real, cidden\n“No cap.” = yalan yok, cidden\n\nGörev: Bu hafta her gün bir şeye sesli “Facts!” de 😄 Sen en çok hangisini duyuyorsun?",
-  "topic": "İngilizce Konuşma"
+  "text": "“I agree” doğru ama ders kitabı gibi duruyor. Arkadaşlar arasında 2026'da böyle onaylanıyor 🙌\n\nArkadaşın bir şey söyledi, sen de katılıyorsun. Gündelik konuşmada şunları duyarsın:\n\n“Facts!” = Kesinlikle, çok doğru!\n“Fr.” = for real, cidden\n“No cap.” = yalan yok, cidden\n\nHaftanın sesli görevi: Bu hafta her gün bir şeye sesli “Facts!” de 😄 Sen en çok hangisini duyuyorsun?",
+  "topic": "İngilizce Konuşma",
+  "hook_tipi": "hata"
  },
  {
   "n": 198,
@@ -2952,7 +3011,8 @@
   "series": "Güncel İngilizce",
   "img": null,
   "text": "“He's got rizz.” 😏\n\n“rizz” = karizma, özellikle flörtte insanı etkileme yeteneği. “charisma”dan kısaltılmış; Oxford 2023'te yılın kelimesi seçmişti.\n\n👉 “She has so much rizz.” = Çok karizmatik, insanı etkiliyor.\n👉 “He has no rizz.” = Hiç karizması yok 😄\n\nArkadaş grubunda en çok rizz'i olan kim?",
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "merak"
  },
  {
   "n": 453,
@@ -2986,7 +3046,8 @@
    "Kaydet, gönder, yorum yap"
   ],
   "src": "k04-mesaj",
-  "reply": "LINGOOF: A1'den C1'e İngilizce, her şık için Türkçe açıklama, Goof'la sesli prova. İlk dersler ücretsiz 💜 {LINK}"
+  "reply": "LINGOOF: A1'den C1'e İngilizce, her şık için Türkçe açıklama, Goof'la sesli prova. İlk dersler ücretsiz 💜 {LINK}",
+  "hook_tipi": "soru"
  },
  {
   "n": 409,
@@ -2999,7 +3060,8 @@
   "fallback_img": "medya:v3/g10-vs-2026.jpg",
   "alt": "Goof'lu animasyon: ders kitabı cümleleri ve 2026'da gerçekten kullanılan karşılıkları.",
   "src": "g10-vs-2026",
-  "reply": "Yarın 13:00: “Ses atarım” nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
+  "reply": "Yarın 13:00: “Ses atarım” nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "hook_tipi": "karşıt"
  },
  {
   "n": 200,
@@ -3009,15 +3071,17 @@
   "img": null,
   "text": "Yeni çıkan filmi izledin, arkadaşın soruyor. Cevabın: “Honestly? It was mid.”\n\nİddia: “mid” burada “ortası güzeldi” demek.\n\nDoğru mu, yanlış mı? 🤔 Tahminini yaz, cevap ilk yorumda 👇",
   "reply": "Yanlış ❌ Ortasıyla ilgisi yok 😄\n✅ “mid” = vasat, idare eder, beklentiyi karşılamayan.\n“The food was mid.” = Yemek vasattı.\nÇok iyiyse: “It was fire!” ya da “That slaps!”",
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "sahne"
  },
  {
   "n": 201,
   "date": "2026-12-08",
   "time": "21:00",
   "series": "Goof'un Günlüğü",
-  "text": "Goof'un günlüğü 💜 Uzungöl'de sisli bir sabah\n\nGöl kenarındaydım, sis dağlardan yavaş yavaş iniyordu. Yanımdaki turist telefonunu kaldırıp bağırdı: “This view is unreal!”\n\n“unreal” burada “gerçek değil” demek değil: “inanılmaz, bu kadar güzel olamaz”.\n\nSonra ahşap bir evin önüne oturdum, elimde sıcak bir çay:\n“It's so peaceful here.” = Burası çok huzurlu.\n\nSenin “unreal” dediğin manzara neresi?",
-  "topic": "İngilizce"
+  "text": "“This view is unreal!” diyen turist manzaranın sahte olduğunu söylemiyordu 😄\n\nUzungöl'deydim, sis dağlardan yavaş yavaş iniyordu. Yanımdaki turist telefonunu kaldırıp bağırdı: “This view is unreal!”\n\n“unreal” burada “gerçek değil” demek değil: “inanılmaz, bu kadar güzel olamaz”.\n\nSonra ahşap bir evin önüne oturdum, elimde sıcak bir çay:\n“It's so peaceful here.” = Burası çok huzurlu.\n\nSenin “unreal” dediğin manzara neresi?\n\nGoof'un günlüğü 💜",
+  "topic": "İngilizce",
+  "hook_tipi": "merak"
  },
  {
   "n": 202,
@@ -3027,7 +3091,8 @@
   "img": null,
   "text": "Eskiden “spill the beans” (baklayı ağzından çıkarmak) derlerdi. Bugün daha çok şunu duyarsın:\n\n“Spill the tea!” ☕ = Anlat, dedikoduyu dök!\n“What's the tea?” = Ne var ne yok, dedikodu ne?\n\n“tea” burada çay değil; dedikodu, haber. Çay ülkesine çok yakışıyor 😄\n\nSen en son hangi dedikoduyu ilk duyan oldun?",
   "reply": "Bir de sesli söyle: “Okay, spill the tea!” LINGOOF'ta Goof'la konuşurken ekranda “Sıra sende · acele yok” yazar 💜\n👉 {LINK}",
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "merak"
  },
  {
   "n": 475,
@@ -3035,8 +3100,9 @@
   "time": "11:00",
   "series": "Bunu Biliyor muydun?",
   "topic": "İngilizce",
-  "text": "Bunu biliyor muydun? 🌦️\nBir gün tişört, ertesi gün mont... İngilizcede bunun bir adı var: “weather whiplash” = havanın bir uçtan öbür uca hızla geçmesi.\n\nCambridge Dictionary, 2026 yılın kelimesini açıklarken bunu izlenecek kelimeler arasında saydı.\n\n“Sunny on Monday, snow on Tuesday. Talk about weather whiplash!”\n\nSenin şehrinde bu hafta hava nasıl?",
-  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜"
+  "text": "Bir gün tişört, ertesi gün mont... İngilizcede bunun bir adı var 🌦️\n\n“weather whiplash” = havanın bir uçtan öbür uca hızla geçmesi.\n\nCambridge Dictionary, 2026 yılın kelimesini açıklarken bunu izlenecek kelimeler arasında saydı.\n\n“Sunny on Monday, snow on Tuesday. Talk about weather whiplash!”\n\nSenin şehrinde bu hafta hava nasıl?",
+  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜",
+  "hook_tipi": "merak"
  },
  {
   "n": 410,
@@ -3052,7 +3118,8 @@
   "spoiler": [
    "Let me send you a voice note. Sesli mesaj atılmaz, gönderilir; “voice” tek başına da eksik kalır."
   ],
-  "reply": "Yarın 13:00: “It's giving…” ne demek? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
+  "reply": "Yarın 13:00: “It's giving…” ne demek? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "hook_tipi": "hata"
  },
  {
   "n": 204,
@@ -3061,7 +3128,8 @@
   "series": "Gerçek Hayat Sahnesi",
   "img": null,
   "text": "Ev arkadaşın mutfakta garip bir tarif deniyor: makarnaya fıstık ezmesi 😳 Herkes itiraz ediyor.\n\nSen: “Let him cook!” = Bırakın yapsın, işini biliyor!\n\nMutfak dışında da kullanılır: biri tuhaf ama belki dâhice bir şey yaparken “Let her cook!”\n\nSonuç kötü çıkarsa? “Okay, he shouldn't have cooked.” 😄",
-  "topic": "İngilizce Konuşma"
+  "topic": "İngilizce Konuşma",
+  "hook_tipi": "sahne"
  },
  {
   "n": 205,
@@ -3070,7 +3138,8 @@
   "series": "Akşam Notu",
   "img": null,
   "text": "Sabah 8 dersi var, gece 4'te yatmışsın 🥱 Arkadaşın “You okay?” diye soruyor.\n\n👉 “I'm running on four hours of sleep.” = 4 saatlik uykuyla ayaktayım.\n👉 “I'm running on coffee.” = Kahveyle ayakta duruyorum.\n\n“run on” = bir şeyle çalışmak, onunla ayakta kalmak. Araba benzinle çalışır, öğrenci kahveyle 😄\n\nSen bu hafta kaç saat uyudun?",
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "sahne"
  },
  {
   "n": 206,
@@ -3079,7 +3148,8 @@
   "series": "Güncel İngilizce",
   "img": null,
   "text": "Arkadaşın yazdı: “Library at 8?”\nCevap tek kelime: “Bet.” 👍\n\n“bet” = tamam, anlaştık, olur. Bahisle ilgisi yok.\n\n👉 “Pizza tonight?” “Bet!”\nDaha resmî bir yerde: “Sounds good!”\n\nSen mesajlarda “tamam” için ne yazıyorsun: ok, k, bet?",
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "sahne"
  },
  {
   "n": 454,
@@ -3113,7 +3183,8 @@
    "Kaydet, gönder, yorum yap"
   ],
   "src": "k05-vize",
-  "reply": "Erasmus+, Work & Travel ve iş görüşmesi yolları LINGOOF'ta: önce hazırlan, sonra Goof'la prova yap 💜 {LINK}"
+  "reply": "Erasmus+, Work & Travel ve iş görüşmesi yolları LINGOOF'ta: önce hazırlan, sonra Goof'la prova yap 💜 {LINK}",
+  "hook_tipi": "fayda"
  },
  {
   "n": 411,
@@ -3129,7 +3200,8 @@
   "spoiler": [
    "B. “It's giving…” bir şeyin havasını anlatır. Tek başına da olur: “It's giving main character.” = Başrol enerjisi var."
   ],
-  "reply": "Yarın 13:00: “Bittim” nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
+  "reply": "Yarın 13:00: “Bittim” nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "hook_tipi": "sahne"
  },
  {
   "n": 208,
@@ -3137,8 +3209,9 @@
   "time": "18:00",
   "series": "Kelime Kutusu",
   "img": null,
-  "text": "Kelime kutusu 📦 İnternetin 3 kelimesi\n\n1. “rage bait” = seni sinirlendirmek için yapılmış içerik. Oxford'un 2025 yılın kelimesi.\n“Don't reply, it's just rage bait.”\n\n2. “AI slop” = yapay zekâyla seri üretilmiş, özensiz içerik. “slop”, Merriam-Webster'ın 2025 kelimesiydi.\n“My feed is full of AI slop.”\n\n3. “doomscrolling” = kötü haberlerde durmadan kaydırmak.\n“Stop doomscrolling and go to sleep!”\n\nSenin akışında en çok hangisi var?",
-  "topic": "İngilizce"
+  "text": "Akışını dolduran üç şeyin İngilizce adı var. Biri yılın kelimesi seçildi 📱\n\n1. “rage bait” = seni sinirlendirmek için yapılmış içerik. Oxford'un 2025 yılın kelimesi.\n“Don't reply, it's just rage bait.”\n\n2. “AI slop” = yapay zekâyla seri üretilmiş, özensiz içerik. “slop”, Merriam-Webster'ın 2025 kelimesiydi.\n“My feed is full of AI slop.”\n\n3. “doomscrolling” = kötü haberlerde durmadan kaydırmak.\n“Stop doomscrolling and go to sleep!”\n\nSenin akışında en çok hangisi var?",
+  "topic": "İngilizce",
+  "hook_tipi": "merak"
  },
  {
   "n": 209,
@@ -3147,7 +3220,8 @@
   "series": "Akşam Notu",
   "img": null,
   "text": "İlk buluşma iyi gidiyordu. Sonra çorbayı şapırdatarak içti 😬\n\nİşte buna denir: “the ick” = ani soğuma, bir anda itici gelmek.\n“He chewed with his mouth open. Instant ick.” = Ağzı açık çiğnedi. Anında soğudum.\n\n“He gave me the ick.” = Beni soğuttu.\n\nSana en hızlı ick veren şey ne? 😄",
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "sahne"
  },
  {
   "n": 210,
@@ -3156,7 +3230,8 @@
   "series": "Güncel İngilizce",
   "img": null,
   "text": "Finaller yaklaşıyor, sosyal hayat askıya alındı 📚\n\n2026 usulü: “I'm in my study era.” = Ders çalışma dönemimdeyim.\n\n“era” = dönem, devir. Son yıllarda her şey bir “era” oldu: “my gym era”, “my healthy era”, “my villain era” 😄\n\nSen şu an hangi era'dasın?",
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "duygu"
  },
  {
   "n": 476,
@@ -3164,8 +3239,9 @@
   "time": "11:00",
   "series": "Bunu Biliyor muydun?",
   "topic": "İngilizce",
-  "text": "Bunu biliyor muydun? 🔢\nDictionary.com'un 2025 yılın kelimesi bir kelime bile değildi: “67” (six seven).\n\nGen Alpha'nın okulda, oyunda, her yerde söylediği bir şaka; belli bir anlamı yok, olay da zaten bu 😄 Bu yılın (2026) seçimi ise “maxxing” oldu: bir şeyi sonuna kadar optimize etmek.\n\nSence bir sayı “kelime” sayılır mı?",
-  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜"
+  "text": "Dictionary.com'un 2025 yılın kelimesi bir kelime bile değildi 🔢\n\nBir sayıydı: “67” (six seven).\n\nGen Alpha'nın okulda, oyunda, her yerde söylediği bir şaka; belli bir anlamı yok, olay da zaten bu 😄 Bu yılın (2026) seçimi ise “maxxing” oldu: bir şeyi sonuna kadar optimize etmek.\n\nSence bir sayı “kelime” sayılır mı?",
+  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜",
+  "hook_tipi": "merak"
  },
  {
   "n": 412,
@@ -3178,7 +3254,8 @@
   "fallback_img": "medya:v3/g13-nasil-bittim.jpg",
   "alt": "Goof'lu animasyon: “Bittim” için üç ayrı İngilizce karşılık.",
   "src": "g13-nasil-bittim",
-  "reply": "Yarın 13:00: biri sana “unc” derse. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜\n\nLINGOOF: A1'den C1'e İngilizce, her şık için Türkçe açıklama, Goof'la sesli prova. İlk dersler ücretsiz 💜 {LINK}"
+  "reply": "Yarın 13:00: biri sana “unc” derse. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜\n\nLINGOOF: A1'den C1'e İngilizce, her şık için Türkçe açıklama, Goof'la sesli prova. İlk dersler ücretsiz 💜 {LINK}",
+  "hook_tipi": "liste"
  },
  {
   "n": 212,
@@ -3187,7 +3264,8 @@
   "series": "Cuma Modu",
   "img": null,
   "text": "Cuma modu 🎉 Saat altı, laptop kapanıyor.\n\nEkibe son mesaj: “Logging off for the weekend!” = Hafta sonu için çıkış yapıyorum!\n\nTatile çıkıyorsan e-postana otomatik cevap: “I'm OOO until Monday.” (OOO = out of office, ofis dışındayım)\n\nBu hafta sonu plan ne: dışarı mı, kanepe mi?",
-  "topic": "İş İngilizcesi"
+  "topic": "İş İngilizcesi",
+  "hook_tipi": "sahne"
  },
  {
   "n": 213,
@@ -3196,7 +3274,8 @@
   "series": "Akşam Notu",
   "img": null,
   "text": "Bu hafta bolca 2026 İngilizcesi öğrendik, şimdi küçük bir uyarı ⚠️\n\nBunlar arkadaş arası. Mülakatta, hocana e-postada, iş toplantısında aynı şeyin düz hali:\n\n“I'm locked in.” → “I'm fully focused.”\n“No cap.” → “Honestly.”\n“It was mid.” → “It was okay, nothing special.”\n“Bet.” → “Sounds good.”\n\nDoğru İngilizce = doğru yerde doğru ton. Sen hangi ortamda en çok zorlanıyorsun?",
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "merak"
  },
  {
   "n": 214,
@@ -3205,7 +3284,8 @@
   "series": "Güncel İngilizce",
   "img": null,
   "text": "Arkadaşın küçük bir mesaj yüzünden yarım saattir dertleniyor. Sen:\n\n“It's not that deep.” = Abartma, o kadar önemli değil.\n\nKelimesi kelimesine “o kadar derin değil”. Rahatlatmak için kullanılır ama tonuna dikkat: ciddi bir dertte söylersen kaba durur.\n\nDaha yumuşağı: “Don't overthink it.” = Fazla kafana takma.\n\nSen en son neyi fazla kafana taktın?",
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "sahne"
  },
  {
   "n": 455,
@@ -3239,7 +3319,8 @@
    "Kaydet, gönder, yorum yap"
   ],
   "src": "k06-genz",
-  "reply": "LINGOOF: A1'den C1'e İngilizce, her şık için Türkçe açıklama, Goof'la sesli prova. İlk dersler ücretsiz 💜 {LINK}"
+  "reply": "LINGOOF: A1'den C1'e İngilizce, her şık için Türkçe açıklama, Goof'la sesli prova. İlk dersler ücretsiz 💜 {LINK}",
+  "hook_tipi": "liste"
  },
  {
   "n": 413,
@@ -3255,7 +3336,8 @@
   "spoiler": [
    "“unc” = uncle'ın kısası; birini “eski kafalı, yaşı geçmiş” diye tatlı tatlı iğnelemek."
   ],
-  "reply": "Yarın 13:00: uygulamadan bir sahne: experience in. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
+  "reply": "Yarın 13:00: uygulamadan bir sahne: experience in. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "hook_tipi": "sahne"
  },
  {
   "n": 216,
@@ -3263,8 +3345,9 @@
   "time": "18:00",
   "series": "Bunu Biliyor muydun?",
   "img": null,
-  "text": "Bunu biliyor muydun? ⚔️\n“slay” aslında çok eski ve korkutucu bir kelime: “öldürmek”. Masallarda ejderhalar “slay” edilir.\n\nBugün Gen Z'de anlamı tamamen değişti: “harika yapmak, döktürmek”.\n“You slayed that presentation!” = Sunumda döktürdün!\n\nBir kelime yüzyıllar içinde bu kadar değişebiliyor. Sen bu hafta neyi slay ettin?",
-  "topic": "İngilizce"
+  "text": "Masallarda ejderhaları öldüren kelime bugün en büyük iltifat ⚔️\n\n“slay” aslında çok eski ve korkutucu bir kelime: “öldürmek”. Masallarda ejderhalar “slay” edilir.\n\nBugün Gen Z'de anlamı tamamen değişti: “harika yapmak, döktürmek”.\n“You slayed that presentation!” = Sunumda döktürdün!\n\nBir kelime yüzyıllar içinde bu kadar değişebiliyor. Sen bu hafta neyi slay ettin?",
+  "topic": "İngilizce",
+  "hook_tipi": "merak"
  },
  {
   "n": 217,
@@ -3273,7 +3356,8 @@
   "series": "Akşam Notu",
   "img": null,
   "text": "Uzun bir mesajın başında ya da sonunda: “TL;DR” 📝\n\nTL;DR = too long; didn't read (çok uzun, okumadım). Bugün daha çok “kısaca özet” anlamında:\n“TL;DR: The meeting moved to Friday.” = Kısacası: Toplantı cumaya kaydı.\n\nİş e-postasında da görürsün. Resmî hali: “In short,…” ya da “To sum up,…”\n\nBu haftanın TL;DR'ı ne olurdu?",
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "merak"
  },
  {
   "n": 218,
@@ -3282,7 +3366,8 @@
   "series": "Güncel İngilizce",
   "img": null,
   "text": "Kasadaki adam her müşteriye aynı cümleyi, aynı tonla söylüyor. Gen Z buna diyor ki:\n\n“He's acting like an NPC.” 🤖\n\nNPC = non-player character, oyunlarda bilgisayarın yönettiği karakter. Bugün “robot gibi, kendi fikri yokmuş gibi davranan” demek.\n\nTersi: “main character energy” = başrol enerjisi 😎\n\nSen bugün NPC miydin, main character mı?",
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "merak"
  },
  {
   "n": 477,
@@ -3290,8 +3375,9 @@
   "time": "11:00",
   "series": "Bunu Biliyor muydun?",
   "topic": "İngilizce",
-  "text": "Bunu biliyor muydun? 🤓\nİngilizcede “Bosh!” “Saçmalık!” demek ve bu kelime Türkçedeki “boş”tan geliyor.\n\n1830'larda bir İngiliz romanıyla yaygınlaştı: “That's all bosh!” = Hepsi boş laf!\n\nBugün daha çok İngiltere'de, biraz eski moda bir şakayla kullanılıyor. Sen Türkçeden İngilizceye geçmiş başka hangi kelimeyi biliyorsun?",
-  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜"
+  "text": "İngilizler “Saçmalık!” derken farkında olmadan Türkçe bir kelime kullanıyor 🤓\n\nİngilizcede “Bosh!” “Saçmalık!” demek ve bu kelime Türkçedeki “boş”tan geliyor.\n\n1830'larda bir İngiliz romanıyla yaygınlaştı: “That's all bosh!” = Hepsi boş laf!\n\nBugün daha çok İngiltere'de, biraz eski moda bir şakayla kullanılıyor. Sen Türkçeden İngilizceye geçmiş başka hangi kelimeyi biliyorsun?",
+  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜",
+  "hook_tipi": "merak"
  },
  {
   "n": 414,
@@ -3307,15 +3393,17 @@
   "spoiler": [
    "in. Deneyimin alanı “in” ile söylenir: experience in sales, in customer service, in teaching."
   ],
-  "reply": "Yarın 13:00: FOMO değil, FOBO. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
+  "reply": "Yarın 13:00: FOMO değil, FOBO. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "hook_tipi": "sahne"
  },
  {
   "n": 220,
   "date": "2026-12-13",
   "time": "18:00",
   "series": "Goof'un Pazar Hikâyesi",
-  "text": "Goof'un pazar hikâyesi 💜 Efes'ten\n\nMermer döşeli antik caddede yürüyordum, karşımda Celsus Kütüphanesi 🏛️ Gün batımı, sütunlar, hafif bir rüzgâr...\n\nYanımdaki İngiliz turist sessizce şunu söyledi:\n“This is a core memory.”\n= Bu an hiç unutulmayacak anılarımdan biri.\n\n“core memory” = insanı insan yapan, unutulmaz anı. Bir animasyon filminden çıktı, şimdi herkesin dilinde.\n\nSenin 2026'daki core memory'n hangisi? 💜",
-  "topic": "İngilizce"
+  "text": "Efes'te gün batımında bir İngiliz turist tek cümle kurdu, hâlâ aklımda 🏛️\n\nMermer döşeli antik caddede yürüyordum, karşımda Celsus Kütüphanesi. Gün batımı, sütunlar, hafif bir rüzgâr...\n\nTurist sessizce şunu söyledi:\n“This is a core memory.”\n= Bu an hiç unutulmayacak anılarımdan biri.\n\n“core memory” = insanı insan yapan, unutulmaz anı. Bir animasyon filminden çıktı, şimdi herkesin dilinde.\n\nSenin 2026'daki core memory'n hangisi?\n\nGoof'un pazar hikâyesi 💜",
+  "topic": "İngilizce",
+  "hook_tipi": "sahne"
  },
  {
   "n": 221,
@@ -3326,7 +3414,8 @@
   "text": "2026'nın İngilizcesi haftasının özeti 📱 7 ifade tek kartta.\n\nKaydet 🔖 Dizide, TikTok'ta, mesajda yakalayınca hatırla.\n\nHangisini ilk kullanacaksın? Numarasını yaz 💜",
   "reply": "LINGOOF'ta Goof'a dokun, “Hızlı pratik” ile 3 kısa soru çöz 🧩\n{LINK}",
   "alt": "LINGOOF özet kartı, Goof 2.0 ile: 2026'nın İngilizcesi, 7 ifade: lowkey, Spill the tea, Let him cook, Bet, the ick, It's not that deep, NPC.",
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "liste"
  },
  {
   "n": 222,
@@ -3337,7 +3426,8 @@
   "poll": null,
   "text": "“Where are you?” diye mesaj geldi. Sen ise duştan yeni çıkmışsın 🚿\n\nAma cevap hazır:\n“I'm on my way!” = Yoldayım! / Geliyorum!\n\nMesajlaşırken kısaltması da çok yaygın: “omw”\n\nDürüst ol: En son ne zaman evden çıkmadan “yoldayım” yazdın? 😄",
   "reply": null,
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "sahne"
  },
  {
   "n": 478,
@@ -3345,8 +3435,9 @@
   "time": "11:00",
   "series": "Bunu Biliyor muydun?",
   "topic": "İngilizce",
-  "text": "Bunu biliyor muydun? 💻\nCollins Sözlüğü'nün 2025 yılın kelimesi “vibe coding”di: kodu satır satır yazmak yerine yapay zekâya ne istediğini anlatarak program yapmak.\n\n“I built this app in a weekend. Pure vibe coding.”\n\n“vibe” burada his, hava: “Kodu hissiyatla yazdım” gibi.\n\nSen yapay zekâya İngilizce mi yazıyorsun, Türkçe mi?",
-  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜"
+  "text": "Yapay zekâya “bana şöyle bir uygulama yap” demenin İngilizce bir adı var 💻\n\nCollins Sözlüğü'nün 2025 yılın kelimesi: “vibe coding”. Kodu satır satır yazmak yerine yapay zekâya ne istediğini anlatarak program yapmak.\n\n“I built this app in a weekend. Pure vibe coding.”\n\n“vibe” burada his, hava: “Kodu hissiyatla yazdım” gibi.\n\nSen yapay zekâya İngilizce mi yazıyorsun, Türkçe mi?",
+  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜",
+  "hook_tipi": "merak"
  },
  {
   "n": 415,
@@ -3362,7 +3453,8 @@
   "spoiler": [
    "B. FOBO = fear of becoming obsolete: işini yapay zekânın yapacağı, gereksiz kalma korkusu. Cambridge Dictionary, 2026 kelimesini (human) açıklarken FOBO'yu izlenecek kelimeler arasında saydı."
   ],
-  "reply": "Yarın 13:00: “Laf sokmak” nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
+  "reply": "Yarın 13:00: “Laf sokmak” nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "hook_tipi": "merak"
  },
  {
   "n": 224,
@@ -3371,9 +3463,10 @@
   "series": "Goof Soruyor",
   "img": null,
   "poll": null,
-  "text": "Goof soruyor 🎙️\n\n“What series are you watching right now?”\n= Şu sıralar hangi diziyi izliyorsun?\n\nKüçük not: Dizi sorulunca “right now” = bu aralar. Yani şu saniye ekranda ne var diye değil, hangi diziyi takip ettiğini soruyor 😄\n\nŞöyle başlayabilirsin:\n“I'm watching... It's about...”\n\nCevabını yorumlara İngilizce yaz, Goof'un cevabı ilk yorumda 💜",
+  "text": "“right now” her zaman “şu an” demek değil. Dizi sorusunda anlamı başka 📺\n\n“What series are you watching right now?”\n= Şu sıralar hangi diziyi izliyorsun?\n\nDizi sorulunca “right now” = bu aralar. Yani şu saniye ekranda ne var diye değil, hangi diziyi takip ettiğini soruyor 😄\n\nŞöyle başlayabilirsin:\n“I'm watching... It's about...”\n\nCevabını yorumlara İngilizce yaz, Goof'un cevabı ilk yorumda 💜",
   "reply": "Goof'un cevabı 💜\n“I'm watching a crime series. It's so good!”\n= Bir polisiye dizi izliyorum. Çok iyi!\n\n“so good” konuşmada “very good”dan daha canlı ve samimi durur.\nBu arada kimin yaptığını hâlâ çözemedim 🕵️\n\nCevabını bir de sesli söyle: LINGOOF'ta Goof'a dokun, “Konuş”u seç 🎙️\n{LINK}",
-  "topic": "İngilizce Konuşma"
+  "topic": "İngilizce Konuşma",
+  "hook_tipi": "hata"
  },
  {
   "n": 225,
@@ -3384,7 +3477,8 @@
   "poll": null,
   "text": "Haftanın sesli görevi 🎬 Dizi izleyerek İngilizce konuşma pratiği nasıl yapılır?\n\n1. Altyazıyı İngilizceye çevir.\n2. Hoşuna giden bir replik mi geldi? Durdur ⏸️\n3. O cümleyi bir kez sesli söyle.\n4. Devam et.\n\nGörev: Bu hafta izlediğin her bölümde en az bir cümleyi böyle yakala. Dizi keyfin sesli pratiğe dönüşür 💜\n\nBu akşam hangi diziyle başlıyorsun?",
   "reply": null,
-  "topic": "İngilizce Konuşma"
+  "topic": "İngilizce Konuşma",
+  "hook_tipi": "fayda"
  },
  {
   "n": 226,
@@ -3395,7 +3489,8 @@
   "poll": null,
   "text": "Bir şey anlattın, karşındaki “Sorry, what?” dedi. Tekrar anlatmaya da üşendin 😄\n\n“Never mind.”\n= Boş ver. / Önemli değil.\n\nBir sorun kendiliğinden çözüldüğünde de kullanılır:\n“Never mind, I found my keys!”\n= Boş ver, anahtarlarımı buldum!\n\nYazım notu: İnternette bitişik “nevermind” yazımını da görürsün ama standart yazım iki kelime ✅ “never mind”",
   "reply": null,
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "sahne"
  },
  {
   "n": 456,
@@ -3429,7 +3524,8 @@
    "Kaydet, gönder, yorum yap"
   ],
   "src": "k07-eposta",
-  "reply": "LINGOOF: A1'den C1'e İngilizce, her şık için Türkçe açıklama, Goof'la sesli prova. İlk dersler ücretsiz 💜 {LINK}"
+  "reply": "LINGOOF: A1'den C1'e İngilizce, her şık için Türkçe açıklama, Goof'la sesli prova. İlk dersler ücretsiz 💜 {LINK}",
+  "hook_tipi": "merak"
  },
  {
   "n": 416,
@@ -3442,7 +3538,8 @@
   "fallback_img": "medya:v3/g17-nasil-lafsokmak.jpg",
   "alt": "Goof'lu animasyon: “Laf sokmak” için üç İngilizce karşılık.",
   "src": "g17-nasil-lafsokmak",
-  "reply": "Yarın 13:00: “Per my last email” ne demek? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
+  "reply": "Yarın 13:00: “Per my last email” ne demek? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "hook_tipi": "hata"
  },
  {
   "n": 228,
@@ -3453,7 +3550,8 @@
   "poll": null,
   "text": "Yabancı arkadaşlarınla olan mesaj grubunda herkes dizinin son bölümünü konuşuyor. Sen daha izlemedin, hemen yazıyorsun 🍿\n\n“Don't spoiler me!”\n\nDoğru mu, yanlış mı? 🤔 Tahminini yorumlara yaz, cevap ilk yorumda 👇",
   "reply": "Yanlış ❌ “spoiler” bir isim, fiil gibi kullanılmaz.\n\nFiille: ✅ “Don't spoil it!” = Sakın sonunu söyleme!\nİsimle: ✅ “No spoilers, please!” = Spoiler verme lütfen!\n\n“spoil” (spoyl) = bozmak, tadını kaçırmak",
-  "topic": "İngilizce Öğren"
+  "topic": "İngilizce Öğren",
+  "hook_tipi": "sahne"
  },
  {
   "n": 229,
@@ -3464,7 +3562,8 @@
   "poll": null,
   "text": "“Bir bölüm daha, sonra uyuyorum.” dedin ve sabahın üçü oldu 🌙\n\nİngilizcede bunun adı:\n“binge-watch” = bir dizinin bölümlerini art arda izlemek, dizi maratonu yapmak\n\n“I binge-watched the whole season this weekend.”\n= Bu hafta sonu bütün sezonu art arda izledim.\n\nSen en son hangi diziyi binge-watch ettin? 😄",
   "reply": null,
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "duygu"
  },
  {
   "n": 230,
@@ -3475,7 +3574,8 @@
   "poll": null,
   "text": "İki kelime, iki zıt anlam. Bütün fark tonda 🎙️\n\nŞaşkınlık:\n“I got the job!” – “No way! That's amazing!”\n= Yok artık! Harika!\n\nRet:\n“Can I borrow your car?” – “No way!”\n= Hayatta olmaz!\n\nŞaşkınlıkta ses uzar ve yükselir: “No waaay!” Reddederken kısa ve net söylenir.",
   "reply": "Tonu sesli denemek için Goof Talk AI'da Goof'la konuş, o da sana sesli cevap verir 💜\n👉 {LINK}",
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "merak"
  },
  {
   "n": 479,
@@ -3483,8 +3583,9 @@
   "time": "11:00",
   "series": "Bunu Biliyor muydun?",
   "topic": "İngilizce",
-  "text": "Bunu biliyor muydun? 😎\nCambridge Dictionary 2026'da sözlüğe “aura farming”i ekledi: havalı, karizmatik görünmek için bilerek poz vermek, “aura” toplamak. Kelime 2025'te Oxford'un yılın kelimesi kısa listesindeydi.\n\n“He's not even looking at the camera. Pure aura farming.”\n\nArkadaş grubunda en çok aura farming yapan kim? 😄",
-  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜"
+  "text": "Kameraya bakmıyormuş gibi poz vermenin 2026'da bir adı var: “aura farming” 😎\n\nCambridge Dictionary 2026'da sözlüğe ekledi: havalı, karizmatik görünmek için bilerek poz vermek, “aura” toplamak. Kelime 2025'te Oxford'un yılın kelimesi kısa listesindeydi.\n\n“He's not even looking at the camera. Pure aura farming.”\n\nArkadaş grubunda en çok aura farming yapan kim? 😄",
+  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜",
+  "hook_tipi": "merak"
  },
  {
   "n": 417,
@@ -3500,7 +3601,8 @@
   "spoiler": [
    "Etme. “Per my last email” kibar görünür ama anlamı: “Zaten yazmıştım, okumadın mı?”"
   ],
-  "reply": "Yarın 13:00: “Go touch grass” ne demek? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
+  "reply": "Yarın 13:00: “Go touch grass” ne demek? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "hook_tipi": "sahne"
  },
  {
   "n": 232,
@@ -3511,7 +3613,8 @@
   "poll": null,
   "text": "Erasmus'ta tanıştığın İspanyol arkadaşınla görüntülü konuşuyorsun. Tam en heyecanlı yeri anlatırken görüntüsü donuyor, sesi de kesik kesik gelmeye başlıyor 📶\n\n“Your screen froze!” = Görüntün dondu!\n“You're breaking up.” = Sesin gidip geliyor.\n\n“break up” sevgililer için “ayrılmak” demek ama burada sadece bağlantı kötü 😄\n\nAlternatif: “You keep cutting out.” = Sesin sürekli kesiliyor.",
   "reply": "Bağlantı tamamen koptuysa en pratik cümle:\n“Let me call you back.” = Seni tekrar arayayım.",
-  "topic": "İngilizce Konuşma"
+  "topic": "İngilizce Konuşma",
+  "hook_tipi": "sahne"
  },
  {
   "n": 233,
@@ -3522,7 +3625,8 @@
   "poll": null,
   "text": "Sezon finali bitti, ekran karardı ve sen “NE?!” diye bağırdın 😱\n\nİşte buna denir:\n“cliffhanger” = merakta bırakan son, en kritik yerde biten bölüm\n\n“The season ended on a cliffhanger.”\n= Sezon tam en heyecanlı yerde bitti.\n\nKelime anlamı “uçurumdan sarkan”. Sen de yeni sezona kadar öyle asılı kalıyorsun 😄\n\nHangi dizinin finali seni en çok diken üstünde bıraktı?",
   "reply": null,
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "duygu"
  },
  {
   "n": 234,
@@ -3533,7 +3637,8 @@
   "poll": null,
   "text": "Komik bir video geldi, cevabın tek satır:\n“I'm dead 💀”\n\nMerak etme, kimse ölmedi 😄\n\n“I'm dead.” = Gülmekten öldüm! / Yarıldım!\n\nGerçek anlamda değil tabii, “çok güldüm” demek. Sadece 💀 emojisi atmak da aynı şeyi söyler. Konuşurken “I'm dying!” de çok duyarsın.\n\nSen en son neye “I'm dead” dedin?",
   "reply": null,
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "sahne"
  },
  {
   "n": 457,
@@ -3566,7 +3671,8 @@
    "Özet: Feel free to reach out. · I'll follow up next week. · I'll loop in Ayşe. · Let's circle back to this. · Can you sign off on this?",
    "Kaydet, gönder, yorum yap"
   ],
-  "src": "k08-ofis-fiil"
+  "src": "k08-ofis-fiil",
+  "hook_tipi": "liste"
  },
  {
   "n": 418,
@@ -3582,7 +3688,8 @@
   "spoiler": [
    "B. İnternetten biraz uzaklaş, gerçek hayata dön. Çoğu zaman internette fazla tartışan birine söylenir: “You've been online for nine hours. Go touch grass.”"
   ],
-  "reply": "Yarın 13:00: “Cuma'ya kadar”: until mi, by mı? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
+  "reply": "Yarın 13:00: “Cuma'ya kadar”: until mi, by mı? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "hook_tipi": "sahne"
  },
  {
   "n": 236,
@@ -3591,9 +3698,10 @@
   "series": "Kelime Kutusu",
   "img": null,
   "poll": null,
-  "text": "Kelime kutusu 📦 Mesaj kısaltmaları\n\n“BRB” = be right back (hemen dönüyorum)\n“Pizza's here, BRB!”\n\n“TBH” = to be honest (açıkçası)\n“TBH, season one was better.”\n\n“IDK” = I don't know (bilmiyorum)\n“IDK what to watch tonight.”\n\nBunlar yazışma dili. Konuşurken genelde açık hâlleri söylenir, mesela “I'll be right back.”",
+  "text": "“BRB” mesajda harika ama konuşurken genelde açık hâli söylenir. Üç kısaltma, üç örnek 📱\n\n“BRB” = be right back (hemen dönüyorum)\n“Pizza's here, BRB!”\n\n“TBH” = to be honest (açıkçası)\n“TBH, season one was better.”\n\n“IDK” = I don't know (bilmiyorum)\n“IDK what to watch tonight.”\n\nBunlar yazışma dili. Konuşurken: “I'll be right back.”",
   "reply": "Sesli pratik için LINGOOF'ta Goof seninle sohbete hazır 🎙️\n👉 {LINK}",
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "hata"
  },
  {
   "n": 237,
@@ -3604,7 +3712,8 @@
   "poll": null,
   "text": "Bugünkü argo eğlenceliydi ama her yerde kullanılmaz 😄\n\nAynı duygu, iki ortam:\n\nArkadaşına mesajda:\n“I'm lowkey nervous about tomorrow.”\n\nİş görüşmesinde:\n“I'm a little nervous, but I'm really excited about this opportunity.”\n\nKural basit: Mesajda, yorumda, arkadaş arasında argo serbest. Mülakatta, e-postada, sunumda sade ve düzgün cümleler 👔",
   "reply": null,
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "hata"
  },
  {
   "n": 238,
@@ -3615,7 +3724,8 @@
   "poll": null,
   "text": "Arkadaşın ilk buluşmasını anlatıyor: “Garsona çok kaba davrandı ama aslında iyi biri.”\n\nCevabın tek cümle:\n👉 “That's a red flag.” 🚩\n= Bu bir tehlike işareti.\n\nİlişkide, iş yerinde, ev ararken... Her yerde işine yarar.\n\nTersi de var:\n“green flag” = iyiye işaret ✅\n\nSence en büyük red flag ne?",
   "reply": null,
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "sahne"
  },
  {
   "n": 480,
@@ -3623,8 +3733,9 @@
   "time": "11:00",
   "series": "Bunu Biliyor muydun?",
   "topic": "İngilizce",
-  "text": "Bunu biliyor muydun? 📺\nCambridge Dictionary'nin 2025 yılın kelimesi “parasocial”dı: hiç tanışmadığın biriyle (bir ünlüyle, yayıncıyla, hatta bir sohbet botuyla) kurduğun tek taraflı bağ.\n\n“I have a parasocial relationship with my favourite podcaster.” = En sevdiğim podcast'çiyle tek taraflı bir bağım var.\n\nSenin parasocial ilişkin kiminle? 😄",
-  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜"
+  "text": "Hiç tanışmadığın bir podcast'çiyi yakın arkadaşın gibi hissediyorsan bunun bir adı var 📺\n\nCambridge Dictionary'nin 2025 yılın kelimesi “parasocial”dı: hiç tanışmadığın biriyle (bir ünlüyle, yayıncıyla, hatta bir sohbet botuyla) kurduğun tek taraflı bağ.\n\n“I have a parasocial relationship with my favourite podcaster.” = En sevdiğim podcast'çiyle tek taraflı bir bağım var.\n\nSenin parasocial ilişkin kiminle? 😄",
+  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜",
+  "hook_tipi": "merak"
  },
  {
   "n": 419,
@@ -3640,7 +3751,8 @@
   "spoiler": [
    "Can you send it by Friday? Son tarih için by, süren durum için until: “I'm in the library until 6.”"
   ],
-  "reply": "Yarın 13:00: “Gaza getirmek” nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜\n\nLINGOOF'ta hata yap, Goof nedenini Türkçe açıklasın. A1'den C1'e dersler, ilk dersler ücretsiz 💜 {LINK}"
+  "reply": "Yarın 13:00: “Gaza getirmek” nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜\n\nLINGOOF'ta hata yap, Goof nedenini Türkçe açıklasın. A1'den C1'e dersler, ilk dersler ücretsiz 💜 {LINK}",
+  "hook_tipi": "hata"
  },
  {
   "n": 240,
@@ -3649,9 +3761,10 @@
   "series": "Cuma Modu",
   "img": null,
   "poll": null,
-  "text": "Cuma modu 🍿\n\nHafta bitti, telefonuna kısacık bir mesaj geldi:\n“Movie night?” = Film gecesi yapalım mı?\n\nEn rahat cevap:\n👉 “I'm down!” = Varım!\n\nKarıştırma: “I'm feeling down.” = Moralim bozuk 😅 Ama bir davete cevap olarak “I'm down!” neşeli bir “varım”.\n\nBu akşam film gecesi yapsan ne izlerdin? 🎬",
+  "text": "“I'm down!” diyen arkadaşının morali bozuk değil, tam tersi 🍿\n\nHafta bitti, telefonuna kısacık bir mesaj geldi:\n“Movie night?” = Film gecesi yapalım mı?\n\nEn rahat cevap:\n👉 “I'm down!” = Varım!\n\nKarıştırma: “I'm feeling down.” = Moralim bozuk 😅 Ama bir davete cevap olarak “I'm down!” neşeli bir “varım”.\n\nBu akşam film gecesi yapsan ne izlerdin? 🎬",
   "reply": null,
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "merak"
  },
  {
   "n": 241,
@@ -3662,7 +3775,8 @@
   "poll": null,
   "text": "Hikâyelerde herkes konserde, sen evde pijamalarla... Tanıdık geldi mi? 😅\n\nBu hissin İngilizcede bir adı var:\n“FOMO” (fou-mou)\n= fear of missing out, bir şeyi kaçırma korkusu\n\nCümlede:\n“All my friends are at the concert tonight. I have serious FOMO!”\n= Bütün arkadaşlarım bu akşam konserde, fena hâlde FOMO yaşıyorum!\n\nEvde kalıp bunun keyfini çıkarıyorsan, o da “JOMO”: joy of missing out 🛋️",
   "reply": null,
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "duygu"
  },
  {
   "n": 242,
@@ -3673,7 +3787,8 @@
   "poll": null,
   "text": "Ofiste biri yanlışlıkla kahveni devirdi ve beş dakikadır özür diliyor 😅\n\nOnu rahatlat:\n👉 “It's not a big deal.”\n= Büyütecek bir şey yok.\n\nDaha kısası: “No big deal!”\n\nDikkat, olumlu hâli tam tersini söyler:\n“It's a big deal.” = Bu önemli bir şey.\n“This job is a big deal for me.” = Bu iş benim için çok önemli.",
   "reply": null,
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "sahne"
  },
  {
   "n": 458,
@@ -3707,7 +3822,8 @@
    "Kaydet, gönder, yorum yap"
   ],
   "src": "k09-erasmus-sozlu",
-  "reply": "Erasmus+, Work & Travel ve iş görüşmesi yolları LINGOOF'ta: önce hazırlan, sonra Goof'la prova yap 💜 {LINK}"
+  "reply": "Erasmus+, Work & Travel ve iş görüşmesi yolları LINGOOF'ta: önce hazırlan, sonra Goof'la prova yap 💜 {LINK}",
+  "hook_tipi": "fayda"
  },
  {
   "n": 420,
@@ -3720,7 +3836,8 @@
   "fallback_img": "medya:v3/g21-nasil-gaz.jpg",
   "alt": "Goof'lu animasyon: “Beni gaza getir” için üç İngilizce karşılık.",
   "src": "g21-nasil-gaz",
-  "reply": "Yarın 13:00: İngiltere'de “Cheers!”. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
+  "reply": "Yarın 13:00: İngiltere'de “Cheers!”. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "hook_tipi": "soru"
  },
  {
   "n": 244,
@@ -3728,8 +3845,9 @@
   "time": "18:00",
   "series": "Bunu Biliyor muydun?",
   "img": null,
-  "text": "Bunu biliyor muydun? 🎬\nDizi altyazısında “SDH” ya da [door creaks], [sighs] gibi köşeli parantezler görüyorsan, bu işitme engelliler için hazırlanan altyazı: Subtitles for the Deaf and Hard of hearing.\n\nBu altyazılar sesleri de yazıyor: [laughs] = gülüyor, [whispers] = fısıldıyor, [phone buzzing] = telefon titriyor.\n\nİngilizce öğrenirken çok işe yarar: konuşmanın yanında sesin kelimesini de öğrenirsin. Sen altyazıyı Türkçe mi açıyorsun, İngilizce mi?",
-  "topic": "İngilizce"
+  "text": "Altyazıda [sighs], [door creaks] gibi notlar görüyorsan İngilizce için hazine bulmuşsun 🎬\n\nBunlar SDH altyazısı (Subtitles for the Deaf and Hard of hearing), yani işitme engelliler için hazırlanan altyazı. Sesleri de yazar:\n[laughs] = gülüyor\n[whispers] = fısıldıyor\n[phone buzzing] = telefon titriyor\n\nKonuşmanın yanında seslerin kelimesini de öğrenirsin. Sen altyazıyı Türkçe mi açıyorsun, İngilizce mi?",
+  "topic": "İngilizce",
+  "hook_tipi": "merak"
  },
  {
   "n": 245,
@@ -3738,9 +3856,10 @@
   "series": "Goof'un Günlüğü",
   "img": null,
   "poll": null,
-  "text": "Goof'un günlüğü 💜\n\nDün akşam bir diziyi altyazısız açtım. Kendime çok güveniyordum 😎\nSonuç: sadece “okay” ve “What?!” kelimelerini yakaladım.\n\nİngilizce altyazıyı açınca bir de baktım ki hikâyenin çoğunu anlıyorum! Her kelimeyi değil ama:\n“I got the gist.” = Ana fikri kaptım.\n“gist” (cist) = bir şeyin özü\n\nDersim şu: İngilizce altyazıyla başla. Altyazısız izlemek hedef, başlangıç değil. Oraya birlikte varırız 💜",
+  "text": "Diziyi altyazısız açtım. Yakaladığım tek şey “okay” ve “What?!” oldu 😅\n\nKendime çok güveniyordum 😎 İngilizce altyazıyı açınca bir de baktım ki hikâyenin çoğunu anlıyorum! Her kelimeyi değil ama:\n“I got the gist.” = Ana fikri kaptım.\n“gist” (cist) = bir şeyin özü\n\nDersim şu: İngilizce altyazıyla başla. Altyazısız izlemek hedef, başlangıç değil. Oraya birlikte varırız.\n\nGoof'un günlüğü 💜",
   "reply": null,
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "duygu"
  },
  {
   "n": 246,
@@ -3751,7 +3870,8 @@
   "poll": null,
   "text": "Sevdiğin dizinin yeni sezon tarihi açıklandı ve yerinde duramıyorsun 🤩\n\n👉 “I can't wait!”\n= Sabırsızlanıyorum! / İple çekiyorum!\n\nKelimesi kelimesine “bekleyemem” gibi dursa da anlamı saf heyecan.\n\nNe beklediğini de ekleyebilirsin:\n“I can't wait for the new season.” (for + isim)\n“I can't wait to see what happens!” (to + fiil)\n\nSen şu sıralar neyi iple çekiyorsun?",
   "reply": null,
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "duygu"
  },
  {
   "n": 481,
@@ -3759,8 +3879,9 @@
   "time": "11:00",
   "series": "Bunu Biliyor muydun?",
   "topic": "İngilizce",
-  "text": "Bunu biliyor muydun? 🍩\nGen Z'de “yağ çekmek”in yeni adı: “glazing”. Donut'ın üstündeki şekerli kaplama (glaze) gibi, birini fazla övüp parlatmak.\n\n“Stop glazing him, he's not that good.” = Yağ çekmeyi bırak, o kadar da iyi değil.\n\nÖvgü yerindeyse “glazing” değil, sadece “hyping someone up” 😄 Sen en son kime yağ çektin?",
-  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜"
+  "text": "Gen Z'de “yağ çekmek”in yeni adı bir donut'tan geliyor 🍩\n\n“glazing”: donut'ın üstündeki şekerli kaplama (glaze) gibi, birini fazla övüp parlatmak.\n\n“Stop glazing him, he's not that good.” = Yağ çekmeyi bırak, o kadar da iyi değil.\n\nÖvgü yerindeyse “glazing” değil, sadece “hyping someone up” 😄 Sen en son kime yağ çektin?",
+  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜",
+  "hook_tipi": "merak"
  },
  {
   "n": 421,
@@ -3776,7 +3897,8 @@
   "spoiler": [
    "Hayır. İngiltere'de “Cheers!” çoğu zaman “Sağ ol!” demek: otobüste, kasada, e-postanın sonunda bile."
   ],
-  "reply": "Yarın 13:00: “Ev arkadaşı” nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
+  "reply": "Yarın 13:00: “Ev arkadaşı” nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "hook_tipi": "sahne"
  },
  {
   "n": 248,
@@ -3784,9 +3906,10 @@
   "time": "18:00",
   "series": "Goof'un Pazar Hikâyesi",
   "poll": null,
-  "text": "Goof'un pazar hikâyesi 💜\n\nÖğleden sonra İstiklal'deydim, elimde sıcacık kestane. Kalabalığın ortasında bir sokak müzisyeni çalıyordu 🎸 Dünyayı gitarıyla geziyormuş.\n\nŞarkı bitince alkışlayıp seslendim:\n“That was amazing!” = Harikaydı!\n\nBir sonraki şarkıyı kaydetmeden önce de sordum:\n“Can I take a video?” = Video çekebilir miyim?\n\n“Sure!” dedi ve kameraya göz kırptı 😄 Bazen bir pazarı güzelleştirmeye tek şarkı yeter 💜",
+  "text": "Sokak müzisyenini videoya çekmeden önce sorman gereken tek cümle 🎸\n\nÖğleden sonra İstiklal'deydim, elimde sıcacık kestane. Kalabalığın ortasında dünyayı gitarıyla gezen bir müzisyen çalıyordu.\n\nŞarkı bitince alkışlayıp seslendim:\n“That was amazing!” = Harikaydı!\n\nBir sonraki şarkıdan önce de sordum:\n“Can I take a video?” = Video çekebilir miyim?\n\n“Sure!” dedi ve kameraya göz kırptı 😄\n\nGoof'un pazar hikâyesi 💜",
   "reply": "Küçük fark: Şarkı bittiyse “That was amazing!”, hâlâ sürüyorsa “This is amazing!”\nBirini kaydetmeden önce sormak da her yerde nezaketin gereği 💜",
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "fayda"
  },
  {
   "n": 249,
@@ -3798,7 +3921,8 @@
   "text": "Haftanın özeti: Dizi ve internet İngilizcesi, 7 ifade 🎬\n\nKaydet 🔖 Bir sonraki bölümde kulağın yakalayacak.\n\nHangisini en çok duyuyorsun? Numarasını yaz 💜",
   "reply": "Tekrar etmeden kalıcı olmuyor. LINGOOF'ta Goof “Ne yapalım?” deyince “Tekrar turu” ile öğrendiklerini tazele 💜\n{LINK}",
   "alt": "LINGOOF özet kartı, Goof 2.0 ile: dizi ve internet İngilizcesi, 7 ifade: I'm on my way, Never mind, No way, No spoilers please, binge-watch, That's a red flag, I can't wait.",
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "liste"
  },
  {
   "n": 250,
@@ -3807,7 +3931,8 @@
   "series": "Erasmus",
   "img": null,
   "text": "Erasmus 2027–28 başvuru dönemi birçok üniversitede kapıda. Bu hafta: başvurudan ilk haftaya Erasmus İngilizcesi ✈️\n\nİlk cümle, niyet mektubunun (motivation letter) açılışı:\n“I am applying for the Erasmus+ exchange programme because…”\n= Erasmus+ değişim programına başvuruyorum, çünkü…\n\n“because”tan sonra genel bir cümle değil, sana özel bir sebep yaz: bir ders, bir hoca, bir proje.\n\nSen hangi ülkeyi düşünüyorsun?",
-  "topic": "Erasmus"
+  "topic": "Erasmus",
+  "hook_tipi": "fayda"
  },
  {
   "n": 482,
@@ -3815,8 +3940,9 @@
   "time": "11:00",
   "series": "Bunu Biliyor muydun?",
   "topic": "İngilizce",
-  "text": "Bunu biliyor muydun? 📷\nCambridge'in 2026 yılın kelimesi kısa listesinde “analogue” da vardı: dijital teknoloji kullanmayan şey ya da etkinlik.\n\nPlak, film kamerası, kâğıt ajanda, telefonsuz bir akşam: hepsi “analogue”.\n\n“I'm getting into analogue hobbies: film photos and vinyl.”\n\nSenin en sevdiğin dijital olmayan hobi ne?",
-  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜"
+  "text": "Plak, film kamerası, kâğıt ajanda: 2026'da hepsinin ortak bir adı var 📷\n\nCambridge'in 2026 yılın kelimesi kısa listesinde “analogue” da vardı: dijital teknoloji kullanmayan şey ya da etkinlik. Telefonsuz bir akşam da “analogue”.\n\n“I'm getting into analogue hobbies: film photos and vinyl.”\n\nSenin en sevdiğin dijital olmayan hobi ne?",
+  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜",
+  "hook_tipi": "merak"
  },
  {
   "n": 422,
@@ -3832,7 +3958,8 @@
   "spoiler": [
    "I live with my flatmate. İngiltere'de flatmate ya da housemate, ABD'de roommate."
   ],
-  "reply": "Yarın 13:00: mesajda “k.” ne anlatır? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
+  "reply": "Yarın 13:00: mesajda “k.” ne anlatır? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "hook_tipi": "hata"
  },
  {
   "n": 252,
@@ -3840,9 +3967,10 @@
   "time": "18:00",
   "series": "Goof Soruyor",
   "img": null,
-  "text": "Goof soruyor 🎙️\n\n“If you could do Erasmus anywhere, where would you go?”\n= Erasmus'u istediğin yerde yapabilseydin nereye giderdin?\n\nHayal sorusu, cevabı da hayal kalıbıyla: “I would go to… because…”\n“I'd go to Lisbon because I love the sea.”\n\nCevabını yorumlara İngilizce yaz 👇",
+  "text": "Erasmus'u istediğin şehirde yapabilseydin nereye giderdin? Cevabın için tek kalıp yeter ✈️\n\n“If you could do Erasmus anywhere, where would you go?”\n= Erasmus'u istediğin yerde yapabilseydin nereye giderdin?\n\nHayal sorusu, cevabı da hayal kalıbıyla: “I would go to… because…”\n“I'd go to Lisbon because I love the sea.”\n\nCevabını yorumlara İngilizce yaz 👇\n\nGoof soruyor 🎙️",
   "reply": "Benimki kolay 😄\n“I'd go to Vienna because I want to try every café there!”\n= Viyana'ya giderdim, çünkü oradaki her kafeyi denemek istiyorum!\n\nCevabını bir de sesli söyle: LINGOOF'ta Goof'la konuştukça dilin alışır 💜 {LINK}",
-  "topic": "Erasmus"
+  "topic": "Erasmus",
+  "hook_tipi": "soru"
  },
  {
   "n": 253,
@@ -3851,7 +3979,8 @@
   "series": "Sesli Görev",
   "img": null,
   "text": "Haftanın sesli görevi ✈️ Erasmus sözlüsü için 1 dakika\n\nSorulabilecek ilk soru: “Why do you want to go on Erasmus?” Bir dakikalık cevap için üç parça:\n\nSebep: “I want to study in an international environment.”\nÖrnek: “My department doesn't offer courses in urban design.”\nHedef: “I want to work abroad after I graduate.”\n\nGörev: Bu hafta her gün bu üç parçayı kendi bilgilerinle sesli söyle, telefona kaydet, dinle. İlk cümleni yorumlara yaz 👇",
-  "topic": "Erasmus"
+  "topic": "Erasmus",
+  "hook_tipi": "fayda"
  },
  {
   "n": 254,
@@ -3860,7 +3989,8 @@
   "series": "Erasmus",
   "img": null,
   "text": "Erasmus'a kabul geldi 🎉 Şimdi kâğıt işleri başlıyor. İlk duyacağın kelimeler:\n\n👉 “learning agreement” = öğrenim anlaşması (ders eşleştirme)\n👉 “ECTS credits” = AKTS kredisi\n👉 “course catalogue” = ders kataloğu\n👉 “transcript” = not dökümü\n\n“Has your learning agreement been signed?” = Öğrenim anlaşman imzalandı mı?\n\nEn çok hangi kâğıt işinden korkuyorsun?",
-  "topic": "Erasmus"
+  "topic": "Erasmus",
+  "hook_tipi": "sahne"
  },
  {
   "n": 459,
@@ -3894,7 +4024,8 @@
    "Kaydet, gönder, yorum yap"
   ],
   "src": "k10-sosyal",
-  "reply": "LINGOOF: A1'den C1'e İngilizce, her şık için Türkçe açıklama, Goof'la sesli prova. İlk dersler ücretsiz 💜 {LINK}"
+  "reply": "LINGOOF: A1'den C1'e İngilizce, her şık için Türkçe açıklama, Goof'la sesli prova. İlk dersler ücretsiz 💜 {LINK}",
+  "hook_tipi": "fayda"
  },
  {
   "n": 423,
@@ -3910,7 +4041,8 @@
   "spoiler": [
    "B. Tek harf ve noktalı “k.” çoğu zaman soğuk okunur. Sıcak hali: “ok!” ya da “sounds good!” Nokta bile tonu değiştirir: “Sure.” ciddi, “Sure!” samimi."
   ],
-  "reply": "Yarın 13:00: vize görüşmesinde ilk soru. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
+  "reply": "Yarın 13:00: vize görüşmesinde ilk soru. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "hook_tipi": "sahne"
  },
  {
   "n": 256,
@@ -3920,7 +4052,8 @@
   "img": null,
   "text": "Erasmus'tasın, hocana e-posta yazıyorsun:\n“Hello teacher, I want to change my course.”\n\nİddia: Bu e-posta yeterince kibar ve doğal.\n\nDoğru mu, yanlış mı? 🤔 Tahminini yaz, cevap ilk yorumda 👇",
   "reply": "Yanlış ❌ Bizdeki “Hocam” İngilizcede “teacher” olmuyor; üniversitede hocaya “teacher” diye seslenilmez.\n✅ “Dear Professor Smith, I'd like to ask about changing my course.”\n= Sayın Profesör Smith, ders değişikliği hakkında sormak istiyorum.\nUnvanı bilmiyorsan: “Dear Dr Smith” ya da “Dear Ms Smith”. “I want” yerine “I'd like” daha kibar.",
-  "topic": "Erasmus"
+  "topic": "Erasmus",
+  "hook_tipi": "sahne"
  },
  {
   "n": 257,
@@ -3929,7 +4062,8 @@
   "series": "Akşam Notu",
   "img": null,
   "text": "Erasmus'ta ders programında “office hours” yazıyor. Mesai saati değil 🙂\n\n“office hours” = hocanın, öğrencilerin soru sormak için ofisine gelebileceği saatler.\n👉 “Can I drop by during your office hours?” = Ofis saatlerinizde uğrayabilir miyim?\n\nDerste soramadığın soruyu burada sorarsın. Gitmek ayıp değil, bu saatler zaten öğrenciler için.\n\nSen hocana soru sormaya çekinir misin?",
-  "topic": "Erasmus"
+  "topic": "Erasmus",
+  "hook_tipi": "hata"
  },
  {
   "n": 258,
@@ -3938,7 +4072,8 @@
   "series": "Erasmus",
   "img": null,
   "text": "Erasmus'ta oda bakıyorsun 🏠 Ev sahibine sorulacak 3 soru:\n\n👉 “Is it furnished?” = Eşyalı mı?\n👉 “Are bills included?” = Faturalar dâhil mi?\n👉 “How much is the deposit?” = Depozito ne kadar?\n\nABD'de faturalar için “utilities” denir: “Are utilities included?”\n\nErasmus'ta yurt mu, ev mi?",
-  "topic": "Erasmus"
+  "topic": "Erasmus",
+  "hook_tipi": "liste"
  },
  {
   "n": 483,
@@ -3946,8 +4081,9 @@
   "time": "11:00",
   "series": "Bunu Biliyor muydun?",
   "topic": "İngilizce",
-  "text": "Bunu biliyor muydun? 🎄\n“Xmas”taki X aslında bir İngilizce harf değil, Yunanca bir harf: Χ (chi). “Hristos”un Yunanca yazılışı Χριστός'un ilk harfi.\n\nYani Xmas = Christmas. Okunuşu da çoğu zaman “Christmas”; “eks-mıs” diyen de var.\n\nYılbaşı tatilinde ne yapıyorsun?",
-  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜"
+  "text": "“Xmas”taki X aslında İngilizce bir harf değil 🎄\n\nYunanca bir harf: Χ (chi). “Hristos”un Yunanca yazılışı Χριστός'un ilk harfi.\n\nYani Xmas = Christmas. Okunuşu da çoğu zaman “Christmas”; “eks-mıs” diyen de var.\n\nYılbaşı tatilinde ne yapıyorsun?",
+  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜",
+  "hook_tipi": "merak"
  },
  {
   "n": 424,
@@ -3963,7 +4099,8 @@
   "spoiler": [
    "I'll be working as a lifeguard in Virginia this summer."
   ],
-  "reply": "Yarın 13:00: aynı cümle: B1 vs C1. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
+  "reply": "Yarın 13:00: aynı cümle: B1 vs C1. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "hook_tipi": "sahne"
  },
  {
   "n": 260,
@@ -3974,7 +4111,8 @@
   "poll": null,
   "text": "Londra'da bir fırındasın. Vitrin rengârenk ama hiçbirinin adını bilmiyorsun 🥐 Parmağınla göstermen yeter:\n\n“Could I get two of these?” = Bunlardan iki tane alabilir miyim?\n“What's that one?” = Şu ne?\n\nthese = bunlar (yakında), those = şunlar (uzakta), that = şu (uzaktaki tek şey)\n\nGösterdiğin şey uzaktaysa: “Could I get two of those?”\n\nSen vitrinde ilk neyi gösterirdin? 😋",
   "reply": null,
-  "topic": "İngilizce Konuşma"
+  "topic": "İngilizce Konuşma",
+  "hook_tipi": "sahne"
  },
  {
   "n": 261,
@@ -3983,9 +4121,15 @@
   "series": "Nasıl Yapılır?",
   "img": null,
   "poll": null,
-  "text": "“Gramer biliyorum ama konuşamıyorum.” Neden olur, ne yapmalı? 💜\n\nNeden: Gramer bilgisi okuyarak birikir, konuşma ise kullanarak gelişir. Bisiklete binmeyi kitaptan öğrenmedin, düşe kalka öğrendin 🚲\n\nNe yapmalı?\n1. Her gün kısa ama sesli konuş.\n2. Önce konuş, sonra cilala: Hata, konuştuğunun kanıtı.\n3. Bildiğin kalıplarla başla, cümleyi uzatmaya çalışma.\n\nBu akşamın görevi: Gününü bir dakika boyunca yüksek sesle İngilizce anlat.",
-  "reply": "Kalıpları sesli kullanmak için LINGOOF'ta Goof'a dokun, “Konuş”u seç; sen konuşursun, Goof sesli cevap verir 🎙️\n{LINK}",
-  "topic": "İngilizce Konuşma"
+  "text": "“Gramer biliyorum ama konuşamıyorum.” Neden olur, ne yapmalı? 💜\n\nNeden: Gramer bilgisi okuyarak birikir, konuşma ise kullanarak gelişir. Bisiklete binmeyi kitaptan öğrenmedin, düşe kalka öğrendin 🚲\n\nNe yapmalı? 3 adım aşağıda 👇",
+  "topic": "İngilizce Konuşma",
+  "chain": [
+   "1. Her gün kısa ama sesli konuş.\n\nKafanın içinde kurduğun cümle konuşma sayılmaz; ağzından çıkması gerekiyor. Ses, kas hafızası demek.\n\nBaşlamak için: gününü bir dakika boyunca yüksek sesle anlat.",
+   "2. Önce konuş, sonra cilala.\n\nHata, konuştuğunun kanıtı. Cümleyi kafanda kusursuz kurmaya çalışırsan sıra sana hiç gelmez.\n\nYanlış söyledin mi? Düzelt, devam et:\n“Sorry, I mean…” = Pardon, demek istediğim…",
+   "3. Bildiğin kalıplarla başla, cümleyi uzatma.\n\nKısa ve doğru cümle, uzun ve donmuş cümleden iyidir:\n“I'm not sure, but I think…”\n“The thing is…”\n“What I mean is…”\n\nBu üç kalıp bir sohbeti epey taşır.",
+   "Bu akşamın görevi: Gününü bir dakika boyunca yüksek sesle İngilizce anlat.\n\nKalıpları sesli kullanmak için LINGOOF'ta Goof'a dokun, “Konuş”u seç; sen konuşursun, Goof sesli cevap verir 🎙️ {LINK}"
+  ],
+  "hook_tipi": "duygu"
  },
  {
   "n": 262,
@@ -3994,7 +4138,8 @@
   "series": "Erasmus",
   "img": null,
   "text": "Erasmus'ta ilk hafta. Sana bir “buddy” (gönüllü öğrenci rehberi) atanıyor:\n\n“My buddy showed me around campus.” = Buddy'm bana kampüsü gezdirdi.\n\n“show someone around” = birine bir yeri gezdirmek.\nSen de sorabilirsin: “Could you show me around?” = Bana etrafı gösterir misin?\n\nSen olsan ilk nereyi görmek isterdin?",
-  "topic": "Erasmus"
+  "topic": "Erasmus",
+  "hook_tipi": "sahne"
  },
  {
   "n": 460,
@@ -4027,7 +4172,8 @@
    "Özet: I'm good, thanks! · I think I'll pass this time. · Can I take a rain check? · Maybe next time! · I'll think about it.",
    "Kaydet, gönder, yorum yap"
   ],
-  "src": "k11-kibar-hayir"
+  "src": "k11-kibar-hayir",
+  "hook_tipi": "hata"
  },
  {
   "n": 425,
@@ -4040,7 +4186,8 @@
   "fallback_img": "medya:v3/g26-vs-b1c1.jpg",
   "alt": "Goof'lu animasyon: aynı cümlenin B1 ve C1 halleri.",
   "src": "g26-vs-b1c1",
-  "reply": "Yarın 13:00: “Kıyamam” nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜\n\nLINGOOF: A1'den C1'e İngilizce, her şık için Türkçe açıklama, Goof'la sesli prova. İlk dersler ücretsiz 💜 {LINK}"
+  "reply": "Yarın 13:00: “Kıyamam” nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜\n\nLINGOOF: A1'den C1'e İngilizce, her şık için Türkçe açıklama, Goof'la sesli prova. İlk dersler ücretsiz 💜 {LINK}",
+  "hook_tipi": "merak"
  },
  {
   "n": 264,
@@ -4049,7 +4196,8 @@
   "series": "Kelime Kutusu",
   "img": null,
   "text": "Kelime kutusu 📦 Erasmus'ta lazım olacak 3 okul kelimesi\n\n1. “semester” = dönem (İngiltere'de çoğu zaman “term”)\n“The spring semester starts in February.”\n\n2. “deadline” = son teslim tarihi\n“The deadline is Friday at noon.”\n\n3. “resit” = bütünleme (İngiltere) · ABD'de “retake”\n“I have to resit the exam in June.” = Haziranda bütünlemeye gireceğim.\n\nSen hiç bütünlemeye kaldın mı? 😅",
-  "topic": "Erasmus"
+  "topic": "Erasmus",
+  "hook_tipi": "liste"
  },
  {
   "n": 265,
@@ -4058,7 +4206,8 @@
   "series": "Akşam Notu",
   "img": null,
   "text": "Noel arifesi 🎄 Erasmus yurdunda herkes evine gidiyor. Duyacağın soru:\n\n“Are you going home for the holidays?” = Tatilde evine gidiyor musun?\n\n👉 “Yes, I'm flying back on Friday.” = Evet, cuma uçuyorum.\n👉 “No, I'm staying here. Want to hang out?” = Hayır, buradayım. Takılalım mı?\n\nYurt dışında yılbaşını hiç tek geçirdin mi?",
-  "topic": "Erasmus"
+  "topic": "Erasmus",
+  "hook_tipi": "sahne"
  },
  {
   "n": 266,
@@ -4067,7 +4216,8 @@
   "series": "Günün Cümlesi",
   "img": null,
   "text": "Ofiste ya da yurtta Secret Santa çekilişi var 🎁 (Bizdeki yılbaşı çekilişi)\n\n👉 “Who did you get?” = Sana kim çıktı?\n👉 “It's a secret!” = Sır!\n👉 “The budget is 20 euros.” = Bütçe 20 euro.\n\nHediyeyi verirken: “Merry Christmas! I hope you like it.”\n\nSenin aldığın en iyi çekiliş hediyesi neydi?",
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "sahne"
  },
  {
   "n": 484,
@@ -4075,8 +4225,9 @@
   "time": "11:00",
   "series": "Bunu Biliyor muydun?",
   "topic": "İngilizce",
-  "text": "Bunu biliyor muydun? 🎁\nYarın, 26 Aralık, İngiltere'de “Boxing Day”. Boksla hiçbir ilgisi yok 😄\n\nAdının, eskiden Noel'in ertesi günü çalışanlara ve esnafa verilen hediye kutularından (Christmas box) geldiği söylenir. Bugün resmî tatil ve büyük indirim günü.\n\n“Are you going to the Boxing Day sales?”\n\nSen indirim günlerinde neye bakarsın?",
-  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜"
+  "text": "Yarın İngiltere'de “Boxing Day” ve boksla hiçbir ilgisi yok 🎁\n\nAdının, eskiden Noel'in ertesi günü çalışanlara ve esnafa verilen hediye kutularından (Christmas box) geldiği söylenir. Bugün resmî tatil ve büyük indirim günü.\n\n“Are you going to the Boxing Day sales?”\n\nSen indirim günlerinde neye bakarsın?",
+  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜",
+  "hook_tipi": "merak"
  },
  {
   "n": 426,
@@ -4089,7 +4240,8 @@
   "fallback_img": "medya:v3/g27-nasil-kiyamam.jpg",
   "alt": "Goof'lu animasyon: “Kıyamam” için üç İngilizce karşılık.",
   "src": "g27-nasil-kiyamam",
-  "reply": "Yarın 13:00: “crash out” ne demek? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜\n\nLINGOOF: A1'den C1'e İngilizce, her şık için Türkçe açıklama, Goof'la sesli prova. İlk dersler ücretsiz 💜 {LINK}"
+  "reply": "Yarın 13:00: “crash out” ne demek? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜\n\nLINGOOF: A1'den C1'e İngilizce, her şık için Türkçe açıklama, Goof'la sesli prova. İlk dersler ücretsiz 💜 {LINK}",
+  "hook_tipi": "hata"
  },
  {
   "n": 268,
@@ -4099,7 +4251,8 @@
   "img": null,
   "text": "25 Aralık: İngilizce konuşulan birçok ülkede bugün Christmas, yani Noel 🎄\n\nKutladığını bildiğin birine:\n“Merry Christmas!” = Mutlu Noeller!\n(KRİS-mıs, t okunmaz)\n\nEmin değilsen ya da bütün ekibe yazıyorsan:\n“Happy holidays!” = İyi tatiller!\nNoel'i de yılbaşını da kapsar, herkese uyar.\n\n“Season's greetings!” daha resmî; kartlarda ve iş e-postalarında görülür.\n\nSen yabancı iş arkadaşlarına hangisini yazarsın?",
   "reply": "Bonus 🎄 İngiltere'de “Happy Christmas!” da çok duyulur.",
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "diğer"
  },
  {
   "n": 269,
@@ -4108,7 +4261,8 @@
   "series": "Akşam Notu",
   "img": null,
   "text": "Erasmus'ta yeni tanıştığın biri ayrılırken: “We should hang out sometime!”\n\nPlan mı yaptınız? Henüz değil 😄 İngilizcede bu bazen sadece sıcak bir veda.\n\nGerçek bir plan istiyorsan netleştir:\n👉 “Sure! Are you free on Saturday?” = Olur! Cumartesi boş musun?\n\nSen “bir ara görüşelim” deyip hiç görüşmediğin kaç kişi var? 😅",
-  "topic": "Erasmus"
+  "topic": "Erasmus",
+  "hook_tipi": "merak"
  },
  {
   "n": 270,
@@ -4117,7 +4271,8 @@
   "series": "Erasmus",
   "img": null,
   "text": "Tatilde Erasmus yurdu sessiz; aileni, arkadaşlarını, mantıyı özledin 🥟\n\n👉 “I'm so homesick.” = Memleketi çok özledim.\n👉 “I miss my mum's cooking.” = Annemin yemeklerini özledim.\n\n“homesick” tek kelimeyle bizim gurbet duygusu. Döndükten sonra Erasmus'u özlersen: “I miss my Erasmus life.”\n\nSen en çok neyi özlerdin?",
-  "topic": "Erasmus"
+  "topic": "Erasmus",
+  "hook_tipi": "duygu"
  },
  {
   "n": 461,
@@ -4151,7 +4306,8 @@
    "Kaydet, gönder, yorum yap"
   ],
   "src": "k12-yeniyil-mesaj",
-  "reply": "LINGOOF: A1'den C1'e İngilizce, her şık için Türkçe açıklama, Goof'la sesli prova. İlk dersler ücretsiz 💜 {LINK}"
+  "reply": "LINGOOF: A1'den C1'e İngilizce, her şık için Türkçe açıklama, Goof'la sesli prova. İlk dersler ücretsiz 💜 {LINK}",
+  "hook_tipi": "fayda"
  },
  {
   "n": 427,
@@ -4167,7 +4323,8 @@
   "spoiler": [
    "B. Gen Z İngilizcesinde crash out = sinirden kendini kaybedip olay çıkarmak. Not: İngiltere'de “I crashed out on the sofa” ise “koltukta sızıp kaldım” demek."
   ],
-  "reply": "Yarın 13:00: uygulamadan bir sahne: available from. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
+  "reply": "Yarın 13:00: uygulamadan bir sahne: available from. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "hook_tipi": "sahne"
  },
  {
   "n": 272,
@@ -4175,8 +4332,9 @@
   "time": "18:00",
   "series": "Bunu Biliyor muydun?",
   "img": null,
-  "text": "Bunu biliyor muydun? 🎓\nABD'de üniversite öğrencisine çoğu zaman “Where do you go to school?” diye sorulur. “school” orada üniversiteyi de kapsıyor; “college” da günlük dilde üniversite demek.\n\nİngiltere'de ise “uni”: “What are you studying at uni?”\n\nYani ABD'de “I go to school in Boston” diyen biri lise öğrencisi olmayabilir 😄\n\nSen “üniversite” derken hangisini kullanırsın: university, college, uni?",
-  "topic": "Erasmus"
+  "text": "ABD'de “I go to school in Boston” diyen biri lise öğrencisi olmayabilir 🎓\n\nOrada üniversite öğrencisine çoğu zaman “Where do you go to school?” diye sorulur. “school” üniversiteyi de kapsıyor; “college” da günlük dilde üniversite demek.\n\nİngiltere'de ise “uni”: “What are you studying at uni?”\n\nSen “üniversite” derken hangisini kullanırsın: university, college, uni?",
+  "topic": "Erasmus",
+  "hook_tipi": "merak"
  },
  {
   "n": 273,
@@ -4185,7 +4343,8 @@
   "series": "Akşam Notu",
   "img": null,
   "text": "Erasmus'ta “Turkish night” yaptınız; masada sarma, börek, baklava. Misafirler bakıyor, kimse elini uzatmıyor.\n\nBizim “Buyrun!” İngilizcede:\n👉 “Help yourself!” = Buyrun, alın, çekinmeyin!\n👉 “Dig in!” = Hadi başlayın!\n\nBiri tadınca soracak: “What's this called?” = Bunun adı ne?\n\nSen yabancı arkadaşlarına hangi Türk yemeğini tattırırdın?",
-  "topic": "Erasmus"
+  "topic": "Erasmus",
+  "hook_tipi": "sahne"
  },
  {
   "n": 274,
@@ -4194,7 +4353,8 @@
   "series": "Erasmus",
   "img": null,
   "text": "Erasmus grubunda davet: “Potluck dinner on Saturday!” 🍲\n\n“potluck” = herkesin bir yemek getirdiği akşam yemeği.\n👉 “What should I bring?” = Ne getireyim?\n👉 “I'll bring dessert.” = Ben tatlı getiririm.\n\nDavette “BYO” görürsen: bring your own, kendininkini getir.\n\nSen potluck'a ne götürürdün?",
-  "topic": "Erasmus"
+  "topic": "Erasmus",
+  "hook_tipi": "sahne"
  },
  {
   "n": 485,
@@ -4202,8 +4362,9 @@
   "time": "11:00",
   "series": "Bunu Biliyor muydun?",
   "topic": "İngilizce",
-  "text": "Bunu biliyor muydun? 🎬\nDictionary.com'un 2026 yılın kelimesi kısa listesinde “odyssey” vardı. Sebeplerinden biri: yazın vizyona giren “The Odyssey” filmi.\n\n“odyssey” = uzun, maceralı bir yolculuk. Kelime, Homeros'un Odysseus'un eve dönüşünü anlatan destanından geliyor.\n\n“Getting my visa was a real odyssey.” = Vize almak tam bir destandı.\n\nSenin 2026'daki “odyssey”in neydi?",
-  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜"
+  "text": "Vize almak için aylarca uğraştıysan bunun tek kelimelik İngilizcesi var 🎬\n\nDictionary.com'un 2026 yılın kelimesi kısa listesinde “odyssey” vardı. Sebeplerinden biri: yazın vizyona giren “The Odyssey” filmi.\n\n“odyssey” = uzun, maceralı bir yolculuk. Kelime, Homeros'un Odysseus'un eve dönüşünü anlatan destanından geliyor.\n\n“Getting my visa was a real odyssey.” = Vize almak tam bir destandı.\n\nSenin 2026'daki “odyssey”in neydi?",
+  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜",
+  "hook_tipi": "merak"
  },
  {
   "n": 428,
@@ -4219,7 +4380,8 @@
   "spoiler": [
    "from. Başlangıç tarihi from ile söylenir; since geçmişten bugüne süren şeyler için: “I've lived here since 2020.”"
   ],
-  "reply": "Yarın 13:00: mülakatın son sorusu. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
+  "reply": "Yarın 13:00: mülakatın son sorusu. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "hook_tipi": "sahne"
  },
  {
   "n": 276,
@@ -4228,9 +4390,10 @@
   "series": "Goof'un Pazar Hikâyesi",
   "img": null,
   "poll": null,
-  "text": "Goof'un pazar hikâyesi 💜\n\nYılbaşına az kaldı. Pamukkale'de tanıştığım bir arkadaşıma hediye almak için bugün Moda'daki küçük dükkânları gezdim 🎁 Sonunda mor bir atkıda karar kıldım. Başka renk mi olacaktı? 😄\n\nKasada dedim ki:\n“It's a gift. Could you gift-wrap it?”\n= Hediye olacak. Hediye paketi yapar mısınız?\n\nSatıcı kurdeleyi bile mor seçti. Paket küçük ama içindeki “seni düşündüm” kocaman 💜",
+  "text": "Hediye aldın, kasada “Paket yapar mısınız?” demen lazım. İngilizcesi tek cümle 🎁\n\nYılbaşına az kaldı. Pamukkale'de tanıştığım bir arkadaşıma hediye almak için Moda'daki küçük dükkânları gezdim. Sonunda mor bir atkıda karar kıldım. Başka renk mi olacaktı? 😄\n\nKasada dedim ki:\n“It's a gift. Could you gift-wrap it?”\n= Hediye olacak. Hediye paketi yapar mısınız?\n\nSatıcı kurdeleyi bile mor seçti.\n\nGoof'un pazar hikâyesi 💜",
   "reply": "Bazen kasiyer senden önce davranır:\n“Would you like it gift-wrapped?” = Hediye paketi yapalım mı?\nCevabın hazır: “Yes, please!” 🎁",
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "fayda"
  },
  {
   "n": 277,
@@ -4241,7 +4404,8 @@
   "text": "Erasmus haftasının özeti ✈️ Başvurudan ilk haftaya 7 cümle tek kartta.\n\nKaydet 🔖 Başvuru, ev arama ve ilk hafta için lazım.\n\nHangisi senin için en zoru? Numarasını yaz 💜",
   "reply": "Her güne küçük bir adım: LINGOOF'ta “Günün yolu” ana ekranda seni bekliyor. İndirmesi ücretsiz 💜\n{LINK}",
   "alt": "LINGOOF özet kartı, Goof 2.0 ile: Erasmus İngilizcesi, 7 cümle: I am applying for… because…, learning agreement, Dear Professor Smith, office hours, Are bills included?, resit, Help yourself!",
-  "topic": "Erasmus"
+  "topic": "Erasmus",
+  "hook_tipi": "liste"
  },
  {
   "n": 278,
@@ -4252,7 +4416,8 @@
   "poll": null,
   "text": "2026'nın son haftasına girdik 🎉 Ofiste, okulda, kafede vedalaşırken bu üçü çok işine yarar:\n\n“Happy holidays!” = İyi tatiller!\nCuma günü konuşmuştuk, bu hafta da geçerli.\n\n“See you next year!” = Seneye görüşürüz!\nEsprisi şu: “seneye” dediğin aslında birkaç gün sonra 😄\n\n“Have a great New Year's!” = Yılbaşın güzel geçsin!\nABD'de tek başına “New Year's” = yılbaşı.\n\nBu hafta kime “See you next year!” diyeceksin?",
   "reply": null,
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "liste"
  },
  {
   "n": 429,
@@ -4265,7 +4430,8 @@
   "fallback_img": "medya:v3/g30-pov-sorular.jpg",
   "alt": "Goof'lu sahne: mülakatın sonunda “Do you have any questions for us?” sorusuna güçlü cevap.",
   "src": "g30-pov-sorular",
-  "reply": "Yarın 13:00: “Darısı başına” nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
+  "reply": "Yarın 13:00: “Darısı başına” nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "hook_tipi": "sahne"
  },
  {
   "n": 280,
@@ -4274,9 +4440,10 @@
   "series": "Goof Soruyor",
   "img": null,
   "poll": null,
-  "text": "Goof soruyor 🎙️\n\n“What's your New Year's resolution?”\n= Yeni yıl hedefin ne?\n\n“resolution” (re-zı-LUU-şın) burada kendine verdiğin söz, karar demek.\n\nŞöyle başlayabilirsin:\n“My New Year's resolution is to...”\nya da\n“In 2027, I'm going to...”\n\nKüçük ya da büyük, hedefini yorumlara İngilizce yaz 💜",
+  "text": "Bu hafta herkes soracak: “What's your New Year's resolution?” Cevabın hazır mı? 🎯\n\n= Yeni yıl hedefin ne?\n\n“resolution” (re-zı-LUU-şın) burada kendine verdiğin söz, karar demek.\n\nŞöyle başlayabilirsin:\n“My New Year's resolution is to...”\nya da\n“In 2027, I'm going to...”\n\nKüçük ya da büyük, hedefini yorumlara İngilizce yaz 💜\n\nGoof soruyor 🎙️",
   "reply": "Benimki hazır 💜\n“I'm going to speak English every single day!”\n= Her gün, hiç aksatmadan İngilizce konuşacağım!\n\nÖnceden verilmiş bir karar olduğu için “going to” kullandım. Kısa da olsa, söz!",
-  "topic": "İngilizce Konuşma"
+  "topic": "İngilizce Konuşma",
+  "hook_tipi": "soru"
  },
  {
   "n": 281,
@@ -4287,7 +4454,8 @@
   "poll": null,
   "text": "Yılın son sesli görevi 💜 2027 için koca hedefler yerine tek bir küçük alışkanlık:\n\nHer gün aynı saatte, 10 dakika, sesli İngilizce. Az mı? Bir yılda 60 saati geçer.\n\nEn kolayı onu sabah kahvesine bağlamak ☕\n1. İlk yudumda günün planını söyle: “Today I'm going to...”\n2. Burada öğrendiğin bir cümleyi üç kez sesli tekrarla.\n3. Etrafında gördüğün üç şeyi anlat.\n\nTakvime her gün bir ✅ koy, zinciri kırma. Senin 10 dakikan hangi saatte?",
   "reply": "Her gün için hazır bir başlangıç noktası istersen: LINGOOF'ta ana ekrandaki “Günün yolu” seni adım adım götürüyor. İndirmesi ücretsiz 💜\n{LINK}",
-  "topic": "İngilizce Konuşma"
+  "topic": "İngilizce Konuşma",
+  "hook_tipi": "karşıt"
  },
  {
   "n": 282,
@@ -4298,7 +4466,8 @@
   "poll": null,
   "text": "Yıl bitmeden kısa bir geriye bakış 🔙\n\n“This year, I learned how to...”\n= Bu yıl ... yapmayı öğrendim.\n“This year, I learned how to order coffee in English.”\n\n“I'm proud of myself for...”\n= ... için kendimle gurur duyuyorum.\nArkasından fiil gelirse -ing alır: “I'm proud of myself for speaking up in meetings.”\n\nKüçük adımlar da sayılır! Birini seç, yorumlarda İngilizce tamamla 👇",
   "reply": "Goof'tan bir örnek 💜\n“This year, I learned how to laugh at my own mistakes.”\n= Bu yıl kendi hatalarıma gülmeyi öğrendim.",
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "duygu"
  },
  {
   "n": 462,
@@ -4332,7 +4501,8 @@
    "Kaydet, gönder, yorum yap"
   ],
   "src": "k13-hedef",
-  "reply": "LINGOOF: A1'den C1'e İngilizce, her şık için Türkçe açıklama, Goof'la sesli prova. İlk dersler ücretsiz 💜 {LINK}"
+  "reply": "LINGOOF: A1'den C1'e İngilizce, her şık için Türkçe açıklama, Goof'la sesli prova. İlk dersler ücretsiz 💜 {LINK}",
+  "hook_tipi": "liste"
  },
  {
   "n": 430,
@@ -4345,7 +4515,8 @@
   "fallback_img": "medya:v3/g31-nasil-darisi.jpg",
   "alt": "Goof'lu animasyon: “Darısı başına” için üç İngilizce karşılık.",
   "src": "g31-nasil-darisi",
-  "reply": "Yarın 13:00: “Oh olsun” nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
+  "reply": "Yarın 13:00: “Oh olsun” nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "hook_tipi": "hata"
  },
  {
   "n": 284,
@@ -4356,7 +4527,8 @@
   "poll": null,
   "text": "Saat 00.00, yeni yıl başladı 🎉 Telefonun titriyor, sen de Erasmus'ta tanıştığın arkadaşına hemen yazıyorsun:\n“Happy New Years!”\n\nDoğru mu, yanlış mı? 🤔 Yanlışsa düzelt. Cevap ilk yorumda 👇",
   "reply": "Yanlış ❌ Doğrusu: “Happy New Year!” ✅\nTek bir yeni yılı kutluyorsun, o yüzden -s yok.\nPeki “New Year's Eve”deki 's ne? O çoğul değil, iyelik: yeni yılın arifesi. “New Year's Day” ve “New Year's resolution” da aynı mantıkla yazılır 😉",
-  "topic": "İngilizce Öğren"
+  "topic": "İngilizce Öğren",
+  "hook_tipi": "sahne"
  },
  {
   "n": 285,
@@ -4364,9 +4536,10 @@
   "time": "21:00",
   "series": "Goof'un Günlüğü",
   "poll": null,
-  "text": "Goof'un günlüğü 💜 Galata Köprüsü'nden\n\nGün batımında buradaydım: turuncu bir Haliç, olta sallayan balıkçılar, tepemde martılar. Yılın en güzel manzarası 🌅\n\nBu yıl Kapadokya'da balon oldum, Pamukkale'de çıplak ayakla yürüdüm, Efes'te sütunlar arasında dolaştım, Uzungöl'de sisle çay içtim...\n\nGalata'da “What a view!” demiştim. Şimdi sıra bunda:\n“What a year!” = Ne yıl ama!\n\nYol arkadaşım olduğun için teşekkürler 🙏",
+  "text": "Bu yıl Kapadokya'da balon oldum, Uzungöl'de sisle çay içtim. Hepsini tek cümleye sığdırdım 🌅\n\nGün batımında Galata Köprüsü'ndeydim: turuncu bir Haliç, olta sallayan balıkçılar, tepemde martılar.\n\nPamukkale'de çıplak ayakla yürüdüm, Efes'te sütunlar arasında dolaştım...\n\nGalata'da “What a view!” demiştim. Şimdi sıra bunda:\n“What a year!” = Ne yıl ama!\n\nYol arkadaşım olduğun için teşekkürler 🙏\n\nGoof'un günlüğü 💜",
   "reply": null,
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "duygu"
  },
  {
   "n": 286,
@@ -4377,7 +4550,8 @@
   "poll": null,
   "text": "Yılbaşı gecesine bir gün kaldı. Bugünlerde herkesin sorduğu soru 🎉\n\n“What are you doing for New Year's Eve?”\n= Yılbaşı gecesi ne yapıyorsun?\n\nİki klasik cevap:\n👉 “Just a quiet night at home.” = Evde sakin bir gece, o kadar.\n👉 “We're having a small party.” = Küçük bir parti veriyoruz.\n\n“are doing” şimdiki zaman ama yarın geceyi soruyor: kesinleşmiş planlar için böyle.\n\nSen hangi takımdasın? 😄",
   "reply": "Henüz plan yoksa dürüst cevap: “No plans yet!” = Henüz bir planım yok!",
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "merak"
  },
  {
   "n": 431,
@@ -4390,7 +4564,8 @@
   "fallback_img": "medya:v3/g32-nasil-ohsun.jpg",
   "alt": "Goof'lu animasyon: “Oh olsun” için üç İngilizce karşılık.",
   "src": "g32-nasil-ohsun",
-  "reply": "Yarın 13:00: Aralık'ın 5 altın cümlesi tek yerde. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜"
+  "reply": "Yarın 13:00: Aralık'ın 5 altın cümlesi tek yerde. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "hook_tipi": "soru"
  },
  {
   "n": 288,
@@ -4401,7 +4576,8 @@
   "poll": null,
   "text": "Yarın gece, yılbaşı partisi. Saat 23.59, herkes ekrana bakıp hep bir ağızdan sayıyor:\n“Ten, nine, eight... three, two, one!”\n“Happy New Year!” 🎉\n\nSarılmalar bitince yanındakine dön:\n“Did you make a wish?” = Dilek tuttun mu?\n\nAlternatif: “What did you wish for?” = Ne diledin?\nAma derler ki dileğini söylersen gerçekleşmez 😄\n\nSen her yılbaşı dilek tutar mısın?",
   "reply": null,
-  "topic": "İngilizce Konuşma"
+  "topic": "İngilizce Konuşma",
+  "hook_tipi": "sahne"
  },
  {
   "n": 289,
@@ -4413,7 +4589,8 @@
   "text": "Yılın özeti 💜 2026'da burada konuştuğumuz 9 cümle tek kartta.\n\nHangisini en çok kullandın? Yorumlara numarasını yaz, kartı da kaydet 🔖",
   "reply": "2027'ye sesli girmek için: LINGOOF'ta Goof'la sesli prova et 🎙️\n{LINK}",
   "alt": "LINGOOF yılın özeti kartı, Goof 2.0 ile: 2026'nın 9 cümlesi: Could you say that again?, Tell me about yourself, I'll get back to you, Sorry, I was on mute, I'm down!, I'm good, thanks!, Knock on wood!, No spoilers!, Spill the tea!",
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "liste"
  },
  {
   "n": 290,
@@ -4424,7 +4601,8 @@
   "poll": null,
   "text": "Ve geldik 2026'nın son gününe ☀️ Bugüne yakışan bir söz:\n\n“Out with the old, in with the new!”\n= Eskiyi uğurla, yeniye merhaba!\n\nYılbaşında çok duyulur ama sadece takvim için değil. Telefonunu yenilerken, dolabını toparlarken de söylenir:\n“New phone? Out with the old, in with the new!” 📱\n\nBizim önerimiz: “Ya yanlış söylersem?” korkusunu 2026'da bırak. Sen neyi bırakıyorsun?",
   "reply": null,
-  "topic": "İngilizce"
+  "topic": "İngilizce",
+  "hook_tipi": "duygu"
  },
  {
   "n": 433,
@@ -4457,7 +4635,8 @@
    "Özet: I'm down! What time? · Sorry, I was on mute. · I'll get back to you. · Knock on wood! · I'm good, thanks!",
    "Kaydet, gönder, yorum yap"
   ],
-  "src": "k14-aralik-ozet"
+  "src": "k14-aralik-ozet",
+  "hook_tipi": "liste"
  },
  {
   "n": 292,
@@ -4466,9 +4645,10 @@
   "series": "Goof Soruyor",
   "img": null,
   "poll": null,
-  "text": "Goof soruyor 🎙️ Yılın son sorusu!\n\n“Describe 2026 in one word.”\n= 2026'yı tek kelimeyle anlat.\n\nŞöyle başlayabilirsin:\n“My word for 2026 is...”\nMesela: “Busy!”, “Crazy!”, “Unforgettable!”\n\nKelimeni yorumlara İngilizce yaz, nedenini de eklersen bayılırız 💜",
+  "text": "2026'yı tek İngilizce kelimeyle anlat. Benimki ilk yorumda 💜\n\n“Describe 2026 in one word.”\n= 2026'yı tek kelimeyle anlat.\n\nŞöyle başlayabilirsin: “My word for 2026 is...”\nMesela: “Busy!”, “Crazy!”, “Unforgettable!”\n\nKelimeni yorumlara İngilizce yaz, nedenini de eklersen bayılırız.\n\nGoof soruyor 🎙️",
   "reply": "Benim kelimem: “Brave!” = Cesur!\n“On my first day here, I was so nervous, but I kept talking anyway.”\n= Buradaki ilk günümde çok gergindim ama yine de konuşmaya devam ettim 💜",
-  "topic": "İngilizce Konuşma"
+  "topic": "İngilizce Konuşma",
+  "hook_tipi": "soru"
  },
  {
   "n": 293,
@@ -4482,6 +4662,7 @@
   "topic": "İngilizce",
   "video": "medya:v3/g33-vs-2027.mp4",
   "fallback_img": "medya:v3/g33-vs-2027.jpg",
-  "alt": "Goof'lu animasyon: 2027 hedefleri, eski usul ve Gen Z usulü."
+  "alt": "Goof'lu animasyon: 2027 hedefleri, eski usul ve Gen Z usulü.",
+  "hook_tipi": "duygu"
  }
 ]

@@ -57,6 +57,9 @@ Bunlar (ve benzerleri) ana örnek olarak kullanılmaz. Bir konuyu anlatmak için
 
 ## 5. Plan dosyaları
 
+- Marka ve kanca: `MARKA.md` (kime, ne, ses, izinli iddialar) ve `HOOKLAR.md` (ilk satır kancadır, 10 kanca yöntemi,
+  kanıtlanmış açılışlar, kazananlar günlüğü). Threads planındaki her gönderi `hook_tipi` taşır.
+
 - Stüdyo (Instagram + Threads videoları ve carousel'lar): `studio/plans/guncel.py` → `guncel.json`, `guncel_posts.json`
 - Threads metinleri: `lingoof-threads-bot/plan/guncel_v1.py` (denetimde bu listedeki klasiklerin bir kısmını arar,
   bulursa durur).

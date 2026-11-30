@@ -44,6 +44,38 @@ Son 7 gün: **5864** · önceki 7 gün: 14547
 
 Aynı 7 günde kendi gönderilerimiz 1006, başkalarının gönderilerine yazdığımız yanıtlar 6677 görüntülenme aldı · yanıtların payı %87. Hesap düzeyi `views` metriği yaklaşık bu ikisinin toplamı: büyümenin motoru yanıtlar.
 
+## Kanca tipine göre
+
+İlk satırın tipi (`hook_tipi`, HOOKLAR.md). 1 Aralık öncesi gönderilerde tip ilk satırdan tahmin edildi; "etiket" = yalnızca seri adıyla açılan eski düzen.
+
+**Son 14 gün**
+
+| Kanca | Gönderi | Ort. görüntülenme | Medyan | Ort. beğeni | Ort. yorum | Etkileşim oranı |
+|---|---:|---:|---:|---:|---:|---:|
+| fayda | 1 | 139 | 139 | 1.0 | 0.0 | %2.2 |
+| duygu | 2 | 70 | 70 | 1.0 | 0.5 | %2.1 |
+| diğer | 11 | 51 | 37 | 1.1 | 0.0 | %2.2 |
+| merak | 3 | 37 | 23 | 1.0 | 0.0 | %2.7 |
+| soru | 4 | 45 | 47 | 0.8 | 0.0 | %1.7 |
+| hata | 4 | 52 | 40 | 0.8 | 0.0 | %1.5 |
+| etiket | 21 | 34 | 28 | 0.7 | 0.0 | %2.1 |
+| sahne | 17 | 44 | 29 | 0.5 | 0.0 | %1.3 |
+| liste | 7 | 71 | 37 | 0.6 | 0.0 | %0.8 |
+
+**Tümü**
+
+| Kanca | Gönderi | Ort. görüntülenme | Medyan | Ort. beğeni | Ort. yorum | Etkileşim oranı |
+|---|---:|---:|---:|---:|---:|---:|
+| hata | 12 | 112 | 40 | 1.8 | 0.0 | %1.9 |
+| fayda | 2 | 114 | 114 | 1.0 | 0.0 | %1.8 |
+| duygu | 5 | 88 | 99 | 1.6 | 0.2 | %2.0 |
+| sahne | 44 | 67 | 21 | 1.2 | 0.0 | %1.9 |
+| diğer | 36 | 34 | 16 | 1.2 | 0.0 | %3.6 |
+| soru | 9 | 50 | 45 | 1.1 | 0.0 | %2.5 |
+| etiket | 57 | 60 | 24 | 1.0 | 0.1 | %1.9 |
+| liste | 19 | 60 | 37 | 1.1 | 0.0 | %1.9 |
+| merak | 6 | 38 | 30 | 1.0 | 0.0 | %2.7 |
+
 ## Biçime göre
 
 | Biçim | Gönderi | Ort. görüntülenme | Medyan | Ort. beğeni | Ort. yorum | Etkileşim oranı |

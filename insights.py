@@ -15,6 +15,7 @@ from datetime import date, datetime, timedelta
 from urllib.parse import parse_qs, urlparse
 
 from bot import ROOT, TZ, api, load, media_kind, save, slot_time
+from kanca import hook_of
 
 METRICS = ['views', 'likes', 'replies', 'reposts', 'quotes', 'shares']
 ENGAGE = METRICS[1:]
@@ -231,6 +232,17 @@ def report(rows, data, now):
     out += clicks_section(data, rows)
     out += replies_section(data, now)
     out += profile_views_section(data, rows, now)
+    by_hook, by_hook_recent = {}, {}
+    recent = now - timedelta(days=14)
+    for r in rows:
+        by_hook.setdefault(r['hook'], []).append(r)
+        if r['when'] >= recent:
+            by_hook_recent.setdefault(r['hook'], []).append(r)
+    out += ['## Kanca tipine göre', '',
+            'İlk satırın tipi (`hook_tipi`, HOOKLAR.md). 1 Aralık öncesi gönderilerde tip ilk satırdan tahmin edildi; '
+            '"etiket" = yalnızca seri adıyla açılan eski düzen.', '',
+            '**Son 14 gün**', '', table(by_hook_recent, 'Kanca') if by_hook_recent else '–', '',
+            '**Tümü**', '', table(by_hook, 'Kanca'), '']
     out += ['## Biçime göre', '', table(by_kind, 'Biçim'), '',
             '## Seriye göre', '', table(by_series, 'Seri'), '',
             '## Saate göre', '', table(by_time, 'Saat'), '',
@@ -278,7 +290,34 @@ def user_metrics(token, data, now):
         print(f'Profil görüntülenmeleri alınamadı: {e}')
 
 
+def build_rows(data, state, posts):
+    """insights.json'daki gönderi ölçümlerini plandaki bilgilerle (seri, saat, biçim, kanca tipi) birleştirir."""
+    rows = []
+    for n, m in data['posts'].items():
+        p = posts.get(n)
+        if not p:
+            continue
+        start = p['text'].split('\n')[0][:40].replace('|', '/')
+        kind = (state['posted'].get(n) or {}).get('kind') or media_kind(p)
+        rows.append({**m, 'n': int(n), 'date': p['date'], 'time': p['time'], 'series': p['series'], 'start': start,
+                     'kind': kind, 'hook': hook_of(p), 'when': slot_time(p), 'eng': sum(m[k] for k in ENGAGE)})
+    rows.sort(key=lambda r: r['when'])
+    return rows
+
+
+def offline_report():
+    """API'ye gitmeden, mevcut insights.json'dan insights.md'yi yeniden yazar (plan değişince tablolar güncellensin)."""
+    data = load('insights.json', {'posts': {}, 'followers': []})
+    fetched = [v.get('fetched') for v in data['posts'].values() if v.get('fetched')]
+    now = max(datetime.fromisoformat(x) for x in fetched).astimezone(TZ) if fetched else datetime.now(TZ)
+    rows = build_rows(data, load('state.json', {'posted': {}}), {str(p['n']): p for p in load('posts.json')})
+    (ROOT / 'insights.md').write_text(report(rows, data, now), encoding='utf-8')
+    print(f'insights.md yeniden yazıldı ({len(rows)} gönderi, API kullanılmadı).')
+
+
 def main():
+    if '--rapor' in sys.argv:
+        return offline_report()
     token = (os.environ.get('THREADS_TOKEN_LIVE') or os.environ.get('THREADS_TOKEN', '')).strip()
     if not token:
         sys.exit('THREADS_TOKEN tanımlı değil.')
@@ -321,16 +360,7 @@ def main():
     replies_metrics(token, data, state, now)
 
     save('insights.json', data)
-    rows = []
-    for n, m in data['posts'].items():
-        p = posts.get(n)
-        if not p:
-            continue
-        start = p['text'].split('\n')[0][:40].replace('|', '/')
-        kind = (state['posted'].get(n) or {}).get('kind') or media_kind(p)
-        rows.append({**m, 'n': int(n), 'date': p['date'], 'time': p['time'], 'series': p['series'], 'start': start,
-                     'kind': kind, 'when': slot_time(p), 'eng': sum(m[k] for k in ENGAGE)})
-    rows.sort(key=lambda r: r['when'])
+    rows = build_rows(data, state, posts)
     md = report(rows, data, now)
     (ROOT / 'insights.md').write_text(md, encoding='utf-8')
     summary = os.environ.get('GITHUB_STEP_SUMMARY')

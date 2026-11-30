@@ -2,7 +2,8 @@
 """LINGOOF Threads botu.
 
 planı (posts.json) Türkiye saatiyle, her gönderinin kendi tarih ve saatinde resmi Threads API ile paylaşır:
-metin, anket, görsel, video (Goof 2.0 videoları), carousel, spoiler'lı cevap ve paylaşımın altına ilk yorum.
+metin, anket, görsel, video (Goof 2.0 videoları), carousel, spoiler'lı cevap, paylaşımın altına ilk yorum ya da
+zincir (parçalar sırayla, her biri bir öncekinin altına; Threads 1/7, 2/7... diye gösterir).
 App Store linki ana gönderiye değil ilk yoruma (önizleme kartıyla) konur. Hangi paylaşımın yapıldığı state.json'da
 tutulur; aynı paylaşım iki kez gitmez, saati geçmiş paylaşımlar sonradan yığılmaz.
 
@@ -25,12 +26,17 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from kanca import kanca_sorunlari
+
 ROOT = Path(__file__).resolve().parent
 TZ = ZoneInfo('Europe/Istanbul')
 API = 'https://graph.threads.net/v1.0'
 LIMIT = 500                      # Threads metin sınırı; emojiler UTF-8 bayt uzunluğu kadar sayılır
 POLL_MAX = 25                    # anket seçeneği: 1–25 karakter; Türkçe harfler bayt sayılabileceği için baytla ölçülür
 MAX_TRIES = 3                    # aynı gönderi bu kadar kez hata verirse atlanır (her 15 dakikada boşuna denenmesin)
+HOOK_RULE_START = '2026-12-01'   # bu tarihten itibaren her gönderi kancayla açılır ve hook_tipi taşır (HOOKLAR.md)
+CHAIN_MAX = 9                    # zincir: ana gönderinin altına en fazla 9 parça
+CHAIN_RESUME_HOURS = 6           # yarım kalan zincir bu kadar saat içinde sonraki çalıştırmada tamamlanır
 
 
 def load(name, default=None):
@@ -234,9 +240,40 @@ def media_kind(post):
         return 'görsel'
     if post.get('poll'):
         return 'anket'
+    if post.get('chain'):
+        return 'zincir'
     if '{LINK}' in post.get('text', ''):
         return 'link'
     return 'metin'
+
+
+def has_link(post):
+    """Gönderi App Store linki taşıyor mu (ilk yorumda, zincirin son parçasında ya da izinli ana metinde)."""
+    return any('{LINK}' in (x or '') for x in [post.get('reply'), *(post.get('chain') or [])]) or \
+        ('{LINK}' in post.get('text', '') and post.get('link_main'))
+
+
+def chain_problems(post, cfg, n):
+    """Zincir (ana gönderinin altına sırayla eklenen parçalar) denetimi."""
+    out = []
+    chain = post.get('chain')
+    if chain is None:
+        return out
+    if not isinstance(chain, list) or not 1 <= len(chain) <= CHAIN_MAX:
+        return [f'zincir 1–{CHAIN_MAX} parça olmalı']
+    if post.get('reply'):
+        out.append('zincirli gönderide ayrıca reply olamaz (ilk yorum zincirin ilk parçasıdır)')
+    if post.get('spoiler'):
+        out.append('zincirli gönderide spoiler kullanılmaz')
+    for i, part in enumerate(chain, 1):
+        if not (part or '').strip():
+            out.append(f'zincirin {i}. parçası boş')
+            continue
+        if threads_len(fill(part, cfg, n)) > LIMIT:
+            out.append(f'zincirin {i}. parçası {threads_len(fill(part, cfg, n))} > {LIMIT}')
+        if '{LINK}' in part and i != len(chain):
+            out.append(f'zincirde link yalnızca son parçada olabilir ({i}. parçada var)')
+    return out
 
 
 def check_plan(posts, cfg, done=frozenset(), today=None):
@@ -244,6 +281,13 @@ def check_plan(posts, cfg, done=frozenset(), today=None):
     problems = []
     seen = set()
     manifest = medya_manifest()
+    links_by_day = {}
+    for post in posts:
+        if has_link(post):
+            links_by_day.setdefault(post['date'], []).append(post.get('n'))
+    for day, ns in sorted(links_by_day.items()):
+        if len(ns) > 1 and (not today or day >= today):
+            problems.append(f'{day}: {len(ns)} gönderide link var ({", ".join(f"#{x}" for x in ns)}); günde en fazla bir')
     for post in posts:
         n = post.get('n')
         if n in seen:
@@ -252,6 +296,9 @@ def check_plan(posts, cfg, done=frozenset(), today=None):
         if str(n) in done or (today and post['date'] < today):
             continue
         where = f'#{n} ({post["date"]} {post["time"]})'
+        if post['date'] >= HOOK_RULE_START:
+            problems += [f'{where}: {x}' for x in kanca_sorunlari(post)]
+        problems += [f'{where}: {x}' for x in chain_problems(post, cfg, n)]
         text = fill(post.get('text', ''), cfg, n)
         if threads_len(text) > LIMIT:
             problems.append(f'{where}: metin {threads_len(text)} > {LIMIT}')
@@ -429,6 +476,67 @@ def validate_containers(token, posts, pending, cfg, now):
     if not ok_all:
         sys.exit(1)
 
+def publish_reply(token, text, parent_id, link_url=None):
+    """Bir yanıtı (ilk yorum ya da zincir parçası) paylaşır; link kartı reddedilirse düz metinle bir kez daha dener."""
+    rp = {'media_type': 'TEXT', 'text': text, 'reply_to_id': parent_id}
+    if link_url:
+        rp['link_attachment'] = link_url              # link yalnızca yanıtta, önizleme kartıyla
+    try:
+        return publish(token, rp)
+    except RuntimeError as e:
+        if 'link_attachment' not in rp:
+            raise
+        print(f'Link kartı eklenemedi, düz metin deneniyor: {e}')
+        return publish(token, {k: v for k, v in rp.items() if k != 'link_attachment'})
+
+
+def post_chain(token, state, post, cfg, now, first_delay=None):
+    """Zinciri ana gönderinin altına sırayla ekler: her parça bir öncekine yanıt olur, Threads bunları 1/7, 2/7...
+    diye tek bir dizi olarak gösterir. Her parçadan sonra state.json kaydedilir; yarıda kalırsa sonraki çalıştırma
+    kaldığı yerden devam eder, aynı parça iki kez gitmez."""
+    n = str(post['n'])
+    rec = state['posted'][n]
+    parts = post.get('chain') or []
+    ids = rec.setdefault('chain_ids', [])
+    delay = int(cfg.get('chain_delay_seconds', 20))
+    for i in range(len(ids), len(parts)):
+        time.sleep(first_delay if (i == 0 and first_delay is not None) else delay)
+        parent = ids[-1] if ids else rec['id']
+        url = store_url(cfg, post['n']) if '{LINK}' in parts[i] and cfg.get('app_store_url') else None
+        try:
+            pid = publish_reply(token, fill(parts[i], cfg, post['n']), parent, url)
+        except RuntimeError as e:
+            rec['chain_tries'] = rec.get('chain_tries', 0) + 1
+            fail(state, now, None, f'#{n} paylaşıldı ama zincirin {i + 1}/{len(parts)}. parçası eklenemedi '
+                                    f'(sonraki çalıştırmada kaldığı yerden devam edilecek): {e}')
+        ids.append(pid)
+        if i == 0:
+            rec['reply_id'] = pid                       # istatistikte botun kendi ilk yanıtı etkileşim sayılmasın
+        save('state.json', state)
+        print(f'Zincir {i + 1}/{len(parts)} eklendi → {pid}')
+    rec['chain_done'] = True
+    rec.pop('chain_tries', None)
+    save('state.json', state)
+
+
+def resume_chains(token, state, posts, cfg, now):
+    """Yarım kalmış zincirleri tamamlar (ör. Meta geçici hata verdiyse). CHAIN_RESUME_HOURS'tan eski ya da
+    MAX_TRIES kez denenmiş zincir olduğu gibi bırakılır."""
+    by_n = {str(p['n']): p for p in posts}
+    for n, rec in list(state['posted'].items()):
+        post = by_n.get(n)
+        if not post or not post.get('chain') or rec.get('chain_done'):
+            continue
+        have = len(rec.get('chain_ids', []))
+        if now - datetime.fromisoformat(rec['at']) > timedelta(hours=CHAIN_RESUME_HOURS) or rec.get('chain_tries', 0) >= MAX_TRIES:
+            rec['chain_done'] = 'eksik'
+            save('state.json', state)
+            print(f'#{n} zinciri tamamlanamadı, bırakıldı ({have}/{len(post["chain"])} parça).')
+            continue
+        print(f'#{n} zinciri yarım kalmıştı, devam ediliyor ({have}/{len(post["chain"])} parça vardı).')
+        post_chain(token, state, post, cfg, now, first_delay=0)
+
+
 def report_error(msg):
     """Hatayı GitHub Actions'ta görünür kılar: çalıştırma sayfasında kırmızı uyarı + adım özeti."""
     one = msg.replace('%', '%25').replace('\r', '').replace('\n', '%0A')
@@ -499,6 +607,8 @@ def main():
         print(fill(nxt['text'], cfg, nxt['n']))
         if nxt.get('reply'):
             print('\n↳ ' + fill(nxt['reply'], cfg, nxt['n']))
+        for i, part in enumerate(nxt.get('chain') or [], 2):
+            print(f'\n↳ {i}/{len(nxt["chain"]) + 1} ' + fill(part, cfg, nxt['n']))
         problems = check_plan(posts, cfg, done, now.date().isoformat())
         print('\nPlan denetimi: ' + ('sorun yok.' if not problems else f'{len(problems)} sorun'))
         for x in problems[:40]:
@@ -511,6 +621,8 @@ def main():
         if stale:
             print(f'\n(Not) Tarihi geçmiş {len(stale)} gönderi ilk gerçek çalışmada atlanacak.')
         return
+
+    resume_chains(token, state, posts, cfg, now)       # önceki çalıştırmada yarım kalan zincir varsa önce o
 
     for p in stale:                                    # saati çoktan geçmiş gönderiler: akışı doldurmamak için atla
         state['skipped'].append(p['n'])
@@ -537,22 +649,18 @@ def main():
     save('state.json', state)                          # yanıt başarısız olsa bile ana paylaşım tekrar gitmesin
     print(f"Paylaşıldı: #{post['n']} ({post['date']} {post['time']}, {media_kind(post)}) → {post_id}")
 
+    if post.get('chain'):                              # zincir: parçalar sırayla, her biri bir öncekinin altına
+        post_chain(token, state, post, cfg, now, first_delay=int(cfg.get('reply_delay_seconds', 45)))
+        return
+
     reply = fill(post['reply'], cfg, post['n']) if post.get('reply') else ''
     if note:                                           # spoiler kabul edilmediyse cevap ilk yoruma
         reply = f'{note}\n\n{reply}'.strip() if threads_len(f'{note}\n\n{reply}') <= LIMIT else note
     if reply:
         time.sleep(int(cfg.get('reply_delay_seconds', 45)))
-        rp = {'media_type': 'TEXT', 'text': reply, 'reply_to_id': post_id}
-        if '{LINK}' in (post.get('reply') or '') and cfg.get('app_store_url'):
-            rp['link_attachment'] = store_url(cfg, post['n'])   # link yalnızca ilk yorumda, önizleme kartıyla
+        url = store_url(cfg, post['n']) if '{LINK}' in (post.get('reply') or '') and cfg.get('app_store_url') else None
         try:
-            try:
-                reply_id = publish(token, rp)
-            except RuntimeError as e:
-                if 'link_attachment' not in rp:
-                    raise
-                print(f'Link kartı eklenemedi, düz metin deneniyor: {e}')
-                reply_id = publish(token, {k: v for k, v in rp.items() if k != 'link_attachment'})
+            reply_id = publish_reply(token, reply, post_id, url)
         except RuntimeError as e:
             fail(state, now, None, f'#{post["n"]} paylaşıldı ama altına yanıt eklenemedi: {e}')
         state['posted'][str(post['n'])]['reply_id'] = reply_id

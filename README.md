@@ -11,10 +11,12 @@ dosyalarını okur.
   var. Plan denetimi ikisini de denetler. 37 açılış yeniden yazıldı; istatistikte "Kanca tipine göre" tablosu var.
 - **Zincir:** `chain` alanlı gönderilerin parçaları ana gönderinin altına sırayla eklenir (Threads 1/7, 2/7... diye
   gösterir). İlk örnekler: yeni sabit gönderi #501 "Buradan başla" (1 Aralık 15:30), #188 (5 Aralık), #261 (23 Aralık).
-- **Pazar döngüsü** (zamanlanmış görev olarak kurulumu onay bekliyor; o zamana kadar elle ya da 7 Aralık kontrolünde
-  çalıştırılır): Claude'un **LINGOOF Threads pazar döngüsü** görevi her pazar `python3 haftalik.py` ile haftanın
-  kazananlarını ve kaybedenlerini çıkarır, nedenlerini `HOOKLAR.md`'ye yazar, gelecek haftanın zayıf açılışlarını 10
-  kanca yöntemiyle yeniden yazar ve kurallara göre planı ayarlar (video kuralı, zayıf seriler, zincir sayısı).
+- **Pazar döngüsü (öneri modu):** Claude'un **LINGOOF Threads pazar döngüsü (öneri)** görevi 13 Aralık'tan itibaren
+  her pazar 16:47'de `python3 haftalik.py` ile haftanın kazananlarını ve kaybedenlerini çıkarır, nedenlerini
+  `HOOKLAR.md`'ye yazar, gelecek haftanın zayıf açılışlarını 10 kanca yöntemiyle yeniden yazar ve kurallara göre planı
+  ayarlar (video kuralı, zayıf seriler, zincir sayısı). Değişiklikleri **ana plana değil** `pazar-dongusu-<tarih>`
+  dalına koyar; uygulanması için bir sohbette "pazar önerisini uygula" yazılır. 1–7 Aralık haftasını 7 Aralık'taki tek
+  seferlik büyüme kontrolü yapar.
 
 | Saat | Ne | Neden |
 |---|---|---|

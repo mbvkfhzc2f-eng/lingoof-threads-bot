@@ -2980,7 +2980,7 @@
   "spoiler": [
    "Bu konuyu şimdi değil, toplantıdan sonra ayrıca konuşalım. Doğal cevap: “Sure, let's talk after the call.”"
   ],
-  "reply": "Yarın 13:00: ders kitabı vs 2026 İngilizcesi. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "reply": "Çarşamba 13:00: “Ses atarım” nasıl denir? Kaçırmamak için takip et 💜",
   "hook_tipi": "sahne"
  },
  {
@@ -3053,15 +3053,11 @@
   "n": 409,
   "date": "2026-12-08",
   "time": "13:00",
-  "series": "Goof Videosu",
+  "series": "Bunu Biliyor muydun?",
   "topic": "İngilizce",
-  "text": "Ders kitabı İngilizcesi vs 2026 İngilizcesi:\n\nÇok iyiydi: It was very good. → That slaps!\nYalan söylüyorsun: You are lying. → That's cap!\nTam odaklandım: I am very focused. → I'm locked in.\n\n“No cap” da “yalansız, cidden” demek. Küçük not: bunlar arkadaş arası; mülakatta ders kitabı daha güvenli 😄\n\nHangisini dizide duymuştun?",
-  "video": "medya:v3/g10-vs-2026.mp4",
-  "fallback_img": "medya:v3/g10-vs-2026.jpg",
-  "alt": "Goof'lu animasyon: ders kitabı cümleleri ve 2026'da gerçekten kullanılan karşılıkları.",
-  "src": "g10-vs-2026",
-  "reply": "Yarın 13:00: “Ses atarım” nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
-  "hook_tipi": "karşıt"
+  "text": "Akışındaki videonun gerçek mi yapay zekâ mı olduğunu anlayamıyorsan yalnız değilsin 🤖\n\nOxford 2026'nın kelimesini tam da bu konudan seçti:\n“slopaganda” = slop + propaganda\nYapay zekâyla üretilip sosyal medyada hızla yayılan, düşük kaliteli propaganda.\n\n“That video isn't news. It's slopaganda.”\n= O video haber değil, slopaganda.\n\nFinalde “doomerism”, “microdrama” ve “post-literate” da vardı.\n\nSen en son hangi videonun yapay zekâ olduğunu sonradan fark ettin?",
+  "reply": "“slop”un kendisi de bir yılın kelimesiydi: Merriam-Webster 2025. Perşembe 18:00'de akışını dolduran üç kelimeyi daha anlatıyoruz 📱",
+  "hook_tipi": "duygu"
  },
  {
   "n": 200,
@@ -3118,7 +3114,7 @@
   "spoiler": [
    "Let me send you a voice note. Sesli mesaj atılmaz, gönderilir; “voice” tek başına da eksik kalır."
   ],
-  "reply": "Yarın 13:00: “It's giving…” ne demek? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "reply": "Cuma 13:00: “Bittim” nasıl denir? Kaçırmamak için takip et 💜",
   "hook_tipi": "hata"
  },
  {
@@ -3190,18 +3186,11 @@
   "n": 411,
   "date": "2026-12-10",
   "time": "13:00",
-  "series": "Goof Videosu",
+  "series": "Bunu Biliyor muydun?",
   "topic": "İngilizce",
-  "text": "Arkadaşın yeni kombinini gönderdi. Yorumun: “It's giving 90s!”\n\nNe demek?\nA) 90'ları veriyor.\nB) Tam 90'lar havası var.\n\nCevap: B. “It's giving…” bir şeyin havasını anlatır. Tek başına da olur: “It's giving main character.” = Başrol enerjisi var.\n\nBugünkü kombinini İngilizce tek cümleyle anlat.",
-  "video": "medya:v3/g12-quiz-giving.mp4",
-  "fallback_img": "medya:v3/g12-quiz-giving.jpg",
-  "alt": "Goof'lu mini test: “It's giving…” veriyor mu demek, havası var mı?",
-  "src": "g12-quiz-giving",
-  "spoiler": [
-   "B. “It's giving…” bir şeyin havasını anlatır. Tek başına da olur: “It's giving main character.” = Başrol enerjisi var."
-  ],
-  "reply": "Yarın 13:00: “Bittim” nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
-  "hook_tipi": "sahne"
+  "text": "Spotify Wrapped'ı paylaştın ama “wrapped” kelimesini toplantıda duysan anlar mıydın? 🎧\n\n“wrap” = paketlemek (“gift-wrap” = hediye paketi yapmak)\n“wrap up” = toparlayıp bitirmek\n\nSunumun sonunda: “To wrap up, ...” = Toparlarsak, ...\nToplantı uzayınca: “Let's wrap this up.” = Hadi toparlayalım.\nÇekim bitince: “That's a wrap!” = Bu iş tamam!\n\nSenin Wrapped'ında 1 numara kim çıktı?",
+  "reply": "Bonus: Kışın İngiltere'de sık duyarsın: “Wrap up warm!” = Sıkı giyin! 🧣",
+  "hook_tipi": "soru"
  },
  {
   "n": 208,
@@ -3254,7 +3243,7 @@
   "fallback_img": "medya:v3/g13-nasil-bittim.jpg",
   "alt": "Goof'lu animasyon: “Bittim” için üç ayrı İngilizce karşılık.",
   "src": "g13-nasil-bittim",
-  "reply": "Yarın 13:00: biri sana “unc” derse. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜\n\nLINGOOF: A1'den C1'e İngilizce, her şık için Türkçe açıklama, Goof'la sesli prova. İlk dersler ücretsiz 💜 {LINK}",
+  "reply": "Pazar 13:00: uygulamadan bir sahne. Kaçırmamak için takip et 💜\n\nLINGOOF: A1'den C1'e İngilizce, her şık için Türkçe açıklama, Goof'la sesli prova. İlk dersler ücretsiz 💜 {LINK}",
   "hook_tipi": "liste"
  },
  {
@@ -3326,17 +3315,16 @@
   "n": 413,
   "date": "2026-12-12",
   "time": "13:00",
-  "series": "Goof Videosu",
+  "series": "Anket",
   "topic": "İngilizce",
-  "text": "Gen Z stajyer sana yazdı: “Okay unc, whatever you say.”\n\nAmcası olduğunu mu düşünüyor? Hayır.\n“unc” = uncle'ın kısası; birini “eski kafalı, yaşı geçmiş” diye tatlı tatlı iğnelemek.\n\nDictionary.com'un 2026 yılın kelimesi kısa listesindeydi. Cevap: “Unc? I'm literally 27!” Sana en son kim “yaşlandın” dedi? 😅",
-  "video": "medya:v3/g14-pov-unc.mp4",
-  "fallback_img": "medya:v3/g14-pov-unc.jpg",
-  "alt": "Goof'lu sahne: “Okay unc” mesajı ve “unc” kelimesinin anlamı.",
-  "src": "g14-pov-unc",
-  "spoiler": [
-   "“unc” = uncle'ın kısası; birini “eski kafalı, yaşı geçmiş” diye tatlı tatlı iğnelemek."
+  "text": "Yabancı arkadaşın yazdı: “That song lives rent-free in my head.” 🎶\n\nSence ne demek istiyor?\n\nOyunu ver, açıklama ilk yorumda 👇",
+  "poll": [
+   "Bedava dinliyorum",
+   "Aklımdan çıkmıyor",
+   "Şarkıdan sıkıldım",
+   "Ezbere biliyorum"
   ],
-  "reply": "Yarın 13:00: uygulamadan bir sahne: experience in. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "reply": "Cevap: Aklımdan çıkmıyor ✅\n\n“lives rent-free in my head” = kafamda kira ödemeden yaşıyor, yani bir türlü çıkmıyor. Şarkı, bir sahne ya da birinin bir sözü için kullanılır:\n\n“That meme lives rent-free in my head.” 😄\n\nArkadaş arası bir ifade. Senin kafanda bu ara kira ödemeden ne yaşıyor?",
   "hook_tipi": "sahne"
  },
  {
@@ -3393,7 +3381,7 @@
   "spoiler": [
    "in. Deneyimin alanı “in” ile söylenir: experience in sales, in customer service, in teaching."
   ],
-  "reply": "Yarın 13:00: FOMO değil, FOBO. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "reply": "Salı 13:00: “Laf sokmak” nasıl denir? Kaçırmamak için takip et 💜",
   "hook_tipi": "sahne"
  },
  {
@@ -3443,18 +3431,17 @@
   "n": 415,
   "date": "2026-12-14",
   "time": "13:00",
-  "series": "Goof Videosu",
+  "series": "Anket",
   "topic": "İngilizce",
-  "text": "FOMO'yu biliyorsun: fear of missing out, bir şeyleri kaçırma korkusu.\n\nPeki FOBO ne?\nA) Offline kalma korkusu\nB) Gereksiz kalma korkusu\n\nCevap: B. FOBO = fear of becoming obsolete: işini yapay zekânın yapacağı, gereksiz kalma korkusu. Cambridge Dictionary, 2026 kelimesini (human) açıklarken FOBO'yu izlenecek kelimeler arasında saydı.\n\nSende FOBO var mı?",
-  "video": "medya:v3/g16-quiz-fobo.mp4",
-  "fallback_img": "medya:v3/g16-quiz-fobo.jpg",
-  "alt": "Goof'lu mini test: FOBO ne demek?",
-  "src": "g16-quiz-fobo",
-  "spoiler": [
-   "B. FOBO = fear of becoming obsolete: işini yapay zekânın yapacağı, gereksiz kalma korkusu. Cambridge Dictionary, 2026 kelimesini (human) açıklarken FOBO'yu izlenecek kelimeler arasında saydı."
+  "text": "Work & Travel'da ilk vardiyan bitiyor. Müdürün: “You can clock out now.” ⏰\n\nSence ne diyor?\n\nOyunu ver, açıklama ilk yorumda 👇",
+  "poll": [
+   "Çıkış yapabilirsin",
+   "Saati ayarlayabilirsin",
+   "Mola verebilirsin",
+   "Kasayı kapatabilirsin"
   ],
-  "reply": "Yarın 13:00: “Laf sokmak” nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
-  "hook_tipi": "merak"
+  "reply": "Cevap: Çıkış yapabilirsin ✅\n\n“clock in” = işe giriş kaydı yapmak\n“clock out” = mesaiyi bitirip çıkış kaydı yapmak\n\nAdı, eskiden kart basılan iş saatinden (time clock) geliyor. Bugün birçok yerde uygulamadan yapılıyor.\n\n“Don't forget to clock out!” = Çıkış yapmayı unutma!\n\nSaatlik işlerde bu kayıt önemli ⏰",
+  "hook_tipi": "sahne"
  },
  {
   "n": 224,
@@ -3538,7 +3525,7 @@
   "fallback_img": "medya:v3/g17-nasil-lafsokmak.jpg",
   "alt": "Goof'lu animasyon: “Laf sokmak” için üç İngilizce karşılık.",
   "src": "g17-nasil-lafsokmak",
-  "reply": "Yarın 13:00: “Per my last email” ne demek? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "reply": "Cuma 13:00: “Cuma'ya kadar”: until mi, by mı? Kaçırmamak için takip et 💜",
   "hook_tipi": "hata"
  },
  {
@@ -3591,17 +3578,16 @@
   "n": 417,
   "date": "2026-12-16",
   "time": "13:00",
-  "series": "Goof Videosu",
-  "topic": "İş İngilizcesi",
-  "text": "Hocandan e-posta geldi: “Per my last email, the deadline was Friday.”\n\nTeşekkür mü edersin?\nEtme. “Per my last email” kibar görünür ama anlamı: “Zaten yazmıştım, okumadın mı?”\n\nDoğru cevap: “So sorry! I'll send it today.”\n\nOkul ya da iş e-postalarında en çok hangi kalıp kafanı karıştırıyor?",
-  "video": "medya:v3/g18-pov-email.mp4",
-  "fallback_img": "medya:v3/g18-pov-email.jpg",
-  "alt": "Goof'lu sahne: “Per my last email” e-postası ve doğru cevap.",
-  "src": "g18-pov-email",
-  "spoiler": [
-   "Etme. “Per my last email” kibar görünür ama anlamı: “Zaten yazmıştım, okumadın mı?”"
+  "series": "Anket",
+  "topic": "İngilizce",
+  "text": "Neden geç kaldığını anlattın. İngiliz ekip arkadaşın tek cümle kurdu: “Fair enough.” 🤝\n\nSence ne demek istiyor?\n\nOyunu ver, açıklama ilk yorumda 👇",
+  "poll": [
+   "Mantıklı, tamam",
+   "Bu hiç adil değil",
+   "Yeterince bekledim",
+   "Bir daha olmasın"
   ],
-  "reply": "Yarın 13:00: “Go touch grass” ne demek? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "reply": "Cevap: Mantıklı, tamam ✅\n\n“Fair enough.” = Anlaşılır, haklısın. Karşındakinin açıklamasını kabul ettiğini söyler; kelimesi kelimesine “yeterince adil” diye çevirirsen anlam kaçar.\n\n“The traffic was terrible.” – “Fair enough.” 🤝\n\nTonu nötr: bazen “ikna oldum”, bazen “peki, öyle olsun”. İngiltere'de sık duyarsın.",
   "hook_tipi": "sahne"
  },
  {
@@ -3678,18 +3664,11 @@
   "n": 418,
   "date": "2026-12-17",
   "time": "13:00",
-  "series": "Goof Videosu",
+  "series": "Bunu Biliyor muydun?",
   "topic": "İngilizce",
-  "text": "Biri sana “Go touch grass” yazdı.\n\nNe demek?\nA) Bahçeye çık, çimlere dokun.\nB) Ekranı bırak, dışarı çık.\n\nCevap: B. İnternetten biraz uzaklaş, gerçek hayata dön. Çoğu zaman internette fazla tartışan birine söylenir: “You've been online for nine hours. Go touch grass.”\n\nEn son ne zaman telefonsuz dışarı çıktın?",
-  "video": "medya:v3/g19-quiz-grass.mp4",
-  "fallback_img": "medya:v3/g19-quiz-grass.jpg",
-  "alt": "Goof'lu mini test: “Go touch grass” ne demek?",
-  "src": "g19-quiz-grass",
-  "spoiler": [
-   "B. İnternetten biraz uzaklaş, gerçek hayata dön. Çoğu zaman internette fazla tartışan birine söylenir: “You've been online for nine hours. Go touch grass.”"
-  ],
-  "reply": "Yarın 13:00: “Cuma'ya kadar”: until mi, by mı? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
-  "hook_tipi": "sahne"
+  "text": "World of Warcraft'taki “Horde” ile Türkçedeki “ordu” aynı kökten geliyor ⚔️\n\nİngilizcedeki “horde” 1550'lerde Türk dillerindeki “ordu”dan, Avrupa dilleri üzerinden geçti. Baştaki “h” muhtemelen Lehçede eklendi.\n\nBugün “horde” büyük, çoğu zaman taşkın bir kalabalık demek:\n“A horde of tourists filled the street.” = Sokağa turist akını oldu.\n\nPakistan'ın ulusal dili Urdu'nun adı da aynı kökten: “ordu dili”.\n\nWoW oynadıysan: Horde mu, Alliance mı? 🎮",
+  "reply": "Karıştırma: “hoard” = istiflemek, biriktirmek. “He hoards snacks.” = Atıştırmalık istifliyor 😄 Çoğu aksanda ikisi aynı okunur, fark yazımda.",
+  "hook_tipi": "merak"
  },
  {
   "n": 236,
@@ -3751,7 +3730,7 @@
   "spoiler": [
    "Can you send it by Friday? Son tarih için by, süren durum için until: “I'm in the library until 6.”"
   ],
-  "reply": "Yarın 13:00: “Gaza getirmek” nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜\n\nLINGOOF'ta hata yap, Goof nedenini Türkçe açıklasın. A1'den C1'e dersler, ilk dersler ücretsiz 💜 {LINK}",
+  "reply": "Yarın 13:00: “Gaza getirmek” nasıl denir? Kaçırmamak için takip et 💜\n\nLINGOOF'ta hata yap, Goof nedenini Türkçe açıklasın. A1'den C1'e dersler, ilk dersler ücretsiz 💜 {LINK}",
   "hook_tipi": "hata"
  },
  {
@@ -3836,7 +3815,7 @@
   "fallback_img": "medya:v3/g21-nasil-gaz.jpg",
   "alt": "Goof'lu animasyon: “Beni gaza getir” için üç İngilizce karşılık.",
   "src": "g21-nasil-gaz",
-  "reply": "Yarın 13:00: İngiltere'de “Cheers!”. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "reply": "Yarın 13:00: İngiltere'de “Cheers!”. Kaçırmamak için takip et 💜",
   "hook_tipi": "soru"
  },
  {
@@ -3897,7 +3876,7 @@
   "spoiler": [
    "Hayır. İngiltere'de “Cheers!” çoğu zaman “Sağ ol!” demek: otobüste, kasada, e-postanın sonunda bile."
   ],
-  "reply": "Yarın 13:00: “Ev arkadaşı” nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "reply": "Yarın 13:00: “Ev arkadaşı” nasıl denir? Kaçırmamak için takip et 💜",
   "hook_tipi": "sahne"
  },
  {
@@ -3958,7 +3937,7 @@
   "spoiler": [
    "I live with my flatmate. İngiltere'de flatmate ya da housemate, ABD'de roommate."
   ],
-  "reply": "Yarın 13:00: mesajda “k.” ne anlatır? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "reply": "Çarşamba 13:00: vize görüşmesinde ilk soru. Kaçırmamak için takip et 💜",
   "hook_tipi": "hata"
  },
  {
@@ -4031,17 +4010,10 @@
   "n": 423,
   "date": "2026-12-22",
   "time": "13:00",
-  "series": "Goof Videosu",
+  "series": "Bunu Biliyor muydun?",
   "topic": "İngilizce",
-  "text": "Yabancı arkadaşına uzun bir mesaj attın. Cevap: “k.”\n\nSence nasıl bir “tamam”?\nA) Tamam, harika!\nB) Tamam. (soğuk, kırgın)\n\nCevap: B. Tek harf ve noktalı “k.” çoğu zaman soğuk okunur. Sıcak hali: “ok!” ya da “sounds good!” Nokta bile tonu değiştirir: “Sure.” ciddi, “Sure!” samimi.\n\nSen “k.” alınca ne düşünürsün?",
-  "video": "medya:v3/g24-quiz-k.mp4",
-  "fallback_img": "medya:v3/g24-quiz-k.jpg",
-  "alt": "Goof'lu mini test: mesajda “k.” sıcak mı, soğuk mu?",
-  "src": "g24-quiz-k",
-  "spoiler": [
-   "B. Tek harf ve noktalı “k.” çoğu zaman soğuk okunur. Sıcak hali: “ok!” ya da “sounds good!” Nokta bile tonu değiştirir: “Sure.” ciddi, “Sure!” samimi."
-  ],
-  "reply": "Yarın 13:00: vize görüşmesinde ilk soru. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "text": "Erasmus'ta aynı kişiyle üç kez aynı kafede karşılaştın. Gülümsedi: “It's kismet!” 💘\n\nEvet, bizim “kısmet”. İngilizceye 1800'lerde Türkçeden geçti; kökü Arapça “qisma” (pay, nasip).\n\nİngilizcede “kader” demek. Merriam-Webster'a göre çoğunlukla mutlu tesadüfler, özellikle aşk hikâyeleri için kullanılıyor.\n\n“Meeting you here again? It must be kismet!”\n= Seninle yine burada karşılaşmak mı? Kısmetmiş!\n\nSenin “kismet” dediğin bir anın var mı?",
+  "reply": "Okunuşu: KİZ-met (s, z gibi okunur) 🎧 Ama “Kısmetse görüşürüz” derken “kismet” kullanılmaz: “Hopefully we'll meet again.” daha doğal.",
   "hook_tipi": "sahne"
  },
  {
@@ -4099,7 +4071,7 @@
   "spoiler": [
    "I'll be working as a lifeguard in Virginia this summer."
   ],
-  "reply": "Yarın 13:00: aynı cümle: B1 vs C1. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "reply": "Cuma 13:00: “Kıyamam” nasıl denir? Kaçırmamak için takip et 💜",
   "hook_tipi": "sahne"
  },
  {
@@ -4179,14 +4151,10 @@
   "n": 425,
   "date": "2026-12-24",
   "time": "13:00",
-  "series": "Goof Videosu",
+  "series": "Bunu Biliyor muydun?",
   "topic": "İngilizce",
-  "text": "Aynı cümle, iki seviye: B1 vs C1\n\nBence: I think… → If you ask me…\nÇok önemli: very important → crucial\nBilmiyorum: I don't know. → I'm not sure. Let me double-check.\n\nC1 zor kelimeler değil, doğru kalıplar demek. Mülakatta hangisini kullanacaksın?",
-  "video": "medya:v3/g26-vs-b1c1.mp4",
-  "fallback_img": "medya:v3/g26-vs-b1c1.jpg",
-  "alt": "Goof'lu animasyon: aynı cümlenin B1 ve C1 halleri.",
-  "src": "g26-vs-b1c1",
-  "reply": "Yarın 13:00: “Kıyamam” nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜\n\nLINGOOF: A1'den C1'e İngilizce, her şık için Türkçe açıklama, Goof'la sesli prova. İlk dersler ücretsiz 💜 {LINK}",
+  "text": "“Brain rot” TikTok'tan çıkmış gibi duruyor ama ilk kez 1854'te bir kitapta geçti 📚\n\n“brain rot” = beyin çürümesi. Sıradan, düşük kaliteli içeriği durmadan tüketince zihnin körelmesi.\n\nOxford 2024'te yılın kelimesi seçti ve ilk kullanımı buldu: Thoreau'nun “Walden” kitabı. Thoreau, patates çürüklüğüne çare arayan İngiltere'ye beyin çürüklüğünü soruyordu.\n\n“Three hours of reels? That's pure brain rot.”\n= Üç saat reels mi? Resmen beyin çürümesi.\n\nSenin kaydırma saatin kaçta başlıyor? 😅",
+  "reply": "Kaydırmak yerine biraz konuşmaya ne dersin? LINGOOF'ta Goof'la sesli prova yap, her şık için Türkçe açıklama al. A1'den C1'e, ilk dersler ücretsiz 💜 {LINK}",
   "hook_tipi": "merak"
  },
  {
@@ -4240,7 +4208,7 @@
   "fallback_img": "medya:v3/g27-nasil-kiyamam.jpg",
   "alt": "Goof'lu animasyon: “Kıyamam” için üç İngilizce karşılık.",
   "src": "g27-nasil-kiyamam",
-  "reply": "Yarın 13:00: “crash out” ne demek? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜\n\nLINGOOF: A1'den C1'e İngilizce, her şık için Türkçe açıklama, Goof'la sesli prova. İlk dersler ücretsiz 💜 {LINK}",
+  "reply": "Pazar 13:00: uygulamadan bir sahne. Kaçırmamak için takip et 💜\n\nLINGOOF: A1'den C1'e İngilizce, her şık için Türkçe açıklama, Goof'la sesli prova. İlk dersler ücretsiz 💜 {LINK}",
   "hook_tipi": "hata"
  },
  {
@@ -4313,17 +4281,16 @@
   "n": 427,
   "date": "2026-12-26",
   "time": "13:00",
-  "series": "Goof Videosu",
+  "series": "Anket",
   "topic": "İngilizce",
-  "text": "Arkadaşın park yeri kavgası videosu attı: “He totally crashed out.”\n\nNe demek?\nA) Kaza yaptı.\nB) Sinirden kendini kaybetti.\n\nCevap: B. Gen Z İngilizcesinde crash out = sinirden kendini kaybedip olay çıkarmak. Not: İngiltere'de “I crashed out on the sofa” ise “koltukta sızıp kaldım” demek.\n\nEn son neye crash out olmana ramak kaldı? 😄",
-  "video": "medya:v3/g28-quiz-crashout.mp4",
-  "fallback_img": "medya:v3/g28-quiz-crashout.jpg",
-  "alt": "Goof'lu mini test: “crash out” kaza yapmak mı, kendini kaybetmek mi?",
-  "src": "g28-quiz-crashout",
-  "spoiler": [
-   "B. Gen Z İngilizcesinde crash out = sinirden kendini kaybedip olay çıkarmak. Not: İngiltere'de “I crashed out on the sofa” ise “koltukta sızıp kaldım” demek."
+  "text": "Maç bitti. İngiliz arkadaşın tek satır yazdı: “I'm absolutely gutted.” ⚽\n\nSence nasıl hissediyor?\n\nOyunu ver, açıklama ilk yorumda 👇",
+  "poll": [
+   "Çok mutlu",
+   "Yıkılmış",
+   "Çok aç",
+   "Çok yorgun"
   ],
-  "reply": "Yarın 13:00: uygulamadan bir sahne: available from. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "reply": "Cevap: Yıkılmış ✅\n\n“gutted” İngiltere'de “çok üzgün, hayal kırıklığına uğramış” demek. Maç kaybedilince, bilet tükenince, plan iptal olunca:\n\n“I'm gutted I missed the concert.” = Konseri kaçırdığım için yıkıldım.\n\nKelimesi kelimesine “içi boşaltılmış”, his tam bu 😅 Sen en son neye “gutted” oldun?",
   "hook_tipi": "sahne"
  },
  {
@@ -4380,7 +4347,7 @@
   "spoiler": [
    "from. Başlangıç tarihi from ile söylenir; since geçmişten bugüne süren şeyler için: “I've lived here since 2020.”"
   ],
-  "reply": "Yarın 13:00: mülakatın son sorusu. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "reply": "Yarın 13:00: mülakatın son sorusu. Kaçırmamak için takip et 💜",
   "hook_tipi": "sahne"
  },
  {
@@ -4420,6 +4387,16 @@
   "hook_tipi": "liste"
  },
  {
+  "n": 486,
+  "date": "2026-12-28",
+  "time": "11:00",
+  "series": "Bunu Biliyor muydun?",
+  "topic": "İngilizce",
+  "text": "Yılbaşına kadar günlerin birbirine karıştığı bu haftanın İngilizcede bir adı var 🗓️\n\n“Twixmas” = Noel ile yılbaşı arasındaki günler.\nEski bir kelime olan “betwixt” (arasında) + Christmas.\n\nDaha çok İngiltere'de kullanılan, gayriresmî bir kelime. İşler yavaşlar, kimse günlerden ne olduğunu bilmez:\n\n“What day is it? No idea, it's Twixmas.”\n= Bugün günlerden ne? Hiç bilmiyorum, Twixmas işte.\n\nSen bu hafta çalışıyor musun, tatilde misin?",
+  "reply": "Aynı günlere “Twixtmas” ya da “Betwixtmas” diyenler de var 😄 Hepsi arkadaş arası; iş e-postasında “between Christmas and New Year” yaz.",
+  "hook_tipi": "merak"
+ },
+ {
   "n": 429,
   "date": "2026-12-28",
   "time": "13:00",
@@ -4430,7 +4407,7 @@
   "fallback_img": "medya:v3/g30-pov-sorular.jpg",
   "alt": "Goof'lu sahne: mülakatın sonunda “Do you have any questions for us?” sorusuna güçlü cevap.",
   "src": "g30-pov-sorular",
-  "reply": "Yarın 13:00: “Darısı başına” nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "reply": "Yarın 13:00: “Darısı başına” nasıl denir? Kaçırmamak için takip et 💜",
   "hook_tipi": "sahne"
  },
  {
@@ -4515,7 +4492,7 @@
   "fallback_img": "medya:v3/g31-nasil-darisi.jpg",
   "alt": "Goof'lu animasyon: “Darısı başına” için üç İngilizce karşılık.",
   "src": "g31-nasil-darisi",
-  "reply": "Yarın 13:00: “Oh olsun” nasıl denir? Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "reply": "Yarın 13:00: “Oh olsun” nasıl denir? Kaçırmamak için takip et 💜",
   "hook_tipi": "hata"
  },
  {
@@ -4554,6 +4531,16 @@
   "hook_tipi": "merak"
  },
  {
+  "n": 487,
+  "date": "2026-12-30",
+  "time": "11:00",
+  "series": "Bunu Biliyor muydun?",
+  "topic": "İngilizce",
+  "text": "“turquoise” kelimesinin içinde gizli bir Türk var 💎\n\nFransızcada “pierre turquoise” = Türk taşı. Taşın Avrupa'ya Türk topraklarından geçerek geldiği düşünülüyor; rengin adı da taştan geliyor.\n\nOkunuşu: TÖR-koyz ya da TÖR-kwoyz.\n\n“The sea in Kaş is so turquoise!”\n= Kaş'ta deniz öyle turkuaz ki!\n\nSence İngilizcede en güzel renk adı hangisi?",
+  "reply": "Adında Türk geçen iki ifade daha: “Turkish delight” = lokum, “Turkish coffee” = Türk kahvesi ☕ Yabancı arkadaşına ikram ederken: “Would you like some Turkish delight?”",
+  "hook_tipi": "merak"
+ },
+ {
   "n": 431,
   "date": "2026-12-30",
   "time": "13:00",
@@ -4564,7 +4551,7 @@
   "fallback_img": "medya:v3/g32-nasil-ohsun.jpg",
   "alt": "Goof'lu animasyon: “Oh olsun” için üç İngilizce karşılık.",
   "src": "g32-nasil-ohsun",
-  "reply": "Yarın 13:00: Aralık'ın 5 altın cümlesi tek yerde. Her gün yeni bir Goof videosu; kaçırmamak için takip et 💜",
+  "reply": "Yarın 13:00: Aralık'ın 5 altın cümlesi tek yerde. Kaçırmamak için takip et 💜",
   "hook_tipi": "soru"
  },
  {
@@ -4603,6 +4590,16 @@
   "reply": null,
   "topic": "İngilizce",
   "hook_tipi": "duygu"
+ },
+ {
+  "n": 488,
+  "date": "2026-12-31",
+  "time": "11:00",
+  "series": "Bunu Biliyor muydun?",
+  "topic": "İngilizce",
+  "text": "Bu gece 00.00'da İngilizce konuşulan ülkelerde söylenen şarkının adı İngilizce bile değil 🎶\n\n“Auld Lang Syne” İskoç dilinde (Scots). Robert Burns 1788'de eski bir halk şarkısından yazdı. Kelimesi kelimesine “old long since”, yani “çok eskiden”.\n\nAnlamı: eski günlerin hatırına. Bugünkü İngilizcede de var:\n\n“Let's meet up for old times' sake.”\n= Eski günlerin hatırına buluşalım.\n\nBu yıl “for old times' sake” kime yazacaksın? 💜",
+  "reply": "Okunuş ipucu: “syne” = “sign” gibi okunur, “zayn” değil 🎶",
+  "hook_tipi": "merak"
  },
  {
   "n": 433,

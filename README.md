@@ -21,12 +21,12 @@ dosyalarını okur.
 | Saat | Ne | Neden |
 |---|---|---|
 | 09:00 | Günün cümlesi: haftanın temasından gerçek bir sahne ve soru | Sabah en çok görülen saat |
-| 11:00 | Salı, perşembe, cumartesi V3 carousel; pazartesi, çarşamba, cuma, pazar "Bunu biliyor muydun?": 2026 yılın kelimeleri, TOEFL'ın 1–6 ölçeği, ÖSYM 2027 dil sınavı takvimi gibi güncel ve doğrulanmış bilgiler (27 Aralık'a kadar) | Kaydedilen içerik; en çok görülen ve yorum alan seri |
-| 13:00 | Goof 2.0 videosu (build 140 görünümü); ana metin tek başına da öğretir, cevap çoğu zaman spoiler'da | Videolar ve görseller Threads'te metinden daha çok etkileşim alıyor |
+| 11:00 | Salı, perşembe, cumartesi V3 carousel; pazartesi, çarşamba, cuma, pazar "Bunu biliyor muydun?": 2026 yılın kelimeleri, TOEFL'ın 1–6 ölçeği, ÖSYM 2027 dil sınavı takvimi gibi güncel ve doğrulanmış bilgiler (28, 30 ve 31 Aralık dahil) | Kaydedilen içerik; en çok görülen ve yorum alan seri |
+| 13:00 | Haftada 4 Goof 2.0 videosu (build 140 görünümü; ana metin tek başına da öğretir); diğer günler "Bunu biliyor muydun?" ya da anket (`plan/kontrol_2026-12-07.py`) | 7 Aralık verisi: son 14 günde video medyanı 6, metin 27, anket 40, "Bunu biliyor muydun?" 37 |
 | 18:00 | Gerçek hayat sahnesi, Goof soruyor, doğru mu yanlış mı, cuma modu, pazar hikâyesi | Sohbet açan sorular |
 | 21:00 | Akşam notu, sesli görev, haftanın özeti (V3 kart) | Akşam etkileşimi en yüksek |
 
-- **Link kuralı:** App Store linki ana gönderide hiç yok (linkli gönderiler medyan 9 görüntülenmede kalıyordu). Günde en fazla bir gönderinin **ilk yorumunda**, önizleme kartıyla durur. Her link gönderi numarasıyla işaretli (`?ct=th-<no>`, `config.json › link_tracking`); Threads tıklamaları link başına verdiği için `insights.md` › Link tıklamaları hangi gönderinin tıklama getirdiğini gösterir. Linksiz video gönderilerinin ilk yorumunda ertesi günün konusu ve takip daveti var.
+- **Link kuralı:** App Store linki ana gönderide hiç yok (linkli gönderiler medyan 9 görüntülenmede kalıyordu). Günde en fazla bir gönderinin **ilk yorumunda**, önizleme kartıyla durur. Her link gönderi numarasıyla işaretli (`?ct=th-<no>`, `config.json › link_tracking`); Threads tıklamaları link başına verdiği için `insights.md` › Link tıklamaları hangi gönderinin tıklama getirdiğini gösterir. Linksiz video gönderilerinin ilk yorumunda bir sonraki videonun konusu ve takip daveti var.
 - **Görseller:** Yalnızca uygulamanın V3 tasarımı ve build 140'ın Goof 2.0 pozlarıyla stüdyoda üretilen görseller ve videolar kullanılır; yapay zekâ görsel/video aracı yok. Eski Goof'lu kartlar ve yapay zekâ fotoğrafları plandan çıkarıldı (dosyaları geçmiş gönderiler için `img/` klasöründe duruyor; plan denetimi yeniden kullanılmalarını engeller).
 - **Medya dalı:** Videolar ve carousel görselleri depoyu şişirmesin diye ayrı `medya` dalında. Gönderiler onlara `medya:v3/...` diye başvurur.
 - Aynı gönderi iki kez gitmez. Saati 4 saatten fazla geçen gönderi atlanır. 31 Aralık'tan sonra kendiliğinden durur.

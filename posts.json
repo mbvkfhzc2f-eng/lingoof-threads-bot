@@ -3450,10 +3450,10 @@
   "series": "Goof Soruyor",
   "img": null,
   "poll": null,
-  "text": "“right now” her zaman “şu an” demek değil. Dizi sorusunda anlamı başka 📺\n\n“What series are you watching right now?”\n= Şu sıralar hangi diziyi izliyorsun?\n\nDizi sorulunca “right now” = bu aralar. Yani şu saniye ekranda ne var diye değil, hangi diziyi takip ettiğini soruyor 😄\n\nŞöyle başlayabilirsin:\n“I'm watching... It's about...”\n\nCevabını yorumlara İngilizce yaz, Goof'un cevabı ilk yorumda 💜",
+  "text": "Yabancı arkadaşın yazdı: “What are you watching right now?” Ekrana bakma, soru başka 📺\n\n= Şu sıralar ne izliyorsun?\n\nDizi sohbetinde “right now” = bu aralar. Şu saniye ekranda ne var diye değil, hangi diziyi takip ettiğini soruyor 😄\n\nŞöyle başlayabilirsin:\n“I'm watching... It's about...”\n\nCevabını yorumlara İngilizce yaz, Goof'un cevabı ilk yorumda 💜",
   "reply": "Goof'un cevabı 💜\n“I'm watching a crime series. It's so good!”\n= Bir polisiye dizi izliyorum. Çok iyi!\n\n“so good” konuşmada “very good”dan daha canlı ve samimi durur.\nBu arada kimin yaptığını hâlâ çözemedim 🕵️\n\nCevabını bir de sesli söyle: LINGOOF'ta Goof'a dokun, “Konuş”u seç 🎙️\n{LINK}",
   "topic": "İngilizce Konuşma",
-  "hook_tipi": "hata"
+  "hook_tipi": "sahne"
  },
  {
   "n": 225,
@@ -3462,7 +3462,7 @@
   "series": "Sesli Görev",
   "img": null,
   "poll": null,
-  "text": "Haftanın sesli görevi 🎬 Dizi izleyerek İngilizce konuşma pratiği nasıl yapılır?\n\n1. Altyazıyı İngilizceye çevir.\n2. Hoşuna giden bir replik mi geldi? Durdur ⏸️\n3. O cümleyi bir kez sesli söyle.\n4. Devam et.\n\nGörev: Bu hafta izlediğin her bölümde en az bir cümleyi böyle yakala. Dizi keyfin sesli pratiğe dönüşür 💜\n\nBu akşam hangi diziyle başlıyorsun?",
+  "text": "Dizi izlerken konuşma pratiği yapmanın en kolay yolu: duraklat tuşu ⏸️\n\n1. Altyazıyı İngilizceye çevir.\n2. Hoşuna giden bir replik mi geldi? Durdur.\n3. O cümleyi aynı tonla bir kez sesli söyle.\n4. Devam et.\n\nHaftanın sesli görevi: Bu hafta izlediğin her bölümden en az bir cümleyi böyle yakala. Dizi keyfin sesli pratiğe dönüşür 💜\n\nBu akşam hangi diziyle başlıyorsun? 🎬",
   "reply": null,
   "topic": "İngilizce Konuşma",
   "hook_tipi": "fayda"
@@ -3483,36 +3483,11 @@
   "n": 456,
   "date": "2026-12-15",
   "time": "11:00",
-  "series": "Goof Kartları",
-  "topic": "İş İngilizcesi",
-  "text": "İş e-postasındaki kibar kalıpların arkasında bambaşka mesajlar var 📧\n\nPer my last email = “Zaten yazmıştım” · Just following up = “Hâlâ cevap yok” · Just a gentle reminder = “Unuttun, değil mi?”\n\nHepsi ve doğru cevap verme şekli kartlarda. Sen en çok hangisini görüyorsun?",
-  "carousel": [
-   "medya:v3/k07-eposta/01.jpg",
-   "medya:v3/k07-eposta/02.jpg",
-   "medya:v3/k07-eposta/03.jpg",
-   "medya:v3/k07-eposta/04.jpg",
-   "medya:v3/k07-eposta/05.jpg",
-   "medya:v3/k07-eposta/06.jpg",
-   "medya:v3/k07-eposta/07.jpg",
-   "medya:v3/k07-eposta/08.jpg",
-   "medya:v3/k07-eposta/09.jpg",
-   "medya:v3/k07-eposta/10.jpg"
-  ],
-  "alts": [
-   "Kapak: İş e-postasındaaslında ne diyorlar?",
-   "Per my last email… (Son e-postamda da yazdığım gibi…)",
-   "Just following up on this. (Bu konuyu takip ediyorum.)",
-   "Thanks in advance! (Şimdiden teşekkürler!)",
-   "Just a gentle reminder… (Nazik bir hatırlatma…)",
-   "Let me know if you have any questions. (Sorun olursa haber ver.)",
-   "Mini test: Müdürün: ‘Per my last email…’En iyi cevap:",
-   "Cevap: So sorry, I'll do it today.",
-   "Özet: Per my last email… · Just following up on this. · Thanks in advance! · Just a gentle reminder… · Let me know if you have any questions.",
-   "Kaydet, gönder, yorum yap"
-  ],
-  "src": "k07-eposta",
-  "reply": "LINGOOF: A1'den C1'e İngilizce, her şık için Türkçe açıklama, Goof'la sesli prova. İlk dersler ücretsiz 💜 {LINK}",
-  "hook_tipi": "merak"
+  "series": "Nasıl Yapılır?",
+  "topic": "YDS",
+  "hook_tipi": "fayda",
+  "text": "28 Mart'ta YDS'ye gireceksen bu hafta bir sabahını ayır: 80 soru, 180 dakika ⏱️\n\nKelime listesiyle değil, çıkmış bir sınavla başla:\n\n1. ÖSYM'nin sitesinden çıkmış bir YDS kitapçığı indir, süre tutarak tek oturumda çöz.\n2. Yanlışlarını soru tipine göre say: kelime, dilbilgisi, cloze test, çeviri, paragraf...\n3. En çok puan kaybettiğin iki tipe odaklan. Mart'a kadar her pazar bir deneme çöz.\n\nAmaç ilk denemede yüksek puan değil, nerede zorlandığını görmek.\n\nHedef puanın kaç? 👇",
+  "reply": "İki not:\n\nYDS'de yanlış doğruyu götürmüyor, boş bırakma.\n\nKelimeyi cümlesiyle topla: “The results are consistent with previous studies.” = Sonuçlar önceki çalışmalarla tutarlı. “consistent with” = ile tutarlı.\n\nTarihi başvurmadan önce ÖSYM'nin sitesinden kontrol et 💜"
  },
  {
   "n": 416,
@@ -3535,10 +3510,10 @@
   "series": "Doğru mu Yanlış mı?",
   "img": null,
   "poll": null,
-  "text": "Yabancı arkadaşlarınla olan mesaj grubunda herkes dizinin son bölümünü konuşuyor. Sen daha izlemedin, hemen yazıyorsun 🍿\n\n“Don't spoiler me!”\n\nDoğru mu, yanlış mı? 🤔 Tahminini yorumlara yaz, cevap ilk yorumda 👇",
+  "text": "“Don't spoiler me!” doğru bir cümle mi? 🍿\n\nYabancı arkadaşlarınla olan grupta herkes dizinin son bölümünü konuşuyor. Sen daha izlemedin ve hemen bunu yazıyorsun.\n\nDoğru mu, yanlış mı? 🤔 Tahminini yorumlara yaz, cevap ilk yorumda 👇",
   "reply": "Yanlış ❌ “spoiler” bir isim, fiil gibi kullanılmaz.\n\nFiille: ✅ “Don't spoil it!” = Sakın sonunu söyleme!\nİsimle: ✅ “No spoilers, please!” = Spoiler verme lütfen!\n\n“spoil” (spoyl) = bozmak, tadını kaçırmak",
   "topic": "İngilizce Öğren",
-  "hook_tipi": "sahne"
+  "hook_tipi": "soru"
  },
  {
   "n": 229,
@@ -3559,10 +3534,10 @@
   "series": "Günün Cümlesi",
   "img": null,
   "poll": null,
-  "text": "İki kelime, iki zıt anlam. Bütün fark tonda 🎙️\n\nŞaşkınlık:\n“I got the job!” – “No way! That's amazing!”\n= Yok artık! Harika!\n\nRet:\n“Can I borrow your car?” – “No way!”\n= Hayatta olmaz!\n\nŞaşkınlıkta ses uzar ve yükselir: “No waaay!” Reddederken kısa ve net söylenir.",
+  "text": "Bir şey söyledin, arkadaşın “No way!” dedi. Şaşırdı mı, reddetti mi? 🎙️\n\nİki kelime, iki zıt anlam. Bütün fark tonda.\n\nŞaşkınlık:\n“I got the job!” – “No way! That's amazing!”\n= Yok artık! Harika!\n\nRet:\n“Can I borrow your car?” – “No way!”\n= Hayatta olmaz!\n\nŞaşkınlıkta ses uzar ve yükselir: “No waaay!” Reddederken kısa ve net söylenir.\n\nSen en son neye “No way!” dedin?",
   "reply": "Tonu sesli denemek için Goof Talk AI'da Goof'la konuş, o da sana sesli cevap verir 💜\n👉 {LINK}",
   "topic": "İngilizce",
-  "hook_tipi": "merak"
+  "hook_tipi": "soru"
  },
  {
   "n": 479,
@@ -3570,7 +3545,7 @@
   "time": "11:00",
   "series": "Bunu Biliyor muydun?",
   "topic": "İngilizce",
-  "text": "Kameraya bakmıyormuş gibi poz vermenin 2026'da bir adı var: “aura farming” 😎\n\nCambridge Dictionary 2026'da sözlüğe ekledi: havalı, karizmatik görünmek için bilerek poz vermek, “aura” toplamak. Kelime 2025'te Oxford'un yılın kelimesi kısa listesindeydi.\n\n“He's not even looking at the camera. Pure aura farming.”\n\nArkadaş grubunda en çok aura farming yapan kim? 😄",
+  "text": "Fotoğrafta kameraya bakmıyormuş gibi poz veren arkadaşın aslında “farming” yapıyor 😎\n\n“aura farming” = havalı, karizmatik görünmek için bilerek poz vermek, “aura” toplamak.\n\nCambridge Dictionary 2026'da sözlüğe ekledi; kelime 2025'te Oxford'un yılın kelimesi kısa listesindeydi.\n\n“He's not even looking at the camera. Pure aura farming.”\n\nArkadaş grubunda en çok aura farming yapan kim? 😄",
   "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜",
   "hook_tipi": "merak"
  },
@@ -3597,7 +3572,7 @@
   "series": "Gerçek Hayat Sahnesi",
   "img": null,
   "poll": null,
-  "text": "Erasmus'ta tanıştığın İspanyol arkadaşınla görüntülü konuşuyorsun. Tam en heyecanlı yeri anlatırken görüntüsü donuyor, sesi de kesik kesik gelmeye başlıyor 📶\n\n“Your screen froze!” = Görüntün dondu!\n“You're breaking up.” = Sesin gidip geliyor.\n\n“break up” sevgililer için “ayrılmak” demek ama burada sadece bağlantı kötü 😄\n\nAlternatif: “You keep cutting out.” = Sesin sürekli kesiliyor.",
+  "text": "Erasmus arkadaşınla görüntülü konuşuyorsun, tam en heyecanlı yerde görüntü donuyor 📶\n\nSesi de kesik kesik geliyor. İki cümle yeter:\n“Your screen froze!” = Görüntün dondu!\n“You're breaking up.” = Sesin gidip geliyor.\n\n“break up” sevgililer için “ayrılmak” demek ama burada sadece bağlantı kötü 😄\n\nAlternatif: “You keep cutting out.” = Sesin sürekli kesiliyor.",
   "reply": "Bağlantı tamamen koptuysa en pratik cümle:\n“Let me call you back.” = Seni tekrar arayayım.",
   "topic": "İngilizce Konuşma",
   "hook_tipi": "sahne"
@@ -3630,35 +3605,10 @@
   "n": 457,
   "date": "2026-12-17",
   "time": "11:00",
-  "series": "Goof Kartları",
-  "topic": "İş İngilizcesi",
-  "text": "Ofiste, e-postada, Slack'te her gün duyacağın 5 phrasal verb 💼\n\nreach out · follow up · loop in · circle back · sign off on\n\nHepsi örnek cümle ve Türkçesiyle kartlarda. Hangisini Türkçe konuşurken de kullanıyorsun? 😄",
-  "carousel": [
-   "medya:v3/k08-ofis-fiil/01.jpg",
-   "medya:v3/k08-ofis-fiil/02.jpg",
-   "medya:v3/k08-ofis-fiil/03.jpg",
-   "medya:v3/k08-ofis-fiil/04.jpg",
-   "medya:v3/k08-ofis-fiil/05.jpg",
-   "medya:v3/k08-ofis-fiil/06.jpg",
-   "medya:v3/k08-ofis-fiil/07.jpg",
-   "medya:v3/k08-ofis-fiil/08.jpg",
-   "medya:v3/k08-ofis-fiil/09.jpg",
-   "medya:v3/k08-ofis-fiil/10.jpg"
-  ],
-  "alts": [
-   "Kapak: Ofiste her günbu 5 fiili duyacaksın",
-   "Feel free to reach out. (Çekinmeden ulaş.)",
-   "I'll follow up next week. (Haftaya tekrar yazarım.)",
-   "I'll loop in Ayşe. (Ayşe'yi de dahil ediyorum.)",
-   "Let's circle back to this. (Buna sonra dönelim.)",
-   "Can you sign off on this? (Bunu onaylar mısın?)",
-   "Mini test: ‘I'll loop you in.’",
-   "Cevap: Seni de dahil edeceğim.",
-   "Özet: Feel free to reach out. · I'll follow up next week. · I'll loop in Ayşe. · Let's circle back to this. · Can you sign off on this?",
-   "Kaydet, gönder, yorum yap"
-  ],
-  "src": "k08-ofis-fiil",
-  "hook_tipi": "liste"
+  "series": "Bunu Biliyor muydun?",
+  "topic": "İngilizce",
+  "hook_tipi": "merak",
+  "text": "Sevgili değil, arkadaş da değil. Bu hâl Oxford'un yılın kelimesi finaline kadar çıktı 🫠\n\n“situationship” = adı konmamış ilişki: sevgili gibisiniz ama resmî değil.\n\n“We're not dating. It's a situationship.”\n= Sevgili değiliz. Adı konmamış bir şey.\n\nOxford 2023'te yılın kelimesi olarak “rizz”i seçti; “situationship” son dörtteydi.\n\nSence bir situationship en fazla kaç ay sürmeli? 😄"
  },
  {
   "n": 418,
@@ -3689,10 +3639,10 @@
   "series": "Akşam Notu",
   "img": null,
   "poll": null,
-  "text": "Bugünkü argo eğlenceliydi ama her yerde kullanılmaz 😄\n\nAynı duygu, iki ortam:\n\nArkadaşına mesajda:\n“I'm lowkey nervous about tomorrow.”\n\nİş görüşmesinde:\n“I'm a little nervous, but I'm really excited about this opportunity.”\n\nKural basit: Mesajda, yorumda, arkadaş arasında argo serbest. Mülakatta, e-postada, sunumda sade ve düzgün cümleler 👔",
+  "text": "Mülakatta “I'm lowkey nervous” dersen ne olur? 👔\n\nCümle yanlış değil, sadece yeri yanlış. Aynı duygu, iki ortam:\n\nArkadaşına mesajda:\n“I'm lowkey nervous about tomorrow.”\n\nİş görüşmesinde:\n“I'm a little nervous, but I'm really excited about this opportunity.”\n\nKural basit: Mesajda, yorumda, arkadaş arasında argo serbest. Mülakatta, e-postada, sunumda sade ve düzgün cümleler.\n\nSen mülakattan önce nasıl hissedersin? İngilizce yaz 👇",
   "reply": null,
   "topic": "İngilizce",
-  "hook_tipi": "hata"
+  "hook_tipi": "soru"
  },
  {
   "n": 238,
@@ -3773,36 +3723,19 @@
   "n": 458,
   "date": "2026-12-19",
   "time": "11:00",
-  "series": "Goof Kartları",
+  "series": "Erasmus",
   "topic": "Erasmus",
-  "text": "Erasmus 2027–28 başvuru dönemi birçok üniversitede yaklaşıyor. Dil sınavının sözlü kısmına hazırlanıyorsan kaydet 🔖\n\nSorulabilecek 5 soru ve doğal cevap kalıpları: neden Erasmus, neden o üniversite, katkısı, zorluklar, kendini tanıtma. Tarihleri kendi üniversitenin Erasmus ofisinden kontrol et.\n\nErasmus için hangi ülkeyi düşünüyorsun?",
-  "carousel": [
-   "medya:v3/k09-erasmus-sozlu/01.jpg",
-   "medya:v3/k09-erasmus-sozlu/02.jpg",
-   "medya:v3/k09-erasmus-sozlu/03.jpg",
-   "medya:v3/k09-erasmus-sozlu/04.jpg",
-   "medya:v3/k09-erasmus-sozlu/05.jpg",
-   "medya:v3/k09-erasmus-sozlu/06.jpg",
-   "medya:v3/k09-erasmus-sozlu/07.jpg",
-   "medya:v3/k09-erasmus-sozlu/08.jpg",
-   "medya:v3/k09-erasmus-sozlu/09.jpg",
-   "medya:v3/k09-erasmus-sozlu/10.jpg"
-  ],
-  "alts": [
-   "Kapak: Erasmus sözlü sınavınabu 5 soruyla hazırlan",
-   "Why do you want to go on Erasmus? (Neden Erasmus'a gitmek istiyorsun?)",
-   "Why did you choose this university? (Neden bu üniversiteyi seçtin?)",
-   "How will it help your studies? (Derslerine nasıl katkı sağlar?)",
-   "How will you deal with problems abroad? (Yurt dışında sorunlarla nasıl başa çıkarsın?)",
-   "Tell us about yourself. (Kendinden bahset.)",
-   "Mini test: Soruyu anlamadın:",
-   "Cevap: Could you repeat the question, please?",
-   "Özet: Why do you want to go on Erasmus? · Why did you choose this university? · How will it help your studies? · How will you deal with problems abroad? · Tell us about yourself.",
-   "Kaydet, gönder, yorum yap"
-  ],
-  "src": "k09-erasmus-sozlu",
-  "reply": "Erasmus+, Work & Travel ve iş görüşmesi yolları LINGOOF'ta: önce hazırlan, sonra Goof'la prova yap 💜 {LINK}",
-  "hook_tipi": "fayda"
+  "hook_tipi": "fayda",
+  "text": "Erasmus başvurusu yaklaşıyorsa sözlü için bu 5 soruyu şimdiden sesli prova et 🔖\n\nEzber paragraf değil, her soruya hazır bir ilk cümle. Gerisini kendi bilgilerinle tamamlarsın.\n\nTarihleri kendi üniversitenin Erasmus ofisinden kontrol et. Sorular ve cevap kalıpları aşağıda 👇",
+  "chain": [
+   "1. “Why do you want to go on Erasmus?”\n= Neden Erasmus'a gitmek istiyorsun?\n\nİlk cümle:\n“I want to study in an international environment and improve my English.”\n= Uluslararası bir ortamda okumak ve İngilizcemi geliştirmek istiyorum.\n\nSonra bölümünden somut bir neden ekle.",
+   "2. “Why did you choose this university?”\n= Neden bu üniversiteyi seçtin?\n\n“It offers courses that aren't available at my university.”\n= Benim üniversitemde olmayan dersler sunuyor.\n\nDersin adını söylersen cevabın ezber gibi durmaz.",
+   "3. “How will it help your studies?”\n= Derslerine nasıl katkı sağlayacak?\n\n“It will give me a different perspective on my field.”\n= Alanıma farklı bir bakış açısı kazandıracak.\n\nBir örnekle bitir: bir ders ya da bir proje.",
+   "4. “How will you deal with problems abroad?”\n= Yurt dışında sorunlarla nasıl başa çıkacaksın?\n\n“I'm used to solving problems on my own.”\n= Sorunları kendi başıma çözmeye alışkınım.\n\nKısa bir örnek ekle: tek başına çıktığın bir yolculuk, bir yaz işi.",
+   "5. “Tell us about yourself.”\n= Bize kendinden bahset.\n\nÜç cümle yeter: şimdi, geçmiş, gelecek.\n“I'm a third-year engineering student.”\n“Last summer, I volunteered at a film festival.”\n“After graduation, I want to work abroad.”",
+   "Soruyu anlamazsan donma, sor:\n“Could you repeat the question, please?”\n= Soruyu tekrar eder misiniz?\n\nSormak, sessiz kalmaktan iyidir. Erasmus için hangi ülkeyi düşünüyorsun? 👇",
+   "Cevaplarını sesli prova etmek için LINGOOF'ta Erasmus+ yolu var: önce hazırlan, sonra Goof'la prova yap 💜 {LINK}"
+  ]
  },
  {
   "n": 420,
@@ -3897,11 +3830,11 @@
   "series": "Haftanın Özeti",
   "img": "v3/th-dizi.jpg",
   "poll": null,
-  "text": "Haftanın özeti: Dizi ve internet İngilizcesi, 7 ifade 🎬\n\nKaydet 🔖 Bir sonraki bölümde kulağın yakalayacak.\n\nHangisini en çok duyuyorsun? Numarasını yaz 💜",
+  "text": "Dizi izlerken duyacağın 7 ifadeyi tek karta topladık, kaydet 🔖\n\nHaftanın özeti: dizi ve internet İngilizcesi. Bir sonraki bölümde kulağın yakalayacak 🎬\n\nHangisini en çok duyuyorsun? Numarasını yaz 💜",
   "reply": "Tekrar etmeden kalıcı olmuyor. LINGOOF'ta Goof “Ne yapalım?” deyince “Tekrar turu” ile öğrendiklerini tazele 💜\n{LINK}",
   "alt": "LINGOOF özet kartı, Goof 2.0 ile: dizi ve internet İngilizcesi, 7 ifade: I'm on my way, Never mind, No way, No spoilers please, binge-watch, That's a red flag, I can't wait.",
   "topic": "İngilizce",
-  "hook_tipi": "liste"
+  "hook_tipi": "fayda"
  },
  {
   "n": 250,

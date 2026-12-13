@@ -75,6 +75,31 @@ sırayla ekler, Threads 1/7, 2/7... diye gösterir. Haftada 1–2 zincir; pazar 
 Pazar döngüsü her hafta buraya ekler: en iyi 3 gönderi ve neden tuttukları (kanca, biçim, konu), en iyi yanıt,
 gelecek haftaya ne taşındı. En yeni en üstte.
 
+### 13 Aralık 2026 (pazar döngüsü, öneri)
+
+- **En çok görülen 3 gönderi (6–12 Aralık):** #209 "İlk buluşma iyi gidiyordu. Sonra çorbayı şapırdatarak içti 😬"
+  (453, sahne, Akşam Notu 21:00, *the ick*; 1 repost, 1 alıntı) · #475 "Bir gün tişört, ertesi gün mont... İngilizcede
+  bunun bir adı var" (65, merak, *weather whiplash*) · #202 "Eskiden “spill the beans” derlerdi..." (60, merak, eskisi →
+  yenisi: *spill the tea*).
+- **Neden tuttular:** Üçü de metin. #209 iki kısa cümlelik ilişki sahnesi + Gen Z kelimesi + herkesin cevabı olan soru
+  ("Sana en hızlı ick veren şey ne?"); repost ve alıntıyla takipçi dışına çıktı, haftanın medyanının (11) 40 katı.
+  #475 o hafta herkesin yaşadığı bir şeye ad koydu (kaynak Cambridge). #202 okulda öğrenilenle bugün duyulanı
+  karşılaştırdı, "çay ülkesi" esprisiyle Türkçeye bağladı.
+- **En çok görülen yanıt:** YDS'ye çalışan birine "Bal olmasa da arı gibi çalışan kazanıyor 😄 Mart YDS'ye (28 Mart)..."
+  (1.676 görüntülenme, 12 beğeni); ikincisi de YDS: "İlk adım: çıkmış bir YDS'yi süre tutarak çöz..." (455). Somut
+  tarih + tek bir ilk adım.
+- **En zayıf:** #197 (1, hata, Sesli Görev) · #192 (3, soru, Goof'un pazar hikâyesi) · #474 (3, soru). 7 Aralık hesabın
+  en düşük günüydü (227 görüntülenme), o gün çıkan 5 gönderinin hiçbiri 8'i geçmedi. #197'nin kancası soyuttu, #192'nin
+  öğrettiği cümle A1 düzeyindeydi.
+- **Biçim ve link:** Son 14 günde medyan metin 21, carousel 12, video 6 (video kuralı çıkmadı: ortalama beğeni 0,6 >
+  0,4). Aynı 11:00 saatinde metin "Bunu biliyor muydun?" 37, carousel 13. Zincir #188: 16 görüntülenme; istatistikteki
+  5 "yorum" botun kendi zincir parçaları (Threads ana gönderinin yanıt sayısına alt yanıtları da katıyor), gerçek yorum
+  yok. İlk yorumdaki ve zincir sonundaki linkler 0 tıklama; haftanın 4 App Store tıklamasının 4'ü profil linkinden.
+- **Gelecek haftaya taşınan (öneri, `plan/hafta_2026-12-14.py`):** 11:00 carousel slotları kazananlara çevrildi: #456
+  en iyi yanıttan YDS gönderisi, #457 #209 kalıbında "situationship", #458 Erasmus sözlüsü zinciri (haftanın tek
+  zinciri, link son parçada). 8 açılış yeniden yazıldı (#224, #225, #228, #230, #232, #237, #479, #249): seri adıyla
+  açılan, 90 karakteri aşan, soyut ya da haftanın üçüncü "adı var" açılışı. Videolar 4'te kaldı.
+
 ### 30 Kasım 2026 (başlangıç)
 
 - **En çok görülen 3 gönderi (23–29 Kasım):** #138 "İngilizce mülakatlar genelde bu cümleyle..." (112, sahne, iş/mülakat) ·

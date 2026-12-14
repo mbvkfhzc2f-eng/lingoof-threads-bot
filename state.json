@@ -1242,5 +1242,13 @@
   173,
   174,
   403
- ]
+ ],
+ "last_error": {
+  "at": "2026-12-14T09:07:10+03:00",
+  "n": 222,
+  "error": "Threads API 500 (me/threads_publish): {\"error\":{\"message\":\"An unknown error has occurred.\",\"type\":\"OAuthException\",\"code\":1,\"fbtrace_id\":\"AdYE8hVARXw1U7Tz0FalMgK\"}}"
+ },
+ "failures": {
+  "222": 1
+ }
 }

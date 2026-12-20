@@ -75,6 +75,33 @@ sırayla ekler, Threads 1/7, 2/7... diye gösterir. Haftada 1–2 zincir; pazar 
 Pazar döngüsü her hafta buraya ekler: en iyi 3 gönderi ve neden tuttukları (kanca, biçim, konu), en iyi yanıt,
 gelecek haftaya ne taşındı. En yeni en üstte.
 
+### 20 Aralık 2026 (pazar döngüsü, öneri)
+
+- **En çok görülen 3 gönderi (12–19 Aralık):** #417 "Neden geç kaldığını anlattın. İngiliz ekip arkadaşın tek cümle
+  kurdu: “Fair enough.” 🤝" (72, sahne, anket, 13:00) · #225 "Haftanın sesli görevi 🎬 Dizi izleyerek İngilizce konuşma
+  pratiği nasıl yapılır?" (33, fayda, 21:00) · #415 "Work & Travel'da ilk vardiyan bitiyor. Müdürün: “You can clock
+  out now.” ⏰" (28, sahne, anket, 13:00).
+- **Neden tuttular:** İki anket aynı kalıpta: tek cümlelik iş sahnesi + yerlinin, kelimesi kelimesine çevrilince
+  yanıltan tek ifadesi + "Sence ne demek istiyor?" + cevap ilk yorumda. Oy tek dokunuş; 13:00 son 14 günün en zayıf
+  saati (medyan 7) olduğu hâlde haftanın medyanının (12) 6 ve 2 katı. #225 aranan bir soruya ("konuşma pratiği nasıl
+  yapılır?") 4 numaralı adımla cevap verdi, haftanın temasıyla (dizi) aynı. Oranda en iyisi #226 "Sorry, what?" →
+  “Never mind.” (24, 2 beğeni): herkesin yaşadığı küçük an + espri.
+- **En çok görülen yanıt:** "B1'den C1'e geçişte asıl fark kelime sayısı değil, düşünceni..." (1.006 görüntülenme):
+  yaygın inanışa karşı çıkan ve soruya ilk cümlede cevap veren açılış; ikinci ve üçüncü yanıt da (774, 541) ilk
+  cümlede cevap veriyor. 67 yanıt 5.829 görüntülenme aldı ama 17 beğeni (önceki hafta 58): görülüyor, az beğeniliyor.
+- **En zayıf:** #414 (4, video, "Uygulamadan bir sahne." reklam gibi açılış, cevap metinde) · #416 (4, video) · #216
+  (5, "slay": ilk satırda İngilizce ifade yok, masal çerçevesi okurun hayatından uzak).
+- **Biçim ve link:** Son 14 günde medyan anket 28 (3), zincir 18 (1), metin 16 (49), carousel 16 (7), video 5 (8);
+  VİDEO KURALI çıktı. Tüm zamanlarda 15 videonun hiçbiri 12'yi geçmedi, 17 anketin medyanı 27. Carousel'ın medyanı
+  metinle aynı ama hiçbiri 22'yi geçmedi. Zincir #188'in "yorum"ları kendi parçalarımız; başkalarından gelen yorum
+  iki haftadır 0. Haftanın 9 App Store tıklaması: 5 profil linki, 3 sabit #500, 1 #451'in ilk yorumu; zincir sonu ve
+  diğer ilk yorumlar 0. Tıklamayı profil getiriyor, profili yanıtlar.
+- **Gelecek haftaya taşınan (öneri, `plan/hafta_2026-12-21.py`):** #422 ve #428 videoları kazanan anket kalıbına
+  çevrildi (“flatmate”, “Quite good.”), video 2'ye indi. #483 ("Xmas") en iyi yanıttan "B1'den C1'e geçişte asıl fark
+  kelime sayısı değil" gönderisi oldu (karşıt, seri "Yanıttan Gönderi"). 7 açılış yeniden yazıldı (#250, #253, #260,
+  #264, #268, #273, #461): 90 karakteri aşan, seri adıyla başlayan, duyuru gibi ya da genel açılanlar. Zincir tek
+  (#261, link son parçada). Hafta: 8 kanca tipi, sahne 12, merak 8.
+
 ### 30 Kasım 2026 (başlangıç)
 
 - **En çok görülen 3 gönderi (23–29 Kasım):** #138 "İngilizce mülakatlar genelde bu cümleyle..." (112, sahne, iş/mülakat) ·

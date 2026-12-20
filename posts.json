@@ -3909,7 +3909,7 @@
   "time": "09:00",
   "series": "Erasmus",
   "img": null,
-  "text": "Erasmus 2027–28 başvuru dönemi birçok üniversitede kapıda. Bu hafta: başvurudan ilk haftaya Erasmus İngilizcesi ✈️\n\nİlk cümle, niyet mektubunun (motivation letter) açılışı:\n“I am applying for the Erasmus+ exchange programme because…”\n= Erasmus+ değişim programına başvuruyorum, çünkü…\n\n“because”tan sonra genel bir cümle değil, sana özel bir sebep yaz: bir ders, bir hoca, bir proje.\n\nSen hangi ülkeyi düşünüyorsun?",
+  "text": "Erasmus 2027–28'e başvuracaksan niyet mektubunun ilk cümlesi hazır ✍️\n\nNiyet mektubu (motivation letter) şöyle açılabilir:\n“I am applying for the Erasmus+ exchange programme because…”\n= Erasmus+ değişim programına başvuruyorum, çünkü…\n\nFark “because”tan sonra başlıyor: genel bir cümle değil, sana özel bir sebep yaz. Bir ders, bir hoca, bir proje.\n\nBu hafta başvurudan ilk haftaya her gün bir Erasmus cümlesi ✈️ Sen hangi ülkeyi düşünüyorsun?",
   "topic": "Erasmus",
   "hook_tipi": "fayda"
  },
@@ -3927,18 +3927,17 @@
   "n": 422,
   "date": "2026-12-21",
   "time": "13:00",
-  "series": "Goof Videosu",
+  "series": "Anket",
   "topic": "Erasmus",
-  "text": "Erasmus'ta yeni tanıştığın birine: “I live with my home friend.”\n\nBir sorun var. Bulabildin mi?\nDoğrusu: I live with my flatmate. İngiltere'de flatmate ya da housemate, ABD'de roommate.\n\nİngiltere'de “roommate” aynı odayı paylaştığın kişi. Erasmus'ta kaç kişiyle yaşamak isterdin?",
-  "video": "medya:v3/g23-hata-flatmate.mp4",
-  "fallback_img": "medya:v3/g23-hata-flatmate.jpg",
-  "alt": "Goof'lu animasyon: “home friend” düzeltilip “flatmate” oluyor.",
-  "src": "g23-hata-flatmate",
-  "spoiler": [
-   "I live with my flatmate. İngiltere'de flatmate ya da housemate, ABD'de roommate."
+  "text": "Erasmus'ta yeni tanıştığın biri soruyor: “Who do you live with?” 🏠\n\nCevabın “Ev arkadaşımla.” Peki İngilizcesi hangisi?\n“I live with ___.”\n\nOyunu ver, açıklama ilk yorumda 👇",
+  "poll": [
+   "my home friend",
+   "my flatmate",
+   "my house friend",
+   "my homie"
   ],
-  "reply": "Çarşamba 13:00: vize görüşmesinde ilk soru. Kaçırmamak için takip et 💜",
-  "hook_tipi": "hata"
+  "reply": "Cevap: my flatmate ✅\n\n“I live with my flatmate.” = Ev arkadaşımla yaşıyorum.\n\nİngiltere'de flatmate ya da housemate, ABD'de roommate. İngiltere'de “roommate” daha çok aynı odayı paylaştığın kişi.\n\n“home friend” Türkçeden birebir çeviri; İngilizcede bu anlamı yok. “homie” ise argo, kanka demek 😄\n\nÇarşamba 13:00: vize görüşmesinde ilk soru 💜",
+  "hook_tipi": "sahne"
  },
  {
   "n": 252,
@@ -3957,9 +3956,9 @@
   "time": "21:00",
   "series": "Sesli Görev",
   "img": null,
-  "text": "Haftanın sesli görevi ✈️ Erasmus sözlüsü için 1 dakika\n\nSorulabilecek ilk soru: “Why do you want to go on Erasmus?” Bir dakikalık cevap için üç parça:\n\nSebep: “I want to study in an international environment.”\nÖrnek: “My department doesn't offer courses in urban design.”\nHedef: “I want to work abroad after I graduate.”\n\nGörev: Bu hafta her gün bu üç parçayı kendi bilgilerinle sesli söyle, telefona kaydet, dinle. İlk cümleni yorumlara yaz 👇",
+  "text": "Erasmus sözlüsünde “Why do you want to go on Erasmus?” sorusuna 3 parçalık cevap 🎙️\n\nBir dakikalık cevap için:\n\nSebep: “I want to study in an international environment.”\nÖrnek: “My department doesn't offer courses in urban design.”\nHedef: “I want to work abroad after I graduate.”\n\nHaftanın sesli görevi: Bu hafta her gün bu üç parçayı kendi bilgilerinle sesli söyle, telefona kaydet, dinle. İlk cümleni yorumlara yaz 👇",
   "topic": "Erasmus",
-  "hook_tipi": "fayda"
+  "hook_tipi": "liste"
  },
  {
   "n": 254,
@@ -4051,11 +4050,11 @@
   "n": 483,
   "date": "2026-12-23",
   "time": "11:00",
-  "series": "Bunu Biliyor muydun?",
+  "series": "Yanıttan Gönderi",
   "topic": "İngilizce",
-  "text": "“Xmas”taki X aslında İngilizce bir harf değil 🎄\n\nYunanca bir harf: Χ (chi). “Hristos”un Yunanca yazılışı Χριστός'un ilk harfi.\n\nYani Xmas = Christmas. Okunuşu da çoğu zaman “Christmas”; “eks-mıs” diyen de var.\n\nYılbaşı tatilinde ne yapıyorsun?",
-  "reply": "Her pazartesi, çarşamba, cuma ve pazar 11:00'de yeni bir “Bunu biliyor muydun?” geliyor. Kaçırmamak için takip et 💜",
-  "hook_tipi": "merak"
+  "text": "B1'den C1'e geçişte asıl fark kelime sayısı değil 🧩\n\nAvrupa'nın seviye çerçevesi CEFR, C1'i şöyle anlatıyor: düşünceni pek kelime aramadan, akıcı ve kendiliğinden söylemek; dili okulda, işte, sosyal hayatta esnek kullanmak.\n\nAynı fikir, iki hâl:\n“I don't agree. It's too expensive.”\n“I see your point, but I'm not sure we can afford it.”\n\nİkisi de doğru. İkincisi dinlediğini gösterir, itirazı yumuşatır. Esneklik bu.\n\nBildiğin bir cümleyi daha yumuşak yaz, yorumlarda birlikte bakalım 👇",
+  "reply": "Bir örnek daha:\n“It's difficult.” → “It's a bit tricky.”\n= Biraz çetrefilli.\n\nAnlam aynı, ton daha doğal. Hata yap. Düzelt. Devam et 💜",
+  "hook_tipi": "karşıt"
  },
  {
   "n": 424,
@@ -4081,7 +4080,7 @@
   "series": "Gerçek Hayat Sahnesi",
   "img": null,
   "poll": null,
-  "text": "Londra'da bir fırındasın. Vitrin rengârenk ama hiçbirinin adını bilmiyorsun 🥐 Parmağınla göstermen yeter:\n\n“Could I get two of these?” = Bunlardan iki tane alabilir miyim?\n“What's that one?” = Şu ne?\n\nthese = bunlar (yakında), those = şunlar (uzakta), that = şu (uzaktaki tek şey)\n\nGösterdiğin şey uzaktaysa: “Could I get two of those?”\n\nSen vitrinde ilk neyi gösterirdin? 😋",
+  "text": "Londra'da bir fırındasın, vitrindekilerin hiçbirinin adını bilmiyorsun 🥐\n\nParmağınla göstermen yeter:\n“Could I get two of these?” = Bunlardan iki tane alabilir miyim?\n“What's that one?” = Şu ne?\n\nthese = bunlar (yakında), those = şunlar (uzakta), that = şu (uzaktaki tek şey)\n\nGösterdiğin şey uzaktaysa: “Could I get two of those?”\n\nSen vitrinde ilk neyi gösterirdin? 😋",
   "reply": null,
   "topic": "İngilizce Konuşma",
   "hook_tipi": "sahne"
@@ -4163,9 +4162,9 @@
   "time": "18:00",
   "series": "Kelime Kutusu",
   "img": null,
-  "text": "Kelime kutusu 📦 Erasmus'ta lazım olacak 3 okul kelimesi\n\n1. “semester” = dönem (İngiltere'de çoğu zaman “term”)\n“The spring semester starts in February.”\n\n2. “deadline” = son teslim tarihi\n“The deadline is Friday at noon.”\n\n3. “resit” = bütünleme (İngiltere) · ABD'de “retake”\n“I have to resit the exam in June.” = Haziranda bütünlemeye gireceğim.\n\nSen hiç bütünlemeye kaldın mı? 😅",
+  "text": "Bütünlemenin İngilizcesi İngiltere'de başka, ABD'de başka 📚\n\nİngiltere'de “resit”, ABD'de “retake”:\n“I have to resit the exam in June.” = Haziranda bütünlemeye gireceğim.\n\nErasmus'ta aynı dönemde duyacağın iki kelime daha:\n“semester” = dönem (İngiltere'de çoğu zaman “term”)\n“deadline” = son teslim tarihi: “The deadline is Friday at noon.”\n\nSen hiç bütünlemeye kaldın mı? 😅",
   "topic": "Erasmus",
-  "hook_tipi": "liste"
+  "hook_tipi": "merak"
  },
  {
   "n": 265,
@@ -4208,7 +4207,7 @@
   "fallback_img": "medya:v3/g27-nasil-kiyamam.jpg",
   "alt": "Goof'lu animasyon: “Kıyamam” için üç İngilizce karşılık.",
   "src": "g27-nasil-kiyamam",
-  "reply": "Pazar 13:00: uygulamadan bir sahne. Kaçırmamak için takip et 💜\n\nLINGOOF: A1'den C1'e İngilizce, her şık için Türkçe açıklama, Goof'la sesli prova. İlk dersler ücretsiz 💜 {LINK}",
+  "reply": "Pazar 13:00: İngiliz hocanın iki kelimelik notu, övgü mü değil mi? Kaçırmamak için takip et 💜\n\nLINGOOF: A1'den C1'e İngilizce, her şık için Türkçe açıklama, Goof'la sesli prova. İlk dersler ücretsiz 💜 {LINK}",
   "hook_tipi": "hata"
  },
  {
@@ -4217,10 +4216,10 @@
   "time": "18:00",
   "series": "Christmas",
   "img": null,
-  "text": "25 Aralık: İngilizce konuşulan birçok ülkede bugün Christmas, yani Noel 🎄\n\nKutladığını bildiğin birine:\n“Merry Christmas!” = Mutlu Noeller!\n(KRİS-mıs, t okunmaz)\n\nEmin değilsen ya da bütün ekibe yazıyorsan:\n“Happy holidays!” = İyi tatiller!\nNoel'i de yılbaşını da kapsar, herkese uyar.\n\n“Season's greetings!” daha resmî; kartlarda ve iş e-postalarında görülür.\n\nSen yabancı iş arkadaşlarına hangisini yazarsın?",
+  "text": "Bugün yabancı arkadaşına, ekibine ya da müşterine yazacaksan: 3 kutlama, 3 ton 🎄\n\nKutladığını bildiğin arkadaşına:\n“Merry Christmas!” = Mutlu Noeller! (KRİS-mıs, t okunmaz)\n\nBütün ekibe ya da emin değilsen:\n“Happy holidays!” = İyi tatiller! Noel'i de yılbaşını da kapsar, herkese uyar.\n\nMüşteriye ya da resmî bir karta:\n“Season's greetings!” Kartlarda ve iş e-postalarında görülür.\n\nSen yabancı iş arkadaşlarına hangisini yazarsın?",
   "reply": "Bonus 🎄 İngiltere'de “Happy Christmas!” da çok duyulur.",
   "topic": "İngilizce",
-  "hook_tipi": "diğer"
+  "hook_tipi": "liste"
  },
  {
   "n": 269,
@@ -4248,7 +4247,7 @@
   "time": "11:00",
   "series": "Goof Kartları",
   "topic": "İngilizce",
-  "text": "Yeni yıl mesajını İngilizce ve doğru tonda yaz 🎆\n\nGrup sohbeti: HNY!! 2027 is our year fr\nArkadaşa: Here's to more trips together!\nHocana: Thank you for all your support this year.\nİş yerine: Wishing you a happy and healthy 2027!\n\nBu yıl kime İngilizce mesaj atacaksın?",
+  "text": "Yılbaşında İngilizce mesaj atacaksan: grup, arkadaş, hoca ve iş için hazır 4 cümle 🎆\n\nGrup sohbeti: HNY!! 2027 is our year fr\nArkadaşa: Here's to more trips together!\nHocana: Thank you for all your support this year.\nİş yerine: Wishing you a happy and healthy 2027!\n\nBu yıl kime İngilizce mesaj atacaksın?",
   "carousel": [
    "medya:v3/k12-yeniyil-mesaj/01.jpg",
    "medya:v3/k12-yeniyil-mesaj/02.jpg",
@@ -4309,9 +4308,9 @@
   "time": "21:00",
   "series": "Akşam Notu",
   "img": null,
-  "text": "Erasmus'ta “Turkish night” yaptınız; masada sarma, börek, baklava. Misafirler bakıyor, kimse elini uzatmıyor.\n\nBizim “Buyrun!” İngilizcede:\n👉 “Help yourself!” = Buyrun, alın, çekinmeyin!\n👉 “Dig in!” = Hadi başlayın!\n\nBiri tadınca soracak: “What's this called?” = Bunun adı ne?\n\nSen yabancı arkadaşlarına hangi Türk yemeğini tattırırdın?",
+  "text": "Sofrada “Buyrun, alın!” demenin İngilizcesi kelimesi kelimesine “Kendine yardım et!” 🍽️\n\nErasmus'ta “Turkish night” yaptınız; masada sarma, börek, baklava. Misafirler bakıyor, kimse elini uzatmıyor:\n\n👉 “Help yourself!” = Buyrun, alın, çekinmeyin!\n👉 “Dig in!” = Hadi başlayın!\n\nBiri tadınca soracak: “What's this called?” = Bunun adı ne?\n\nSen yabancı arkadaşlarına hangi Türk yemeğini tattırırdın?",
   "topic": "Erasmus",
-  "hook_tipi": "sahne"
+  "hook_tipi": "merak"
  },
  {
   "n": 274,
@@ -4337,17 +4336,16 @@
   "n": 428,
   "date": "2026-12-27",
   "time": "13:00",
-  "series": "Goof Videosu",
-  "topic": "Work and Travel",
-  "text": "Uygulamadan bir sahne. Work & Travel işverenin soruyor: “When are you available?” Boşluğu doldur:\n“I'm available ___ June 15.”\nfrom / since / at\n\nSeçtin mi? Cevap: from. Başlangıç tarihi from ile söylenir; since geçmişten bugüne süren şeyler için: “I've lived here since 2020.”\n\nSen hangi tarihten itibaren müsaitsin? İngilizce yaz.",
-  "video": "medya:v3/g29-urun-available.mp4",
-  "fallback_img": "medya:v3/g29-urun-available.jpg",
-  "alt": "LINGOOF uygulamasından sahne: “available from” boşluğu; yanlış şıkta Goof Türkçe açıklıyor.",
-  "src": "g29-urun-available",
-  "spoiler": [
-   "from. Başlangıç tarihi from ile söylenir; since geçmişten bugüne süren şeyler için: “I've lived here since 2020.”"
+  "series": "Anket",
+  "topic": "Erasmus",
+  "text": "Erasmus'ta ilk ödevin geri geldi. İngiliz hocanın notu iki kelime: “Quite good.” 📝\n\nSence ne demek istiyor?\n\nOyunu ver, açıklama ilk yorumda 👇",
+  "poll": [
+   "Harika olmuş",
+   "Fena değil",
+   "Hiç olmamış",
+   "Yeniden yaz"
   ],
-  "reply": "Yarın 13:00: mülakatın son sorusu. Kaçırmamak için takip et 💜",
+  "reply": "Cevap: Fena değil ✅\n\nİngiltere'de “quite” çoğu zaman cümleyi yumuşatır: “quite good” = iyi ama daha iyisi olabilir. Oxford'un sözlüğü örnek olarak tam bu cümleyi veriyor: “Your essay is quite good.” Vurguyla söylenirse “gayet iyi” de olabilir. ABD'de “quite” genelde “very” demek.\n\nNeyi geliştirebileceğini sor:\n“Could you tell me what I could improve?”\n= Neyi geliştirebileceğimi söyler misiniz?\n\nYarın 13:00: mülakatın son sorusu 💜",
   "hook_tipi": "sahne"
  },
  {

@@ -1,5 +1,5 @@
 # LINGOOF Threads istatistikleri
-Son güncelleme: 27.12.2026 14:17 (Türkiye saati) · 306 gönderi · toplam 15.447 görüntülenme · etkileşim oranı %1.9
+Son güncelleme: 28.12.2026 16:27 (Türkiye saati) · 309 gönderi · toplam 15.522 görüntülenme · etkileşim oranı %1.8
 Takipçi: **80** (2026-10-27 tarihinden beri +69)
 
 Etkileşim = beğeni + yorum + repost + alıntı + paylaşım. Oran = etkileşim / görüntülenme. Yorum sayısına botun kendi ilk yorumu dahil değil. Son 24 saatte paylaşılanlar henüz oturmadığı için düşük görünebilir.
@@ -8,8 +8,8 @@ Etkileşim = beğeni + yorum + repost + alıntı + paylaşım. Oran = etkileşim
 
 | Dönem | Gönderi | Ort. görüntülenme | Medyan | Ort. yorum | Yeni takipçi |
 |---|---:|---:|---:|---:|---:|
-| Son 7 gün | 25 | 12 | 9 | 0.12 | +3 |
-| Önceki 7 gün | 34 | 17 | 13 | 0.00 | +2 |
+| Son 7 gün | 22 | 14 | 10 | 0.14 | +3 |
+| Önceki 7 gün | 34 | 17 | 13 | 0.00 | – |
 
 ## Link tıklamaları (App Store)
 
@@ -19,18 +19,19 @@ Planın başından beri **50** tıklama · son 7 günde **1**. Linkler gönderi 
 |---|---:|---|---|---:|
 | takipsiz (eski link) | 27 |  |  |  |
 | Profil linki | 18 |  |  |  |
-| #500 | 4 | Buradan başla 💜 | görsel | 321 |
+| #500 | 4 | Buradan başla 💜 | görsel | 322 |
 | #451 | 1 | Online derste, stajda, iş toplantısı | carousel | 9 |
-| #425 | 0 | “Brain rot” TikTok'tan çıkmış gibi d | metin | 4 |
+| #277 | 0 | Erasmus haftasının özeti ✈️ Başvurud | görsel | 12 |
+| #425 | 0 | “Brain rot” TikTok'tan çıkmış gibi d | metin | 5 |
 | #261 | 0 | “Gramer biliyorum ama konuşamıyorum. | zincir | 9 |
-| #459 | 0 | “SS at”, “konum at”, “ses at”... Her | carousel | 9 |
+| #459 | 0 | “SS at”, “konum at”, “ses at”... Her | carousel | 10 |
 | #252 | 0 | Erasmus'u istediğin şehirde yapabils | metin | 13 |
 | #249 | 0 | Haftanın özeti: Dizi ve internet İng | görsel | 10 |
 | #458 | 0 | Erasmus 2027–28 başvuru dönemi birço | carousel | 14 |
 | #419 | 0 | Hocana yazıyorsun: “Can you send it  | video | 6 |
 | #236 | 0 | “BRB” mesajda harika ama konuşurken  | metin | 13 |
 | #230 | 0 | İki kelime, iki zıt anlam. Bütün far | metin | 21 |
-| #456 | 0 | İş e-postasındaki kibar kalıpların a | carousel | 23 |
+| #456 | 0 | İş e-postasındaki kibar kalıpların a | carousel | 24 |
 | #224 | 0 | “right now” her zaman “şu an” demek  | metin | 31 |
 | #221 | 0 | 2026'nın İngilizcesi haftasının özet | görsel | 20 |
 | #455 | 0 | Dizide, TikTok'ta, yabancı arkadaşla | carousel | 18 |
@@ -48,24 +49,23 @@ Planın başından beri **50** tıklama · son 7 günde **1**. Linkler gönderi 
 
 ## Yanıtlarımızın erişimi (son 7 gün)
 
-Başkalarının gönderilerine **15** yanıt · toplam **1085** görüntülenme · medyan 21 · 0 beğeni · 0 cevap
+Başkalarının gönderilerine **7** yanıt · toplam **806** görüntülenme · medyan 39 · 0 beğeni · 0 cevap
 
 | Tarih | Görüntülenme | Beğeni | Cevap | Başlangıç |
 |---|---:|---:|---:|---|
 | 2026-12-22 14:22 | 330 | 0 | 0 | [Evde başlamak için her gün aynı saatte 2](https://www.threads.com/@lingoof.app/post/DhP71A3gCnR) |
 | 2026-12-22 14:25 | 320 | 0 | 0 | [Hangi uygulamayı seçersen seç, farkı yar](https://www.threads.com/@lingoof.app/post/DhP8RaQgLb7) |
-| 2026-12-21 14:55 | 107 | 0 | 0 | [Kesinlikle katılıyoruz, düzenlilik yoğun](https://www.threads.com/@lingoof.app/post/DhNa0ENAHWO) |
-| 2026-12-22 14:23 | 80 | 0 | 0 | [Ücretsiz ve evde: 1) Sevdiğin bir diziyi](https://www.threads.com/@lingoof.app/post/DhP79_wgMMJ) |
-| 2026-12-21 14:54 | 61 | 0 | 0 | [Fransızca şarkılara bayılıyorsan cevap b](https://www.threads.com/@lingoof.app/post/DhNar6jAPzp) |
-| 2026-12-21 14:58 | 47 | 0 | 0 | [Vamos! Güzel sıralama, iki dil kardeş gi](https://www.threads.com/@lingoof.app/post/DhNbKtHgDA3) |
+| 2026-12-22 14:23 | 81 | 0 | 0 | [Ücretsiz ve evde: 1) Sevdiğin bir diziyi](https://www.threads.com/@lingoof.app/post/DhP79_wgMMJ) |
 | 2026-12-22 14:24 | 39 | 0 | 0 | [Altı ay gidip bir şey öğrenememe endişen](https://www.threads.com/@lingoof.app/post/DhP8GwPAOEo) |
-| 2026-12-21 14:59 | 21 | 0 | 0 | [Bu öz güvenle dil de gelir bence 😂 Yeter](https://www.threads.com/@lingoof.app/post/DhNbSBHANhS) |
+| 2026-12-22 14:29 | 22 | 0 | 0 | [İlk haftalardaki “ben burada ne arıyorum](https://www.threads.com/@lingoof.app/post/DhP8p55gL66) |
+| 2026-12-22 14:27 | 8 | 0 | 0 | [Ne güzel bir liste 👏 Kalıcı olması için ](https://www.threads.com/@lingoof.app/post/DhP8a2cAKhS) |
+| 2026-12-22 14:16 | 6 | 0 | 0 | [Seyahat İngilizcesi çok güzel bir hedef ](https://www.threads.com/@lingoof.app/post/DhP7MgbACm8) |
 
 ## Hesap görüntülenmeleri
 
-Son 7 gün: **1860** · önceki 7 gün: 7253
+Son 7 gün: **1625** · önceki 7 gün: 6804
 
-Aynı 7 günde kendi gönderilerimiz 307, başkalarının gönderilerine yazdığımız yanıtlar 1085 görüntülenme aldı · yanıtların payı %78. Hesap düzeyi `views` metriği yaklaşık bu ikisinin toplamı: büyümenin motoru yanıtlar.
+Aynı 7 günde kendi gönderilerimiz 322, başkalarının gönderilerine yazdığımız yanıtlar 1089 görüntülenme aldı · yanıtların payı %77. Hesap düzeyi `views` metriği yaklaşık bu ikisinin toplamı: büyümenin motoru yanıtlar.
 
 ## Kanca tipine göre
 
@@ -75,27 +75,27 @@ Aynı 7 günde kendi gönderilerimiz 307, başkalarının gönderilerine yazdı�
 
 | Kanca | Gönderi | Ort. görüntülenme | Medyan | Ort. beğeni | Ort. yorum | Etkileşim oranı |
 |---|---:|---:|---:|---:|---:|---:|
-| duygu | 7 | 12 | 11 | 0.1 | 0.4 | %4.9 |
-| sahne | 15 | 19 | 14 | 0.1 | 0.0 | %0.7 |
-| liste | 4 | 26 | 15 | 0.0 | 0.0 | %0.0 |
-| merak | 14 | 12 | 10 | 0.0 | 0.0 | %0.0 |
-| hata | 7 | 14 | 13 | 0.0 | 0.0 | %0.0 |
-| fayda | 6 | 16 | 12 | 0.0 | 0.0 | %0.0 |
+| duygu | 7 | 12 | 12 | 0.1 | 0.4 | %4.7 |
+| sahne | 13 | 19 | 15 | 0.2 | 0.0 | %0.8 |
+| hata | 7 | 15 | 13 | 0.0 | 0.0 | %0.0 |
+| fayda | 7 | 16 | 11 | 0.0 | 0.0 | %0.0 |
+| merak | 13 | 12 | 9 | 0.0 | 0.0 | %0.0 |
+| liste | 5 | 20 | 10 | 0.0 | 0.0 | %0.0 |
 | soru | 2 | 12 | 12 | 0.0 | 0.0 | %0.0 |
-| diğer | 1 | 4 | 4 | 0.0 | 0.0 | %0.0 |
+| diğer | 1 | 10 | 10 | 0.0 | 0.0 | %0.0 |
 
 **Tümü**
 
 | Kanca | Gönderi | Ort. görüntülenme | Medyan | Ort. beğeni | Ort. yorum | Etkileşim oranı |
 |---|---:|---:|---:|---:|---:|---:|
 | etiket | 57 | 71 | 29 | 1.1 | 0.1 | %1.7 |
-| diğer | 38 | 38 | 16 | 1.2 | 0.0 | %3.1 |
-| hata | 23 | 66 | 18 | 1.0 | 0.0 | %1.7 |
-| liste | 29 | 50 | 19 | 0.8 | 0.2 | %2.1 |
-| duygu | 14 | 44 | 14 | 0.7 | 0.3 | %2.2 |
-| sahne | 76 | 56 | 19 | 0.8 | 0.0 | %1.7 |
+| diğer | 38 | 39 | 16 | 1.2 | 0.0 | %3.1 |
+| hata | 23 | 66 | 20 | 1.0 | 0.0 | %1.7 |
+| duygu | 14 | 45 | 14 | 0.7 | 0.3 | %2.2 |
+| liste | 31 | 48 | 19 | 0.7 | 0.2 | %2.0 |
+| sahne | 76 | 57 | 20 | 0.8 | 0.0 | %1.7 |
 | soru | 18 | 36 | 24 | 0.6 | 0.0 | %1.9 |
-| fayda | 14 | 40 | 20 | 0.5 | 0.0 | %1.6 |
+| fayda | 15 | 39 | 18 | 0.5 | 0.0 | %1.6 |
 | merak | 37 | 23 | 14 | 0.3 | 0.0 | %1.3 |
 
 ## Biçime göre
@@ -104,11 +104,11 @@ Aynı 7 günde kendi gönderilerimiz 307, başkalarının gönderilerine yazdı�
 |---|---:|---:|---:|---:|---:|---:|
 | zincir | 2 | 14 | 14 | 0.0 | 4.0 | %29.6 |
 | link | 17 | 20 | 13 | 1.1 | 0.0 | %6.5 |
-| görsel | 19 | 58 | 42 | 0.9 | 0.1 | %1.7 |
-| metin | 223 | 58 | 21 | 0.9 | 0.0 | %1.7 |
+| metin | 225 | 58 | 22 | 0.9 | 0.0 | %1.7 |
+| görsel | 20 | 55 | 38 | 0.8 | 0.1 | %1.6 |
 | anket | 17 | 43 | 27 | 0.6 | 0.0 | %1.4 |
 | video | 17 | 6 | 6 | 0.4 | 0.1 | %7.4 |
-| carousel | 11 | 18 | 17 | 0.3 | 0.0 | %1.5 |
+| carousel | 11 | 19 | 17 | 0.3 | 0.0 | %1.4 |
 
 ## Seriye göre
 
@@ -121,46 +121,46 @@ Aynı 7 günde kendi gönderilerimiz 307, başkalarının gönderilerine yazdı�
 | Telaffuz | 9 | 122 | 93 | 1.3 | 0.0 | %1.2 |
 | Kelime Kutusu | 9 | 51 | 19 | 1.2 | 0.0 | %2.6 |
 | Akşam Notu | 27 | 68 | 19 | 1.0 | 0.0 | %1.9 |
-| Günün Cümlesi | 33 | 73 | 24 | 1.1 | 0.0 | %1.7 |
 | Hata Avı | 11 | 58 | 26 | 1.1 | 0.0 | %2.0 |
+| Günün Cümlesi | 34 | 71 | 24 | 1.1 | 0.0 | %1.7 |
 | Cuma Modu | 8 | 52 | 8 | 1.0 | 0.0 | %2.2 |
 | Öğle Testi | 11 | 41 | 17 | 1.1 | 0.0 | %2.7 |
 | Açılış | 1 | 18 | 18 | 1.0 | 0.0 | %5.6 |
 | Tanışma | 1 | 51 | 51 | 1.0 | 0.0 | %2.0 |
-| Haftanın Özeti | 9 | 44 | 20 | 1.0 | 0.0 | %2.3 |
 | LINGOOF Nedir? | 1 | 5 | 5 | 1.0 | 0.0 | %20.0 |
 | Cumhuriyet Bayramı | 1 | 3 | 3 | 1.0 | 0.0 | %33.3 |
 | Halloween | 1 | 7 | 7 | 1.0 | 0.0 | %14.3 |
 | Öğretmenler Günü | 1 | 36 | 36 | 1.0 | 0.0 | %2.8 |
-| Buradan Başla | 1 | 321 | 321 | 1.0 | 0.0 | %0.3 |
-| Doğru mu Yanlış mı? | 8 | 43 | 28 | 0.9 | 0.0 | %2.0 |
+| Buradan Başla | 1 | 322 | 322 | 1.0 | 0.0 | %0.3 |
+| Doğru mu Yanlış mı? | 8 | 44 | 28 | 0.9 | 0.0 | %2.0 |
 | Gerçek Hayat Sahnesi | 8 | 83 | 43 | 0.8 | 0.0 | %1.1 |
 | Günün Kelimesi | 30 | 35 | 25 | 0.9 | 0.0 | %2.5 |
 | Goof'un Günlüğü | 10 | 56 | 24 | 0.7 | 0.1 | %1.4 |
+| Haftanın Özeti | 10 | 41 | 16 | 0.8 | 0.0 | %2.0 |
 | Bunu Biliyor muydun? | 25 | 69 | 13 | 0.6 | 0.2 | %1.1 |
 | Sesli Görev | 8 | 41 | 22 | 0.8 | 0.0 | %1.8 |
 | Sen Olsan? | 4 | 15 | 16 | 0.8 | 0.0 | %5.1 |
-| Goof'un Pazar Hikâyesi | 9 | 70 | 41 | 0.7 | 0.0 | %1.0 |
+| Goof'un Pazar Hikâyesi | 10 | 64 | 27 | 0.6 | 0.0 | %0.9 |
 | Anket | 17 | 43 | 27 | 0.6 | 0.0 | %1.4 |
 | Goof Videosu | 17 | 6 | 6 | 0.4 | 0.1 | %7.4 |
 | Goof Soruyor | 9 | 12 | 10 | 0.4 | 0.0 | %3.7 |
-| Güncel İngilizce | 7 | 28 | 23 | 0.4 | 0.0 | %1.5 |
-| Goof Kartları | 10 | 18 | 18 | 0.2 | 0.0 | %1.1 |
+| Güncel İngilizce | 7 | 29 | 23 | 0.4 | 0.0 | %1.5 |
+| Goof Kartları | 10 | 20 | 18 | 0.2 | 0.0 | %1.0 |
 | Anma | 1 | 14 | 14 | 0.0 | 0.0 | %0.0 |
 | Thanksgiving | 1 | 10 | 10 | 0.0 | 0.0 | %0.0 |
 | Black Friday | 1 | 12 | 12 | 0.0 | 0.0 | %0.0 |
-| Erasmus | 3 | 22 | 30 | 0.0 | 0.0 | %0.0 |
-| Christmas | 1 | 4 | 4 | 0.0 | 0.0 | %0.0 |
+| Erasmus | 3 | 23 | 30 | 0.0 | 0.0 | %0.0 |
+| Christmas | 1 | 10 | 10 | 0.0 | 0.0 | %0.0 |
 
 ## Saate göre
 
 | Saat | Gönderi | Ort. görüntülenme | Medyan | Ort. beğeni | Ort. yorum | Etkileşim oranı |
 |---|---:|---:|---:|---:|---:|---:|
-| 21:00 | 65 | 56 | 19 | 1.0 | 0.1 | %2.1 |
-| 09:00 | 58 | 71 | 30 | 1.0 | 0.0 | %1.6 |
-| 18:00 | 63 | 65 | 18 | 0.8 | 0.1 | %1.6 |
+| 21:00 | 66 | 56 | 20 | 1.0 | 0.1 | %2.1 |
+| 09:00 | 59 | 70 | 31 | 1.0 | 0.0 | %1.6 |
+| 18:00 | 64 | 65 | 18 | 0.8 | 0.1 | %1.6 |
 | 17:15 | 1 | 18 | 18 | 1.0 | 0.0 | %5.6 |
-| 00:43 | 1 | 321 | 321 | 1.0 | 0.0 | %0.3 |
+| 00:43 | 1 | 322 | 322 | 1.0 | 0.0 | %0.3 |
 | 13:00 | 62 | 26 | 12 | 0.7 | 0.0 | %2.9 |
 | 11:00 | 55 | 30 | 21 | 0.6 | 0.0 | %1.9 |
 | 09:05 | 1 | 14 | 14 | 0.0 | 0.0 | %0.0 |
@@ -169,13 +169,13 @@ Aynı 7 günde kendi gönderilerimiz 307, başkalarının gönderilerine yazdı�
 
 | Gün | Gönderi | Ort. görüntülenme | Medyan | Ort. beğeni | Ort. yorum | Etkileşim oranı |
 |---|---:|---:|---:|---:|---:|---:|
-| Pazartesi | 43 | 45 | 13 | 0.6 | 0.0 | %1.3 |
-| Salı | 41 | 55 | 21 | 1.0 | 0.0 | %1.9 |
+| Pazartesi | 44 | 44 | 13 | 0.6 | 0.0 | %1.3 |
+| Salı | 41 | 56 | 21 | 1.0 | 0.0 | %1.9 |
 | Çarşamba | 41 | 62 | 24 | 1.0 | 0.1 | %2.0 |
 | Perşembe | 44 | 45 | 22 | 0.9 | 0.0 | %2.3 |
 | Cuma | 46 | 29 | 12 | 0.7 | 0.0 | %2.6 |
 | Cumartesi | 46 | 66 | 18 | 0.8 | 0.2 | %1.6 |
-| Pazar | 45 | 52 | 18 | 0.8 | 0.0 | %1.5 |
+| Pazar | 47 | 51 | 14 | 0.7 | 0.0 | %1.5 |
 
 ## En çok görülen 10 gönderi
 
@@ -184,9 +184,9 @@ Aynı 7 günde kendi gönderilerimiz 307, başkalarının gönderilerine yazdı�
 | 23 | 2026-10-24 18:00 | Bunu Biliyor muydun? | metin | 1179 | 5 | 4 | Bunu biliyor muydun? 🤓 |
 | 61 | 2026-11-03 09:00 | Günün Cümlesi | metin | 723 | 7 | 0 | Otel resepsiyonu. Valizler elinde, sıra  |
 | 12 | 2026-10-21 21:00 | Akşam Notu | metin | 645 | 12 | 0 | Kelime değil, kalıp topla 🧩 |
-| 209 | 2026-12-10 21:00 | Akşam Notu | metin | 463 | 2 | 0 | İlk buluşma iyi gidiyordu. Sonra çorbayı |
+| 209 | 2026-12-10 21:00 | Akşam Notu | metin | 464 | 2 | 0 | İlk buluşma iyi gidiyordu. Sonra çorbayı |
 | 29 | 2026-10-26 09:00 | Günün Cümlesi | metin | 327 | 2 | 0 | Kafe haftası başladı ☕ |
-| 500 | 2026-11-29 00:43 | Buradan Başla | görsel | 321 | 1 | 0 | Buradan başla 💜 |
+| 500 | 2026-11-29 00:43 | Buradan Başla | görsel | 322 | 1 | 0 | Buradan başla 💜 |
 | 134 | 2026-11-22 09:00 | Telaffuz | metin | 313 | 1 | 0 | Yazıldığı gibi okursan karşındakini bir  |
 | 24 | 2026-10-24 21:00 | Goof'un Günlüğü | metin | 304 | 3 | 1 | Goof'un günlüğü 💜 |
 | 100 | 2026-11-13 18:00 | Cuma Modu | metin | 284 | 0 | 0 | Cuma modu 😎 Planlar hazır, tam o sırada  |
@@ -205,4 +205,4 @@ Aynı 7 günde kendi gönderilerimiz 307, başkalarının gönderilerine yazdı�
 | 69 | 2026-11-05 09:00 | Günün Cümlesi | görsel | 1 | 15 | Balat'ın renkli evlerinin önündesin, her |
 | 61 | 2026-11-03 09:00 | Günün Cümlesi | metin | 0 | 723 | Otel resepsiyonu. Valizler elinde, sıra  |
 | 12 | 2026-10-21 21:00 | Akşam Notu | metin | 0 | 645 | Kelime değil, kalıp topla 🧩 |
-| 209 | 2026-12-10 21:00 | Akşam Notu | metin | 0 | 463 | İlk buluşma iyi gidiyordu. Sonra çorbayı |
+| 209 | 2026-12-10 21:00 | Akşam Notu | metin | 0 | 464 | İlk buluşma iyi gidiyordu. Sonra çorbayı |
